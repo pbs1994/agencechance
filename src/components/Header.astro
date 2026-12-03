@@ -194,12 +194,14 @@ const main: [keyof typeof ROUTES, string][] = [
     .hdr__links { display: none; }
   }
   @media (max-width: 960px) {
-    .hdr__cta, .langdd { display: none; }
-    .hdr__tag { display: none; }
+    /* Mobile: burger · monogram (centred) · Contact us */
+    .langdd { display: none; }
+    .hdr__word { display: none; }
     .hdr__burger-label { display: none; }
     .hdr__bar { height: 4.4rem; }
-    .hdr__logo { left: auto; right: var(--gutter); transform: translateY(-50%); }
-    .hdr__name { font-size: 1.2rem; }
+    .hdr__mark { width: 2.4rem; height: 2rem; }
+    .hdr__right { gap: 0; }
+    .hdr__cta { padding: 0.6em 1em; font-size: 0.75rem; white-space: nowrap; }
   }
 
   /* ---------- Overlay menu ---------- */
