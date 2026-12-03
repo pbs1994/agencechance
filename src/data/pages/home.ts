@@ -227,6 +227,11 @@ export const home = {
 
     return [
       { t: 'intro', eyebrow: t.introEyebrow, text: t.intro, cta: { label: t.introCta, href: r('about', l) } },
+      {
+        t: 'video', youtube: 'https://www.youtube.com/watch?v=PBzarYCaO1o', poster: 'video-presentation',
+        eyebrow: ({ en: 'Video presentation', fr: 'Présentation vidéo', ru: 'Видеопрезентация' } as const)[l],
+        title: ({ en: 'Destination wedding <em>in France</em>', fr: 'Destination wedding <em>en France</em>', ru: 'Destination wedding <em>во Франции</em>' } as const)[l],
+      },
       { t: 'stats', items: t.stats.map(([value, label]) => ({ value, label })) },
       {
         t: 'split', image: '202605-tatiana-chance-wedding-planner-in-france', alt: 'Tatiana Chance', eyebrow: t.founderEyebrow,
