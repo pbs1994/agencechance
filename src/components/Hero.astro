@@ -94,6 +94,9 @@ const { image, video = false, eyebrow, title, lead, cta, cta2, position, size = 
   }
   .hero--center .hero__content { display: flex; flex-direction: column; align-items: center; padding-bottom: clamp(3.5rem, 9vh, 6rem); }
   .hero--center .hero__title { max-width: none; font-size: clamp(2rem, 3.6vw, 3rem); font-weight: 400; line-height: 1.15; letter-spacing: 0.01em; }
+  /* Two-line H1 on home: brand as a spaced signature above the main line (line break replaces a dash) */
+  .hero__title :global(.hero__brand), .hero__title :global(.hero__line) { display: block; }
+  .hero__title :global(.hero__brand) { margin-bottom: 0.7rem; font-size: clamp(0.8rem, 1vw, 0.95rem); letter-spacing: 0.34em; text-transform: uppercase; }
   .hero__links {
     display: flex; flex-wrap: wrap; justify-content: center; gap: 0.8rem 2rem;
     margin-top: 1.8rem; list-style: none;
