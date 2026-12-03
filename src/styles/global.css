@@ -83,7 +83,7 @@ h1, h2, h3, h4 {
   line-height: 1.12;
   letter-spacing: 0;
 }
-h1 em, h2 em, h3 em, .display em { font-style: normal; color: var(--plum); }
+h1 em, h2 em, h3 em, .display em, .lede em { font-style: normal; color: var(--plum); }
 .on-dark h1 em, .on-dark h2 em { color: inherit; }
 
 ::selection { background: var(--plum); color: var(--paper); }
