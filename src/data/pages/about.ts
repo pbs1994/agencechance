@@ -23,7 +23,7 @@ export const about = {
     {
       t: 'split', image: '202509-img-5169-1', alt: 'Tatiana Chance',
       eyebrow: pick({ fr: 'La fondatrice', en: 'The founder', ru: 'Основательница' }, l),
-      title: pick({ fr: 'Treize ans, <em>trois langues</em>', en: 'Thirteen years, <em>three languages</em>', ru: 'Тринадцать лет, <em>три языка</em>' }, l),
+      title: pick({ fr: 'Quatorze ans, <em>trois langues</em>', en: 'Fourteen years, <em>three languages</em>', ru: 'Четырнадцать лет, <em>три языка</em>' }, l),
       text: pick({
         fr: [
           'Fondatrice et directrice d’Agence Chance, je travaille depuis plus de quatorze ans en français, en russe et en anglais.',
