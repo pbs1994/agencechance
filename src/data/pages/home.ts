@@ -39,7 +39,7 @@ export const home = {
     const t = {
       fr: {
         introEyebrow: 'Agence Chance',
-        intro: 'Agence de wedding planning pour les <em>couples internationaux</em> qui célèbrent leur mariage en France. Nous créons des mariages et des week-ends de destination wedding dans des châteaux d’exception et des lieux prestigieux, à Paris, en Normandie et au-delà, en anglais, en français et en russe.',
+        intro: 'Agence de wedding planning pour les couples internationaux qui célèbrent leur mariage en France. Nous créons des mariages et des week-ends de destination wedding dans des châteaux d’exception et des lieux prestigieux, à Paris, en Normandie et au-delà, en anglais, en français et en russe.',
         introCta: 'Découvrir l’agence',
         stats: [['13', 'années d’expérience'], ['1 200', 'invités heureux'], ['50+', 'prestataires de confiance'], ['20+', 'lieux d’exception']],
         founderEyebrow: 'La fondatrice',
@@ -101,7 +101,7 @@ export const home = {
       },
       en: {
         introEyebrow: 'Agence Chance',
-        intro: 'A wedding planning agency for <em>international couples</em> celebrating in France. We create weddings and destination wedding weekends in exceptional châteaux and prestigious venues across Paris, Normandy and beyond, in English, French and Russian.',
+        intro: 'A wedding planning agency for international couples celebrating in France. We create weddings and destination wedding weekends in exceptional châteaux and prestigious venues across Paris, Normandy and beyond, in English, French and Russian.',
         introCta: 'About the agency',
         stats: [['13', 'years of experience'], ['1,200', 'happy guests'], ['50+', 'trusted vendors'], ['20+', 'exceptional venues']],
         founderEyebrow: 'The founder',
@@ -163,7 +163,7 @@ export const home = {
       },
       ru: {
         introEyebrow: 'Agence Chance',
-        intro: 'Свадебное агентство для <em>международных пар</em>, которые празднуют свадьбу во Франции. Мы организуем свадьбы и свадебные выходные в формате destination wedding в великолепных замках и на престижных площадках Парижа, Нормандии и других регионов — на английском, французском и русском языках.',
+        intro: 'Свадебное агентство для международных пар, которые празднуют свадьбу во Франции. Мы организуем свадьбы и свадебные выходные в формате destination wedding в великолепных замках и на престижных площадках Парижа, Нормандии и других регионов — на английском, французском и русском языках.',
         introCta: 'Об агентстве',
         stats: [['13', 'лет опыта'], ['1 200', 'счастливых гостей'], ['50+', 'проверенных подрядчиков'], ['20+', 'исключительных площадок']],
         founderEyebrow: 'Основательница',
