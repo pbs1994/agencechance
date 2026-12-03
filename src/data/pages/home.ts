@@ -14,21 +14,21 @@ export const home = {
     position: '50% 40%',
     align: 'center',
     en: {
-      title: 'Agence Chance — Wedding in France',
+      title: 'Agence Chance Wedding in France',
       links: [
         { label: 'Destination wedding', href: BLOG_BASE.en + 'destination-wedding-paris/' },
-        { label: 'French-Russian wedding', href: BLOG_BASE.en + 'russian-french-marriage/' },
+        { label: 'Franco-Russian wedding', href: BLOG_BASE.en + 'russian-french-marriage/' },
       ],
     },
     fr: {
-      title: 'Agence Chance — Mariage en France',
+      title: 'Agence Chance Mariage en France',
       links: [
         { label: 'Destination wedding', href: BLOG_BASE.fr + 'destination-wedding-paris/' },
         { label: 'Mariage franco-russe', href: BLOG_BASE.fr + 'mariage-franco-russe/' },
       ],
     },
     ru: {
-      title: 'Agence Chance — Свадьба во Франции',
+      title: 'Agence Chance Свадьба во Франции',
       links: [
         { label: 'Destination wedding', href: BLOG_BASE.ru + 'destination-wedding-paris/' },
         { label: 'Франко-русская свадьба', href: BLOG_BASE.ru + 'mariage-franco-russe/' },
