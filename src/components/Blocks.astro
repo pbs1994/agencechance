@@ -114,7 +114,7 @@ const playLabel = { fr: 'Lire la vidéo', en: 'Play video', ru: 'Смотрет�
 
     case 'pricing':
       return (
-        <section class="section section--ivory">
+        <section class="section section--ivory" id="pricing">
           <div class="wrap blk-price">
             <div class="blk-price__main reveal">
               {b.eyebrow && <p class="eyebrow eyebrow--rule">{b.eyebrow}</p>}
@@ -311,13 +311,13 @@ const playLabel = { fr: 'Lire la vidéo', en: 'Play video', ru: 'Смотрет�
   .blk-full__media :global(img) { width: 100%; height: 100%; object-fit: cover; }
   .blk-full__veil { position: absolute; inset: 0; display: grid; place-items: center; background: rgba(20, 14, 18, 0.32); }
   .blk-full blockquote { margin: 0; }
-  .blk-full blockquote p { font-family: var(--font-display); font-size: var(--fs-h2); font-weight: 300; line-height: 1.15; font-style: italic; }
+  .blk-full blockquote p { font-family: var(--font-display); font-size: var(--fs-h2); font-weight: 300; line-height: 1.15; font-style: normal; }
   .blk-full cite, .blk-quote cite { display: block; margin-top: 2rem; font-style: normal; font-size: 0.7rem; letter-spacing: 0.3em; text-transform: uppercase; opacity: 0.8; }
 
   /* ---- features ---- */
   .blk-features { list-style: none; display: grid; grid-template-columns: repeat(var(--cols, 3), 1fr); gap: 3.5rem clamp(2rem, 4vw, 3.5rem); }
   .blk-features li { padding-top: 2.4rem; border-top: 1px solid var(--hairline); }
-  .blk-features__num { display: block; margin-bottom: 1.6rem; font-family: var(--font-display); font-style: italic; font-size: 1.4rem; color: var(--plum); }
+  .blk-features__num { display: block; margin-bottom: 1.6rem; font-family: var(--font-display); font-style: normal; font-size: 1.4rem; color: var(--plum); }
   .blk-features h3 { margin-bottom: 1rem; }
   .blk-features p { color: var(--ink-80); font-size: 0.92rem; }
   .section--ink .blk-features li { border-color: var(--hairline-light); }
@@ -340,7 +340,7 @@ const playLabel = { fr: 'Lire la vidéo', en: 'Play video', ru: 'Смотрет�
   .blk-price { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(3rem, 8vw, 8rem); }
   .blk-price__value { margin: 2.2rem 0 1rem; font-family: var(--font-display); font-size: clamp(2.6rem, 5vw, 4rem); line-height: 1; color: var(--plum); }
   .blk-price__main > p:not(.eyebrow):not(.blk-price__value) { color: var(--ink-80); }
-  .blk-price__value :global(small) { font-size: 0.42em; color: var(--stone); font-style: italic; }
+  .blk-price__value :global(small) { font-size: 0.42em; color: var(--stone); font-style: normal; }
   .blk-price__lists { display: grid; gap: 3rem; align-content: start; }
   .blk-price__lists .dash { margin-top: 0; font-size: 0.92rem; }
   @media (max-width: 860px) { .blk-price { grid-template-columns: 1fr; } }
@@ -397,7 +397,7 @@ const playLabel = { fr: 'Lire la vidéo', en: 'Play video', ru: 'Смотрет�
 
   /* ---- quote ---- */
   .blk-quote { margin: 0 auto; }
-  .blk-quote p { font-family: var(--font-display); font-size: var(--fs-h3); font-style: italic; line-height: 1.45; }
+  .blk-quote p { font-family: var(--font-display); font-size: var(--fs-h3); font-style: normal; line-height: 1.45; }
   .blk-quote cite { color: var(--stone); }
 
   /* ---- cta ---- */

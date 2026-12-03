@@ -57,13 +57,13 @@ RewriteRule ^ https://agencechance.com%{REQUEST_URI} [R=301,L]
 RewriteRule ^(wp-admin|wp-includes|wp-json|wp-content/(plugins|themes|cache))(/.*)?$ - [G,L]
 RewriteRule ^(wp-login|xmlrpc|wp-cron|wp-signup)\\.php$ - [G,L]
 
-# Root -> French home
-RewriteRule ^$ ${ABS}/fr/ [R=301,L]
+# Root -> English home (default language)
+RewriteRule ^$ ${ABS}/en/ [R=301,L]
 
 # WordPress archives that no longer exist
 RewriteRule ^${LANG}/blog/\\d{4}(/\\d{2}(/\\d{2})?)?/?$ ${ABS}/$1/blog/ [R=301,L]
 RewriteRule ^${LANG}/blog/page/\\d+/?$ ${ABS}/$1/blog/ [R=301,L]
-RewriteRule ^(${LANG}/)?(comments/)?feed/?$ ${ABS}/fr/blog/ [R=301,L]
+RewriteRule ^(${LANG}/)?(comments/)?feed/?$ ${ABS}/ru/blog/ [R=301,L]
 RewriteRule ^${LANG}/(info|information)(/page/\\d+)?/?$ ${ABS}/$1/blog/ [R=301,L]
 
 # Directories without trailing slash: add it (absolute https, one hop)
@@ -77,6 +77,7 @@ for (const [from, to] of Object.entries(redirects)) {
 }
 ht.push('\n# Legacy WordPress uploads -> optimised images (all WP size variants)');
 for (const [url, m] of Object.entries(media)) {
+  if (!url.includes('/wp-content/uploads/')) continue; // new assets ("local:…") have no legacy URL
   const rel = decodeURIComponent(url.split('/wp-content/uploads/')[1]);
   const ext = rel.match(/\.(\w+)$/)[1];
   const stem = rel.slice(0, -ext.length - 1).replace(/(-scaled|-e\d{9,})+$/, '');
@@ -87,7 +88,7 @@ fs.writeFileSync('public/.htaccess', ht.join('\n') + '\n');
 
 /* ---------------- vercel.json (previews) ---------------- */
 const vr = [
-  { source: '/', destination: '/fr/', permanent: true },
+  { source: '/', destination: '/en/', permanent: true },
   { source: '/:lang(fr|en|ru)/blog/:y(\\d{4})/:rest*', destination: '/:lang/blog/', permanent: true },
   { source: '/:lang(fr|en|ru)/blog/page/:n', destination: '/:lang/blog/', permanent: true },
   ...Object.entries(redirects).map(([from, to]) => ({ source: from.replace(/\/$/, ''), destination: to, permanent: true })),

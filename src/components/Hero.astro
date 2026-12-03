@@ -11,10 +11,12 @@ interface Props {
   position?: string;
   size?: 'full' | 'tall';
   scrollLabel?: string;
+  links?: { label: string; href: string }[];
+  align?: 'center';
 }
-const { image, video = false, eyebrow, title, lead, cta, cta2, position, size = 'full', scrollLabel } = Astro.props;
+const { image, video = false, eyebrow, title, lead, cta, cta2, position, size = 'full', scrollLabel, links, align } = Astro.props;
 ---
-<section class:list={['hero', `hero--${size}`, 'on-dark']}>
+<section class:list={['hero', `hero--${size}`, { 'hero--center': align === 'center' }, 'on-dark']}>
   <div class="hero__media">
     {video ? (
       <video
@@ -43,8 +45,13 @@ const { image, video = false, eyebrow, title, lead, cta, cta2, position, size = 
         {cta2 && <a class="link-arrow" href={cta2.href}>{cta2.label}</a>}
       </div>
     )}
+    {links && links.length > 0 && (
+      <ul class="hero__links">
+        {links.map((l) => <li><a href={l.href}>{l.label}</a></li>)}
+      </ul>
+    )}
   </div>
-  {scrollLabel && <a class="hero__scroll" href="#after-hero"><span>{scrollLabel}</span></a>}
+  {scrollLabel && align !== 'center' && <a class="hero__scroll" href="#after-hero"><span>{scrollLabel}</span></a>}
 </section>
 <div id="after-hero"></div>
 
@@ -67,7 +74,7 @@ const { image, video = false, eyebrow, title, lead, cta, cta2, position, size = 
     line-height: 1;
     animation: rise 1.6s var(--ease) 0.35s both;
   }
-  .hero__title :global(em) { font-style: italic; color: inherit; }
+  .hero__title :global(em) { font-style: normal; color: inherit; }
   .hero__lead { max-width: 34rem; margin-top: 2rem; font-size: 1.02rem; line-height: 1.75; color: rgba(255, 255, 255, 0.88); animation: rise 1.6s var(--ease) 0.5s both; }
   .hero .actions { animation: rise 1.6s var(--ease) 0.65s both; }
   @keyframes rise { from { opacity: 0; transform: translateY(30px); } to { opacity: 1; transform: none; } }
@@ -79,4 +86,24 @@ const { image, video = false, eyebrow, title, lead, cta, cta2, position, size = 
   .hero__scroll::after { content: ''; width: 1px; height: 4rem; background: linear-gradient(currentColor, transparent); animation: drip 2.4s var(--ease) infinite; }
   @keyframes drip { 0% { transform: scaleY(0); transform-origin: top; } 50% { transform: scaleY(1); transform-origin: top; } 51% { transform-origin: bottom; } 100% { transform: scaleY(0); transform-origin: bottom; } }
   @media (max-width: 760px) { .hero__scroll { display: none; } }
+
+  /* Centred campaign layout (home): title + underlined links at the bottom, Louis Vuitton style */
+  .hero--center { justify-content: center; text-align: center; }
+  .hero--center .hero__veil {
+    background: linear-gradient(180deg, rgba(20, 14, 18, 0.35) 0%, rgba(20, 14, 18, 0) 22%, rgba(20, 14, 18, 0) 55%, rgba(20, 14, 18, 0.5) 100%);
+  }
+  .hero--center .hero__content { display: flex; flex-direction: column; align-items: center; padding-bottom: clamp(3.5rem, 9vh, 6rem); }
+  .hero--center .hero__title { max-width: none; font-size: clamp(2rem, 3.6vw, 3rem); font-weight: 400; line-height: 1.15; letter-spacing: 0.01em; }
+  .hero__links {
+    display: flex; flex-wrap: wrap; justify-content: center; gap: 0.8rem 2rem;
+    margin-top: 1.8rem; list-style: none;
+    animation: rise 1.6s var(--ease) 0.55s both;
+  }
+  .hero__links a {
+    display: inline-block; padding-bottom: 0.25em;
+    font-size: clamp(1rem, 1.3vw, 1.15rem); letter-spacing: 0.01em;
+    background: linear-gradient(currentColor, currentColor) left bottom / 100% 1px no-repeat;
+    transition: background-size 0.5s var(--ease);
+  }
+  .hero__links a:hover { background-size: 0 1px; background-position: right bottom; }
 </style>

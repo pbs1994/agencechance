@@ -1,7 +1,10 @@
-export const LANGS = ['fr', 'en', 'ru'] as const;
+/** Order matters: English is the default language, then French, then Russian. */
+export const LANGS = ['en', 'fr', 'ru'] as const;
+export const DEFAULT_LANG = 'en';
 export type Lang = (typeof LANGS)[number];
 export type T<V = string> = Record<Lang, V>;
 
+export const LANG_NAME: T = { en: 'English', fr: 'Français', ru: 'Русский' };
 export const LOCALE: T = { fr: 'fr_FR', en: 'en_US', ru: 'ru_RU' };
 export const HTML_LANG: T = { fr: 'fr-FR', en: 'en-US', ru: 'ru-RU' };
 
@@ -61,9 +64,9 @@ export const CONTACT = {
 
 export const UI = {
   nav: {
-    fr: { about: 'Agence', services: 'Services', venues: 'Lieux', portfolio: 'Mariages', blog: 'Journal', contacts: 'Contact', menu: 'Menu', close: 'Fermer' },
-    en: { about: 'Agency', services: 'Services', venues: 'Venues', portfolio: 'Weddings', blog: 'Journal', contacts: 'Contact', menu: 'Menu', close: 'Close' },
-    ru: { about: 'Агентство', services: 'Услуги', venues: 'Площадки', portfolio: 'Свадьбы', blog: 'Журнал', contacts: 'Контакты', menu: 'Меню', close: 'Закрыть' },
+    fr: { about: 'Agence', services: 'Services', venues: 'Lieux', portfolio: 'Mariages', blog: 'Journal', contacts: 'Contact', menu: 'Menu', close: 'Fermer', prices: 'Tarifs', portfolioShort: 'Portfolio', contactUs: 'Nous contacter', language: 'Langue' },
+    en: { about: 'Agency', services: 'Services', venues: 'Venues', portfolio: 'Weddings', blog: 'Journal', contacts: 'Contact', menu: 'Menu', close: 'Close', prices: 'Prices', portfolioShort: 'Portfolio', contactUs: 'Contact us', language: 'Language' },
+    ru: { about: 'Агентство', services: 'Услуги', venues: 'Площадки', portfolio: 'Свадьбы', blog: 'Журнал', contacts: 'Контакты', menu: 'Меню', close: 'Закрыть', prices: 'Цены', portfolioShort: 'Портфолио', contactUs: 'Связаться', language: 'Язык' },
   },
   cta: {
     fr: { consult: 'Consultation', book: 'Réserver une consultation', talk: 'Parlons de votre mariage', more: 'Découvrir', read: 'Lire', all: 'Voir tout', back: 'Retour' },

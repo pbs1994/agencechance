@@ -24,7 +24,7 @@ ${entries
   .map(
     (e) => `  <url>
     <loc>${origin}${e.loc}</loc>${e.lastmod ? `\n    <lastmod>${e.lastmod}</lastmod>` : ''}
-${LANGS.filter((l) => e.alts[l]).map((l) => `    <xhtml:link rel="alternate" hreflang="${l}" href="${origin}${e.alts[l]}"/>`).join('\n')}${e.alts.fr ? `\n    <xhtml:link rel="alternate" hreflang="x-default" href="${origin}${e.alts.fr}"/>` : ''}
+${LANGS.filter((l) => e.alts[l]).map((l) => `    <xhtml:link rel="alternate" hreflang="${l}" href="${origin}${e.alts[l]}"/>`).join('\n')}${e.alts.en ? `\n    <xhtml:link rel="alternate" hreflang="x-default" href="${origin}${e.alts.en}"/>` : ''}
   </url>`,
   )
   .join('\n')}

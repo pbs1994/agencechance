@@ -1,9 +1,9 @@
 ---
-import { LANGS, ROUTES, UI, CONTACT, type Lang, type T } from '../i18n';
+import { LANGS, LANG_NAME, ROUTES, UI, CONTACT, type Lang, type T } from '../i18n';
+import Flag from './Flag.astro';
 interface Props { lang: Lang; alternates: Partial<T>; overHero: boolean }
 const { lang, alternates, overHero } = Astro.props;
 const n = UI.nav[lang];
-const c = UI.cta[lang];
 const r = (k: keyof typeof ROUTES) => ROUTES[k][lang];
 const current = Astro.url.pathname;
 
@@ -42,12 +42,27 @@ const main: [keyof typeof ROUTES, string][] = [
     </a>
 
     <div class="hdr__right">
-      <nav class="lang" aria-label="Language">
-        {LANGS.map((l) => (
-          <a href={alternates[l] ?? ROUTES.home[l]} hreflang={l} lang={l} aria-current={l === lang ? 'true' : undefined}>{l.toUpperCase()}</a>
-        ))}
+      <nav class="hdr__links" aria-label={n.menu}>
+        <a href={r('planning') + '#pricing'}>{n.prices}</a>
+        <a href={r('portfolio')} aria-current={current === r('portfolio') ? 'page' : undefined}>{n.portfolioShort}</a>
       </nav>
-      <a class="hdr__cta" href={r('contacts')}>{c.consult}</a>
+      <a class="hdr__cta" href={r('contacts')}>{n.contactUs}</a>
+      <div class="langdd" data-langdd>
+        <button class="langdd__btn" type="button" aria-expanded="false" aria-controls="langdd-list" aria-label={`${n.language}: ${LANG_NAME[lang]}`} data-langdd-btn>
+          <Flag lang={lang} />
+          <span>{lang.toUpperCase()}</span>
+          <svg class="langdd__chev" viewBox="0 0 10 6" aria-hidden="true"><path d="M1 1l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.2" /></svg>
+        </button>
+        <ul class="langdd__list" id="langdd-list" hidden data-langdd-list>
+          {LANGS.map((l) => (
+            <li>
+              <a href={alternates[l] ?? ROUTES.home[l]} hreflang={l} lang={l} aria-current={l === lang ? 'true' : undefined}>
+                <Flag lang={l} /><span>{LANG_NAME[l]}</span>
+              </a>
+            </li>
+          ))}
+        </ul>
+      </div>
     </div>
   </div>
 </header>
@@ -77,9 +92,9 @@ const main: [keyof typeof ROUTES, string][] = [
         <a href={CONTACT.instagram} rel="noopener" target="_blank">Instagram</a>
         <a href={`mailto:${CONTACT.email}`}>{CONTACT.email}</a>
       </div>
-      <nav class="lang lang--menu" aria-label="Language">
+      <nav class="lang lang--menu" aria-label={n.language}>
         {LANGS.map((l) => (
-          <a href={alternates[l] ?? ROUTES.home[l]} hreflang={l} lang={l} aria-current={l === lang ? 'true' : undefined}>{l.toUpperCase()}</a>
+          <a href={alternates[l] ?? ROUTES.home[l]} hreflang={l} lang={l} aria-current={l === lang ? 'true' : undefined}><Flag lang={l} />{l.toUpperCase()}</a>
         ))}
       </nav>
     </div>
@@ -92,14 +107,22 @@ const main: [keyof typeof ROUTES, string][] = [
     inset: 0 0 auto 0;
     z-index: 100;
     color: var(--ink);
-    background: rgba(255, 255, 255, 0.96);
+    background: var(--paper);
     border-bottom: 1px solid var(--hairline);
-    transition: background 0.6s var(--ease), color 0.6s var(--ease), border-color 0.6s var(--ease), transform 0.6s var(--ease);
+    /* Sticky at all times; over the hero it is transparent and fades to white once the page scrolls */
+    transition: background-color 0.5s var(--ease), color 0.5s var(--ease), border-color 0.5s var(--ease);
   }
-  .hdr--over { background: transparent; color: var(--paper); border-color: transparent; }
+  .hdr--over { background-color: transparent; color: var(--paper); border-color: transparent; }
+  .hdr--over::before {
+    /* soft shade so white text stays legible over bright photos; fades out with the white bar */
+    content: ''; position: absolute; inset: 0 0 -2.5rem; z-index: -1; pointer-events: none;
+    background: linear-gradient(rgba(20, 14, 18, 0.28), rgba(20, 14, 18, 0));
+    transition: opacity 0.5s var(--ease);
+  }
   .hdr--over.is-scrolled,
-  .hdr.is-scrolled { background: rgba(255, 255, 255, 0.96); color: var(--ink); border-color: var(--hairline); backdrop-filter: blur(8px); }
-  .hdr.is-hidden { transform: translateY(-100%); }
+  .hdr--over.is-open,
+  .hdr.is-scrolled { background-color: var(--paper); color: var(--ink); border-color: var(--hairline); }
+  .hdr--over.is-scrolled::before, .hdr--over.is-open::before { opacity: 0; }
 
   .hdr__bar {
     position: relative;
@@ -130,26 +153,48 @@ const main: [keyof typeof ROUTES, string][] = [
     mask: url('/brand/mark-ink.png') center / contain no-repeat;
     transition: background 0.6s var(--ease);
   }
-  .hdr--over:not(.is-scrolled) .hdr__mark { background: var(--paper); }
+  .hdr--over:not(.is-scrolled):not(.is-open) .hdr__mark { background: var(--paper); }
   .hdr__word { display: flex; flex-direction: column; line-height: 1.1; }
-  .hdr__name { font-family: var(--font-display); font-size: 1.35rem; font-weight: 400; letter-spacing: 0.04em; }
+  .hdr__name { font-family: var(--font-display); font-size: 1.2rem; font-weight: 400; letter-spacing: 0.14em; text-transform: uppercase; }
   .hdr__tag { font-size: 0.56rem; letter-spacing: 0.34em; text-transform: uppercase; opacity: 0.7; }
 
-  .hdr__right { display: flex; align-items: center; gap: 2rem; }
-  .lang { display: flex; gap: 0.9rem; font-size: 0.66rem; letter-spacing: 0.2em; }
-  .lang a { opacity: 0.55; transition: opacity 0.3s; }
-  .lang a:hover, .lang a[aria-current] { opacity: 1; }
-  .lang a[aria-current] { text-decoration: underline; text-underline-offset: 6px; text-decoration-thickness: 1px; }
+  .hdr__right { display: flex; align-items: center; gap: 1.8rem; }
+  .hdr__links { display: flex; gap: 1.8rem; }
+  .hdr__links a, .hdr__cta { font-size: 0.82rem; letter-spacing: 0.02em; }
+  .hdr__links a { background: linear-gradient(currentColor, currentColor) left bottom / 0 1px no-repeat; padding-bottom: 2px; transition: background-size 0.4s var(--ease); }
+  .hdr__links a:hover, .hdr__links a[aria-current] { background-size: 100% 1px; }
   .hdr__cta {
-    padding: 0.95em 1.6em; border: 1px solid currentColor;
-    font-size: 0.64rem; letter-spacing: 0.24em; text-transform: uppercase;
-    transition: background 0.4s var(--ease), color 0.4s var(--ease);
+    padding: 0.7em 1.3em; border: 1px solid currentColor;
+    transition: background 0.4s var(--ease), color 0.4s var(--ease), border-color 0.4s var(--ease);
   }
   .hdr__cta:hover { background: var(--ink); color: var(--paper); border-color: var(--ink); }
-  .hdr--over:not(.is-scrolled) .hdr__cta:hover { background: var(--paper); color: var(--ink); border-color: var(--paper); }
+  .hdr--over:not(.is-scrolled):not(.is-open) .hdr__cta:hover { background: var(--paper); color: var(--ink); border-color: var(--paper); }
 
+  /* Language dropdown */
+  .langdd { position: relative; }
+  .langdd__btn {
+    display: flex; align-items: center; gap: 0.45rem;
+    padding: 0.4rem 0; border: 0; background: none; color: inherit; cursor: pointer;
+    font: 400 0.78rem/1 var(--font-body); letter-spacing: 0.06em;
+  }
+  .langdd__chev { width: 0.6rem; height: 0.4rem; transition: transform 0.3s var(--ease); }
+  .langdd__btn[aria-expanded='true'] .langdd__chev { transform: rotate(180deg); }
+  .langdd__list {
+    position: absolute; top: calc(100% + 0.9rem); right: -0.9rem; min-width: 10rem;
+    padding: 0.4rem 0; list-style: none;
+    background: var(--paper); color: var(--ink); border: 1px solid var(--hairline);
+    animation: dd-in 0.3s var(--ease);
+  }
+  @keyframes dd-in { from { opacity: 0; transform: translateY(-6px); } }
+  .langdd__list a { display: flex; align-items: center; gap: 0.7rem; padding: 0.55rem 1rem; font-size: 0.85rem; transition: background 0.2s; }
+  .langdd__list a:hover { background: var(--ivory); }
+  .langdd__list a[aria-current] { color: var(--plum); }
+
+  @media (max-width: 1240px) {
+    .hdr__links { display: none; }
+  }
   @media (max-width: 960px) {
-    .hdr__cta, .hdr__right .lang { display: none; }
+    .hdr__cta, .langdd { display: none; }
     .hdr__tag { display: none; }
     .hdr__burger-label { display: none; }
     .hdr__bar { height: 4.4rem; }
@@ -192,7 +237,7 @@ const main: [keyof typeof ROUTES, string][] = [
     transition: color 0.4s, padding 0.6s var(--ease);
   }
   .menu__main a:hover { color: #e9b7d2; padding-left: 0.6rem; }
-  .menu__main a[aria-current] { font-style: italic; }
+  .menu__main a[aria-current] { color: #e9b7d2; }
   .menu__num { font-family: var(--font-body); font-size: 0.62rem; letter-spacing: 0.2em; opacity: 0.5; }
   .menu__aside { align-self: end; }
   .menu__aside .eyebrow { color: rgba(255, 255, 255, 0.6); }
@@ -202,7 +247,9 @@ const main: [keyof typeof ROUTES, string][] = [
   .menu__contact { display: grid; gap: 0.45rem; margin-bottom: 2.4rem; font-size: 0.8rem; letter-spacing: 0.06em; }
   .menu__contact a { opacity: 0.7; }
   .menu__contact a:hover { opacity: 1; }
-  .lang--menu { font-size: 0.75rem; }
+  .lang { display: flex; gap: 1.4rem; font-size: 0.75rem; letter-spacing: 0.12em; }
+  .lang a { display: flex; align-items: center; gap: 0.5rem; opacity: 0.6; transition: opacity 0.3s; }
+  .lang a:hover, .lang a[aria-current] { opacity: 1; }
   @media (max-width: 860px) {
     .menu__inner { grid-template-columns: 1fr; gap: 3rem; padding-top: 6rem; }
   }

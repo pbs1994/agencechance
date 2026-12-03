@@ -49,7 +49,7 @@ export type Card = { image: string; title: string; text?: string; href: string; 
 
 export type PageData = {
   meta?: T<{ title: string; description: string }>;
-  hero: T<{ eyebrow?: string; title: string; lead?: string; cta?: Link; cta2?: Link }> & { image?: string; video?: boolean; position?: string; size?: 'full' | 'tall' };
+  hero: T<{ eyebrow?: string; title: string; lead?: string; cta?: Link; cta2?: Link; links?: Link[] }> & { image?: string; video?: boolean; position?: string; size?: 'full' | 'tall'; align?: 'center' };
   blocks: (lang: Lang) => Block[];
   image?: string;
 };

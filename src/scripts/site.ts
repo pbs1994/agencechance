@@ -5,17 +5,28 @@ declare global {
   interface Window { dataLayer: unknown[]; gtag: (...args: unknown[]) => void }
 }
 
-/* ---------- Header ---------- */
+/* ---------- Header: always sticky; transparent over the hero only while the page is at the top ---------- */
 const header = document.querySelector<HTMLElement>('[data-header]');
-let lastY = window.scrollY;
-const onScroll = () => {
-  const y = window.scrollY;
-  header?.classList.toggle('is-scrolled', y > 40);
-  header?.classList.toggle('is-hidden', y > 400 && y > lastY && !document.body.classList.contains('is-locked'));
-  lastY = y;
-};
+const onScroll = () => header?.classList.toggle('is-scrolled', window.scrollY > 8);
 window.addEventListener('scroll', onScroll, { passive: true });
 onScroll();
+
+/* ---------- Language dropdown ---------- */
+const dd = document.querySelector<HTMLElement>('[data-langdd]');
+const ddBtn = dd?.querySelector<HTMLButtonElement>('[data-langdd-btn]');
+const ddList = dd?.querySelector<HTMLElement>('[data-langdd-list]');
+const setDd = (open: boolean) => {
+  if (!ddBtn || !ddList) return;
+  ddBtn.setAttribute('aria-expanded', String(open));
+  ddList.hidden = !open;
+  header?.classList.toggle('is-open', open);
+};
+ddBtn?.addEventListener('click', () => setDd(ddList!.hidden));
+document.addEventListener('click', (e) => { if (dd && !dd.contains(e.target as Node)) setDd(false); });
+dd?.addEventListener('keydown', (e) => {
+  if (e.key === 'Escape' && !ddList!.hidden) { setDd(false); ddBtn!.focus(); }
+});
+dd?.addEventListener('focusout', (e) => { if (!dd.contains(e.relatedTarget as Node | null)) setDd(false); });
 
 /* ---------- Menu ---------- */
 const menu = document.querySelector<HTMLElement>('[data-menu]');

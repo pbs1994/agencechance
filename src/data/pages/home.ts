@@ -1,4 +1,4 @@
-import { ROUTES, type Lang } from '../../i18n';
+import { BLOG_BASE, ROUTES, type Lang } from '../../i18n';
 import type { Block, PageData } from '../../lib/blocks';
 
 const r = (k: keyof typeof ROUTES, l: Lang) => ROUTES[k][l];
@@ -10,27 +10,29 @@ export const home = {
     ru: { title: 'Agence Chance | Свадьба во Франции под ключ', description: 'Организация свадьбы во Франции: Париж, Нормандия, замки. Мультикультурные свадьбы под ключ на французском, русском и английском.' },
   },
   hero: {
-    video: true,
-    fr: {
-      eyebrow: 'Wedding planner à Paris · FR · RU · EN',
-      title: 'Un mariage, <em>deux cultures</em>, une seule histoire',
-      lead: 'Mariages franco-russes et internationaux en France — orchestrés en trois langues, du premier rendez-vous au dernier slow.',
-      cta: { label: 'Réserver une consultation', href: '#contact' },
-      cta2: { label: 'Nos mariages', href: r('portfolio', 'fr') },
-    },
+    image: 'hero-home',
+    position: '50% 40%',
+    align: 'center',
     en: {
-      eyebrow: 'Wedding planner in Paris · FR · RU · EN',
-      title: 'One wedding, <em>two cultures</em>, a single story',
-      lead: 'French-Russian and international weddings in France — orchestrated in three languages, from the first meeting to the last dance.',
-      cta: { label: 'Book a consultation', href: '#contact' },
-      cta2: { label: 'Our weddings', href: r('portfolio', 'en') },
+      title: 'Wedding in France',
+      links: [
+        { label: 'Destination wedding', href: BLOG_BASE.en + 'destination-wedding-paris/' },
+        { label: 'French-Russian wedding', href: BLOG_BASE.en + 'russian-french-marriage/' },
+      ],
+    },
+    fr: {
+      title: 'Mariage en France',
+      links: [
+        { label: 'Destination wedding', href: BLOG_BASE.fr + 'destination-wedding-paris/' },
+        { label: 'Mariage franco-russe', href: BLOG_BASE.fr + 'mariage-franco-russe/' },
+      ],
     },
     ru: {
-      eyebrow: 'Свадебное агентство в Париже · FR · RU · EN',
-      title: 'Одна свадьба, <em>две культуры</em>, одна история',
-      lead: 'Франко-русские и международные свадьбы во Франции — на трёх языках, от первой встречи до последнего танца.',
-      cta: { label: 'Записаться на консультацию', href: '#contact' },
-      cta2: { label: 'Наши свадьбы', href: r('portfolio', 'ru') },
+      title: 'Свадьба во Франции',
+      links: [
+        { label: 'Destination wedding', href: BLOG_BASE.ru + 'destination-wedding-paris/' },
+        { label: 'Франко-русская свадьба', href: BLOG_BASE.ru + 'mariage-franco-russe/' },
+      ],
     },
   },
   blocks: (l: Lang): Block[] => {

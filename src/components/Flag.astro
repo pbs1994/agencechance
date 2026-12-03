@@ -1,0 +1,24 @@
+---
+// Small inline flags for the language switcher (no emoji: Windows does not render flag emoji).
+import type { Lang } from '../i18n';
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+---
+{lang === 'fr' && (
+  <svg class="flag" viewBox="0 0 3 2" aria-hidden="true"><rect width="3" height="2" fill="#fff" /><rect width="1" height="2" fill="#002654" /><rect x="2" width="1" height="2" fill="#ce1126" /></svg>
+)}
+{lang === 'ru' && (
+  <svg class="flag" viewBox="0 0 3 2" aria-hidden="true"><rect width="3" height="2" fill="#fff" /><rect y="0.667" width="3" height="0.667" fill="#0039a6" /><rect y="1.333" width="3" height="0.667" fill="#d52b1e" /></svg>
+)}
+{lang === 'en' && (
+  <svg class="flag" viewBox="0 0 60 40" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+    <rect width="60" height="40" fill="#012169" />
+    <path d="M0 0 60 40M60 0 0 40" stroke="#fff" stroke-width="8" />
+    <path d="M0 0 60 40M60 0 0 40" stroke="#c8102e" stroke-width="2.6" />
+    <path d="M30 0v40M0 20h60" stroke="#fff" stroke-width="12" />
+    <path d="M30 0v40M0 20h60" stroke="#c8102e" stroke-width="7" />
+  </svg>
+)}
+<style>
+  .flag { display: block; flex: none; width: 1.25rem; height: 0.84rem; box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.08); }
+</style>
