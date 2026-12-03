@@ -196,7 +196,7 @@ const playLabel = { fr: 'Lire la vidéo', en: 'Play video', ru: 'Смотрет�
 
     case 'video':
       return (
-        <section class="section section--ink on-dark">
+        <section class:list={['section', b.tone ? tone(b.tone) : 'section--ink on-dark']}>
           <div class="wrap">
             <header class="blk-head center reveal">
               {b.eyebrow && <p class="eyebrow eyebrow--rule">{b.eyebrow}</p>}

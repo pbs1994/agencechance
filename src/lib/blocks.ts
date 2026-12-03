@@ -36,7 +36,7 @@ export type Block =
     }
   | { t: 'cards'; id?: string; eyebrow?: string; title?: string; lead?: string; items: Card[]; layout?: 'three' | 'two' | 'four'; tone?: Tone }
   | { t: 'gallery'; eyebrow?: string; title?: string; images: string[]; alt?: string; credit?: string }
-  | { t: 'video'; youtube: string; title: string; eyebrow?: string; credit?: string; poster?: string }
+  | { t: 'video'; youtube: string; title: string; eyebrow?: string; credit?: string; poster?: string; tone?: Tone }
   | { t: 'stats'; items: { value: string; label: string }[] }
   | { t: 'quote'; text: string; cite?: string }
   | { t: 'cta'; image: string; eyebrow?: string; title: string; text?: string; button: Link; position?: string }

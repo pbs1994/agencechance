@@ -228,7 +228,7 @@ export const home = {
     return [
       { t: 'intro', eyebrow: t.introEyebrow, text: t.intro, cta: { label: t.introCta, href: r('about', l) } },
       {
-        t: 'video', youtube: 'https://www.youtube.com/watch?v=PBzarYCaO1o', poster: 'video-presentation',
+        t: 'video', youtube: 'https://www.youtube.com/watch?v=PBzarYCaO1o', poster: 'video-presentation', tone: 'ivory',
         eyebrow: ({ en: 'Video presentation', fr: 'Présentation vidéo', ru: 'Видеопрезентация' } as const)[l],
         title: ({ en: 'Destination wedding <em>in France</em>', fr: 'Destination wedding <em>en France</em>', ru: 'Destination wedding <em>во Франции</em>' } as const)[l],
       },
