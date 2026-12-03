@@ -26,15 +26,15 @@ export const about = {
       title: pick({ fr: 'Treize ans, <em>trois langues</em>', en: 'Thirteen years, <em>three languages</em>', ru: 'Тринадцать лет, <em>три языка</em>' }, l),
       text: pick({
         fr: [
-          'Fondatrice et directrice d’Agence Chance, je travaille depuis plus de treize ans en français, en russe et en anglais.',
+          'Fondatrice et directrice d’Agence Chance, je travaille depuis plus de quatorze ans en français, en russe et en anglais.',
           'Installée en France depuis plus de vingt ans, je comprends aussi bien la culture française que la sensibilité des clients russophones. Je définis la stratégie, orchestre chaque étape et réponds du résultat — du choix du lieu jusqu’au jour J.',
         ],
         en: [
-          'Founder and director of Agence Chance, I have been working for more than thirteen years in French, Russian and English.',
+          'Founder and director of Agence Chance, I have been working for more than fourteen years in French, Russian and English.',
           'Living in France for over twenty years, I understand French culture as well as the sensitivity of Russian-speaking clients. I set the strategy, orchestrate every step and answer for the result — from choosing the venue to the day itself.',
         ],
         ru: [
-          'Я основательница и руководитель Agence Chance и уже более тринадцати лет работаю на французском, русском и английском.',
+          'Я основательница и руководитель Agence Chance и уже более четырнадцати лет работаю на французском, русском и английском.',
           'Я живу во Франции больше двадцати лет и одинаково хорошо понимаю французскую культуру и ожидания русскоязычных клиентов. Я выстраиваю стратегию, веду каждый этап и отвечаю за результат — от выбора площадки до дня свадьбы.',
         ],
       }, l),

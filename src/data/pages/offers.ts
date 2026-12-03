@@ -291,9 +291,9 @@ export const vendors = {
     {
       t: 'intro',
       text: pick({
-        fr: 'Inutile de chercher au hasard sur Internet. Nous avons vérifié, sélectionné et négocié pour vous : notre carnet est le fruit de <em>treize ans d’expérience</em>.',
-        en: 'No need to search blindly online. We have checked, selected and negotiated for you: our book is the result of <em>thirteen years of experience</em>.',
-        ru: 'Не нужно искать вслепую в интернете. Мы проверили, отобрали и договорились за вас: наша база — результат <em>тринадцати лет опыта</em>.',
+        fr: 'Inutile de chercher au hasard sur Internet. Nous avons vérifié, sélectionné et négocié pour vous : notre carnet est le fruit de <em>quatorze ans d’expérience</em>.',
+        en: 'No need to search blindly online. We have checked, selected and negotiated for you: our book is the result of <em>fourteen years of experience</em>.',
+        ru: 'Не нужно искать вслепую в интернете. Мы проверили, отобрали и договорились за вас: наша база — результат <em>четырнадцати лет опыта</em>.',
       }, l),
     },
     {
