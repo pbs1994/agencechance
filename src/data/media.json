@@ -2592,5 +2592,15 @@
    640,
    1280
   ]
+ },
+ "local:tatiana-chance-founder": {
+  "base": "tatiana-chance-founder",
+  "w": 1707,
+  "h": 2560,
+  "widths": [
+   640,
+   1280,
+   1707
+  ]
  }
 }

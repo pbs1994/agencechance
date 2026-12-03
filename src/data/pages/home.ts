@@ -234,7 +234,7 @@ export const home = {
       },
       { t: 'stats', items: t.stats.map(([value, label]) => ({ value, label })) },
       {
-        t: 'split', image: '202605-tatiana-chance-wedding-planner-in-france', alt: 'Tatiana Chance', eyebrow: t.founderEyebrow,
+        t: 'split', image: 'tatiana-chance-founder', position: '50% 30%', alt: 'Tatiana Chance', eyebrow: t.founderEyebrow,
         title: t.founderTitle, text: t.founder, cta: { label: t.founderCta, href: r('about', l) }, tone: undefined,
       },
       {
