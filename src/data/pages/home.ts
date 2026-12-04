@@ -257,6 +257,13 @@ export const home = {
         },
       },
       {
+        t: 'carousel', eyebrow: t.weddingsEyebrow, title: t.weddingsTitle,
+        items: t.weddings.map(([title, , href, image]) => ({ title, href, image })),
+        label: ({ en: 'View the wedding', fr: 'Voir le mariage', ru: 'Смотреть свадьбу' } as const)[l],
+        prev: ({ en: 'Previous', fr: 'Précédent', ru: 'Назад' } as const)[l],
+        next: ({ en: 'Next', fr: 'Suivant', ru: 'Вперёд' } as const)[l],
+      },
+      {
         t: 'cards', eyebrow: t.servicesEyebrow, title: t.servicesTitle, layout: 'three', tone: 'ivory',
         items: t.services.map(([title, text, href, image]) => ({ title, text, href, image, label: t.more })),
       },
@@ -269,10 +276,6 @@ export const home = {
       {
         t: 'cards', eyebrow: t.venuesEyebrow, title: t.venuesTitle, layout: 'three',
         items: t.venues.map(([title, meta, href, image]) => ({ title, meta, href, image })),
-      },
-      {
-        t: 'cards', eyebrow: t.weddingsEyebrow, title: t.weddingsTitle, layout: 'four', tone: 'ivory',
-        items: t.weddings.map(([title, meta, href, image]) => ({ title, meta, href, image })),
       },
       { t: 'reviews' },
       { t: 'steps', eyebrow: t.stepsEyebrow, title: t.stepsTitle, items: t.steps.map(([title, text]) => ({ title, text })) },

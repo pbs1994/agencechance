@@ -151,6 +151,18 @@ document.querySelectorAll<HTMLElement>('[data-slider]').forEach((root) => {
   const step = () => (track.firstElementChild as HTMLElement | null)?.getBoundingClientRect().width ?? 300;
   root.querySelector('[data-prev]')?.addEventListener('click', () => track.scrollBy({ left: -step(), behavior: 'smooth' }));
   root.querySelector('[data-next]')?.addEventListener('click', () => track.scrollBy({ left: step(), behavior: 'smooth' }));
+  const bar = root.querySelector<HTMLElement>('[data-progress]');
+  if (bar) {
+    const update = () => {
+      const max = track.scrollWidth - track.clientWidth;
+      const share = track.clientWidth / track.scrollWidth;
+      bar.style.width = `${share * 100}%`;
+      bar.style.left = `${max > 0 ? (track.scrollLeft / max) * (1 - share) * 100 : 0}%`;
+    };
+    track.addEventListener('scroll', update, { passive: true });
+    window.addEventListener('resize', update);
+    update();
+  }
 });
 
 export {};
