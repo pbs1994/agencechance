@@ -42,7 +42,7 @@ const { kind, key, lang, post, doc } = Astro.props as {
   doc?: Awaited<ReturnType<typeof getCollection<'legal'>>>[number];
 };
 
-const meta = key ? (legacyMeta as Record<string, Record<Lang, { title: string; description: string }>>)[key]?.[lang] : undefined;
+const meta = key ? ((legacyMeta as Record<string, Record<Lang, { title: string; description: string }>>)[key]?.[lang] ?? PAGES[key]?.meta?.[lang]) : undefined;
 const alternatesFor = (k: RouteKey) => ROUTES[k];
 const t = UI.blog[lang];
 const homeLabel = 'Agence Chance';
@@ -74,7 +74,7 @@ if (kind === 'post' && post) {
 let LegalContent: typeof Content;
 if (kind === 'legal' && doc) ({ Content: LegalContent } = await render(doc));
 
-const pageName = (k: RouteKey) => (legacyMeta as any)[k]?.[lang]?.title?.replace(/\s*\|\s*Agence Chance$/, '') ?? k;
+const pageName = (k: RouteKey) => ((legacyMeta as any)[k]?.[lang]?.title ?? PAGES[k]?.meta?.[lang]?.title)?.replace(/\s*\|\s*Agence Chance$/, '') ?? k;
 const schema =
   key === 'home'
     ? [orgSchema(lang)]
@@ -100,8 +100,8 @@ const schema =
         : [];
 ---
 {kind === 'page' && page && meta && (
-  <Base lang={lang} title={meta.title} description={meta.description} alternates={alternatesFor(key!)} overHero schema={schema} image={page.hero.image ? src(page.hero.image, 1280) : undefined}>
-    <Hero
+  <Base lang={lang} title={meta.title} description={meta.description} alternates={alternatesFor(key!)} overHero={!!page.hero} schema={schema} image={page.hero?.image ? src(page.hero.image, 1280) : page.image ? src(page.image, 1280) : undefined}>
+    {page.hero && <Hero
       video={page.hero.video}
       image={page.hero.image}
       position={page.hero.position}
@@ -114,7 +114,7 @@ const schema =
       links={page.hero[lang].links}
       align={page.hero.align}
       scrollLabel={key === 'home' ? ({ fr: 'Découvrir', en: 'Scroll', ru: 'Листайте' })[lang] : undefined}
-    />
+    />}
     <Blocks blocks={blocks} lang={lang} />
     {blocksAfter.length > 0 && <Blocks blocks={blocksAfter} lang={lang} />}
   </Base>

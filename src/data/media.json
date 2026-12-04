@@ -2602,5 +2602,54 @@
    1280,
    1707
   ]
+ },
+ "local:fr-ru-art-de-vivre": {
+  "base": "fr-ru-art-de-vivre",
+  "w": 1708,
+  "h": 2560,
+  "widths": [
+   640,
+   1280,
+   1708
+  ]
+ },
+ "local:fr-ru-slavic-traditions": {
+  "base": "fr-ru-slavic-traditions",
+  "w": 1708,
+  "h": 2560,
+  "widths": [
+   640,
+   1280,
+   1708
+  ]
+ },
+ "local:fr-ru-wedding-host": {
+  "base": "fr-ru-wedding-host",
+  "w": 1708,
+  "h": 2560,
+  "widths": [
+   640,
+   1280,
+   1708
+  ]
+ },
+ "local:fr-ru-multilingual-vendors": {
+  "base": "fr-ru-multilingual-vendors",
+  "w": 1707,
+  "h": 2559,
+  "widths": [
+   640,
+   1280,
+   1707
+  ]
+ },
+ "local:video-franco-russian": {
+  "base": "video-franco-russian",
+  "w": 1280,
+  "h": 720,
+  "widths": [
+   640,
+   1280
+  ]
  }
 }

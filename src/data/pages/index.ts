@@ -5,6 +5,7 @@ import { about, contacts } from './about';
 import { services, planning, coordination, host, vendors, proposal, forTwo, weekend, anniversary } from './offers';
 import { venuesHub, venuePages } from './venues';
 import { portfolio, couplePages } from './portfolio';
+import { francoRussian } from './franco-russian';
 
 /** Block-based pages. Blog and legal pages have their own templates. */
 export const PAGES: Partial<Record<RouteKey, PageData>> = {
@@ -22,6 +23,7 @@ export const PAGES: Partial<Record<RouteKey, PageData>> = {
   anniversary,
   venues: venuesHub,
   ...venuePages,
+  francoRussian,
   portfolio,
   ...couplePages,
 };

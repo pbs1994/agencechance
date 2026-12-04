@@ -17,21 +17,21 @@ export const home = {
       title: '<span class="hero__brand">Agence Chance</span> <span class="hero__line">Wedding in France</span>',
       links: [
         { label: 'Destination wedding', href: BLOG_BASE.en + 'destination-wedding-paris/' },
-        { label: 'Franco-Russian wedding', href: BLOG_BASE.en + 'russian-french-marriage/' },
+        { label: 'Franco-Russian wedding', href: ROUTES.francoRussian.en },
       ],
     },
     fr: {
       title: '<span class="hero__brand">Agence Chance</span> <span class="hero__line">Mariage en France</span>',
       links: [
         { label: 'Destination wedding', href: BLOG_BASE.fr + 'destination-wedding-paris/' },
-        { label: 'Mariage franco-russe', href: BLOG_BASE.fr + 'mariage-franco-russe/' },
+        { label: 'Mariage franco-russe', href: ROUTES.francoRussian.fr },
       ],
     },
     ru: {
       title: '<span class="hero__brand">Agence Chance</span> <span class="hero__line">Свадьба во Франции</span>',
       links: [
         { label: 'Destination wedding', href: BLOG_BASE.ru + 'destination-wedding-paris/' },
-        { label: 'Франко-русская свадьба', href: BLOG_BASE.ru + 'mariage-franco-russe/' },
+        { label: 'Франко-русская свадьба', href: ROUTES.francoRussian.ru },
       ],
     },
   },

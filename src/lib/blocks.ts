@@ -37,13 +37,14 @@ export type Block =
     }
   | { t: 'cards'; id?: string; eyebrow?: string; title?: string; lead?: string; items: Card[]; layout?: 'three' | 'two' | 'four'; tone?: Tone }
   | { t: 'gallery'; eyebrow?: string; title?: string; images: string[]; alt?: string; credit?: string }
-  | { t: 'video'; youtube: string; title?: string; eyebrow?: string; credit?: string; poster?: string; tone?: Tone }
+  | { t: 'video'; youtube: string; title?: string; h1?: boolean; eyebrow?: string; credit?: string; poster?: string; tone?: Tone }
   | { t: 'carousel'; eyebrow?: string; title?: string; items: { title: string; href: string; image: string; alt?: string }[]; label: string; prev: string; next: string; tone?: Tone }
   | { t: 'stats'; items: { value: string; label: string }[] }
   | { t: 'quote'; text: string; cite?: string }
   | { t: 'cta'; image: string; eyebrow?: string; title: string; text?: string; button: Link; position?: string }
   | { t: 'contact'; title?: string; lead?: string }
   | { t: 'reviews'; eyebrow?: string; title?: string }
+  | { t: 'pillars'; eyebrow?: string; title?: string; items: { id: string; label: string; title: string; text: string; image: string; alt?: string }[]; tone?: Tone }
   | { t: 'faq'; eyebrow?: string; title?: string; items: { q: string; a: string }[]; tone?: Tone }
   | { t: 'prose'; eyebrow?: string; title?: string; html: string; tone?: Tone };
 
@@ -52,7 +53,7 @@ export type Card = { image: string; title: string; text?: string; href: string; 
 
 export type PageData = {
   meta?: T<{ title: string; description: string }>;
-  hero: T<{ eyebrow?: string; title: string; lead?: string; cta?: Link; cta2?: Link; links?: Link[] }> & { image?: string; video?: boolean; position?: string; size?: 'full' | 'tall'; align?: 'center' };
+  hero?: T<{ eyebrow?: string; title: string; lead?: string; cta?: Link; cta2?: Link; links?: Link[] }> & { image?: string; video?: boolean; position?: string; size?: 'full' | 'tall'; align?: 'center' };
   blocks: (lang: Lang) => Block[];
   image?: string;
 };
