@@ -228,7 +228,7 @@ export const home = {
     return [
       { t: 'intro', eyebrow: t.introEyebrow, text: t.intro, cta: { label: t.introCta, href: r('about', l) } },
       {
-        t: 'video', youtube: 'https://www.youtube.com/watch?v=PBzarYCaO1o', poster: 'video-presentation', tone: 'ivory',
+        t: 'video', youtube: 'https://www.youtube.com/watch?v=PBzarYCaO1o', poster: 'video-presentation-2', tone: 'ivory',
       },
       { t: 'stats', items: t.stats.map(([value, label]) => ({ value, label })) },
       {
