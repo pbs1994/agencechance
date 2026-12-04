@@ -115,7 +115,7 @@ const playLabel = { fr: 'Lire la vidéo', en: 'Play video', ru: 'Смотрет�
     case 'pricing':
       return (
         <section class="section section--ivory" id="pricing">
-          <div class="wrap blk-price">
+          <div class:list={['wrap', 'blk-price', { 'blk-price--solo': !b.includes && !b.extras }]}>
             <div class="blk-price__main reveal">
               {b.eyebrow && <p class="eyebrow eyebrow--rule">{b.eyebrow}</p>}
               <h2 class="h2" set:html={b.title} />
@@ -124,7 +124,7 @@ const playLabel = { fr: 'Lire la vidéo', en: 'Play video', ru: 'Смотрет�
               {b.text?.map((p) => <p set:html={p} />)}
               {b.cta && <div class="actions"><a class="btn btn--dark" href={b.cta.href}>{b.cta.label}</a></div>}
             </div>
-            <div class="blk-price__lists reveal">
+            {(b.includes || b.extras) && <div class="blk-price__lists reveal">
               {b.includes && (
                 <div>
                   <p class="eyebrow">{b.includes.title}</p>
@@ -137,7 +137,7 @@ const playLabel = { fr: 'Lire la vidéo', en: 'Play video', ru: 'Смотрет�
                   <ul class="dash">{b.extras.items.map((li) => <li set:html={li} />)}</ul>
                 </div>
               )}
-            </div>
+            </div>}
           </div>
         </section>
       );
@@ -344,6 +344,11 @@ const playLabel = { fr: 'Lire la vidéo', en: 'Play video', ru: 'Смотрет�
   .blk-price__lists { display: grid; gap: 3rem; align-content: start; }
   .blk-price__lists .dash { margin-top: 0; font-size: 0.92rem; }
   @media (max-width: 860px) { .blk-price { grid-template-columns: 1fr; } }
+  /* Single-column variant (no lists): centred, like the intro */
+  .blk-price--solo { grid-template-columns: 1fr; max-width: calc(46rem + 2 * var(--gutter)); text-align: center; }
+  .blk-price--solo .eyebrow--rule { justify-content: center; }
+  .blk-price--solo .eyebrow--rule::after { content: ''; width: 2.6rem; height: 1px; background: currentColor; opacity: 0.6; }
+  .blk-price--solo .actions { justify-content: center; }
 
   /* ---- cards ---- */
   .blk-cards { list-style: none; display: grid; gap: clamp(2.5rem, 4vw, 3.5rem) clamp(1.5rem, 3vw, 2.5rem); }

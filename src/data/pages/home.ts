@@ -238,6 +238,25 @@ export const home = {
         title: t.founderTitle, text: t.founder, cta: { label: t.founderCta, href: r('about', l) }, tone: undefined,
       },
       {
+        t: 'pricing',
+        eyebrow: ({ en: 'Prices', fr: 'Tarifs', ru: 'Цены' } as const)[l],
+        title: ({ en: 'Agency <em>fee</em>', fr: 'Nos <em>honoraires</em>', ru: 'Гонорар <em>агентства</em>' } as const)[l],
+        price: ({
+          en: '10% <small>of the overall wedding budget</small>',
+          fr: '10 % <small>du budget global du mariage</small>',
+          ru: '10 % <small>от общего бюджета свадьбы</small>',
+        } as const)[l],
+        text: [({
+          en: 'Our expertise in venue and vendor selection is included in our wedding planning services, designed for weddings and wedding weekends with an overall budget starting at €60,000, excluding attire and rings.',
+          fr: 'Notre expertise dans le choix des lieux et des prestataires est incluse dans nos prestations de wedding planning, conçues pour les mariages et les week-ends de mariage dont le budget global commence à 60 000 €, hors tenues et alliances.',
+          ru: 'Наша экспертиза в подборе площадок и подрядчиков входит в услуги по организации свадьбы. Мы работаем со свадьбами и свадебными выходными с общим бюджетом от 60 000 € без учёта нарядов и колец.',
+        } as const)[l]],
+        cta: {
+          label: ({ en: 'See the detailed description of our services', fr: 'Voir le détail de nos services', ru: 'Подробнее о наших услугах' } as const)[l],
+          href: r('services', l),
+        },
+      },
+      {
         t: 'cards', eyebrow: t.servicesEyebrow, title: t.servicesTitle, layout: 'three', tone: 'ivory',
         items: t.services.map(([title, text, href, image]) => ({ title, text, href, image, label: t.more })),
       },
