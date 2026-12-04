@@ -1,4 +1,4 @@
-import type { Lang } from '../../i18n';
+import { ROUTES, type Lang } from '../../i18n';
 import type { Block, PageData } from '../../lib/blocks';
 
 /** Franco-Russian (multicultural) weddings: video first, then intro and the four must-haves. */
@@ -54,6 +54,7 @@ const t = {
 } as const;
 
 const ids = ['art-de-vivre', 'slavic-traditions', 'wedding-host', 'multilingual-vendors'];
+const hostLink = { en: 'Discover our wedding host service', fr: 'Découvrir notre maître de cérémonie', ru: 'Подробнее о ведущем на свадьбу' } as const;
 const images = ['fr-ru-art-de-vivre', 'fr-ru-slavic-traditions', 'fr-ru-wedding-host', 'fr-ru-multilingual-vendors'];
 
 export const francoRussian: PageData = {
@@ -70,7 +71,7 @@ export const francoRussian: PageData = {
       { t: 'intro', text: c.intro.map((p) => `<p>${p}</p>`).join('') },
       {
         t: 'pillars', eyebrow: c.mustEyebrow, title: c.mustTitle, tone: 'ivory',
-        items: c.items.map(([label, title, text], i) => ({ id: ids[i], label, title, text: `<p>${text}</p>`, image: images[i] })),
+        items: c.items.map(([label, title, text], i) => ({ id: ids[i], label, title, text: `<p>${text}</p>`, image: images[i], cta: ids[i] === 'wedding-host' ? { label: hostLink[l], href: ROUTES.host[l] } : undefined })),
       },
     ];
   },

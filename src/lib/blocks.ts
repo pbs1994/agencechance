@@ -44,7 +44,7 @@ export type Block =
   | { t: 'cta'; image: string; eyebrow?: string; title: string; text?: string; button: Link; position?: string }
   | { t: 'contact'; title?: string; lead?: string }
   | { t: 'reviews'; eyebrow?: string; title?: string }
-  | { t: 'pillars'; eyebrow?: string; title?: string; items: { id: string; label: string; title: string; text: string; image: string; alt?: string }[]; tone?: Tone }
+  | { t: 'pillars'; eyebrow?: string; title?: string; items: { id: string; label: string; title: string; text: string; image: string; alt?: string; cta?: Link }[]; tone?: Tone }
   | { t: 'faq'; eyebrow?: string; title?: string; items: { q: string; a: string }[]; tone?: Tone }
   | { t: 'prose'; eyebrow?: string; title?: string; html: string; tone?: Tone };
 
