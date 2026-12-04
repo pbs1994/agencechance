@@ -10,6 +10,7 @@ export type Block =
       alt?: string;
       eyebrow?: string;
       title: string;
+      subtitle?: string;
       text?: string[];
       list?: string[];
       cta?: Link;

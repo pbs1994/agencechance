@@ -12,9 +12,9 @@ const cols = {
   ru: { agency: 'Агентство', services: 'Услуги', contact: 'Контакты' },
 }[lang];
 const svc = {
-  fr: [['planning', 'Organisation clé en main'], ['host', 'Maître de cérémonie'], ['coordination', 'Coordination du jour J'], ['vendors', 'Prestataires'], ['proposal', 'Demande en mariage'], ['forTwo', 'Mariage à deux']],
-  en: [['planning', 'Full planning'], ['host', 'Wedding host'], ['coordination', 'Day-of coordination'], ['vendors', 'Vendors'], ['proposal', 'Proposal in Paris'], ['forTwo', 'Wedding for two']],
-  ru: [['planning', 'Свадьба под ключ'], ['host', 'Ведущий'], ['coordination', 'Координация'], ['vendors', 'Подрядчики'], ['proposal', 'Предложение'], ['forTwo', 'Свадьба для двоих']],
+  fr: [['planning', 'Organisation clé en main'], ['host', 'Maître de cérémonie'], ['coordination', 'Coordination du jour J'], ['vendors', 'Prestataires'], ['forTwo', 'Mariage à deux']],
+  en: [['planning', 'Full planning'], ['host', 'Wedding host'], ['coordination', 'Day-of coordination'], ['vendors', 'Vendors'], ['forTwo', 'Wedding for two']],
+  ru: [['planning', 'Свадьба под ключ'], ['host', 'Ведущий'], ['coordination', 'Координация'], ['vendors', 'Подрядчики'], ['forTwo', 'Свадьба для двоих']],
 }[lang] as [keyof typeof ROUTES, string][];
 ---
 <footer class="ftr">
@@ -24,7 +24,7 @@ const svc = {
         <img src="/brand/mark-plum.png" width="290" height="231" alt="" loading="lazy" />
         <span>Agence Chance</span>
       </a>
-      <p class="ftr__tagline">{f.tagline}<br /><em>Paris · Normandie · France</em></p>
+      <p class="ftr__tagline">{f.tagline}<br /><em>{lang === 'fr' ? 'Paris · Normandie · France' : 'Paris · Normandy · France'}</em></p>
     </div>
 
     <div class="ftr__grid">

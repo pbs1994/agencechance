@@ -45,10 +45,10 @@ export const home = {
         founderEyebrow: 'La fondatrice',
         founderTitle: 'Tatiana <em>Chance</em>',
         founder: [
-          'Vingt ans en France, quatorze ans d’événements, un double regard culturel. Tatiana comprend aussi bien les codes français que la sensibilité de ses clients russophones.',
+          '23 ans en France, 14 ans dans l’événementiel et un parcours dans la diplomatie. Tatiana allie une connaissance approfondie de la culture française et du marché du mariage à une sensibilité naturelle envers la clientèle russophone et à un regard international, nourri des codes du mariage européens et anglo-américains.',
           'Elle dirige personnellement chaque projet — et limite volontairement le nombre de mariages par an.',
         ],
-        founderCta: 'Son histoire',
+        founderSub: 'Tatiana Balduc — fondatrice d’Agence Chance',
         servicesEyebrow: 'Nos services',
         servicesTitle: 'Trois façons de <em>vous accompagner</em>',
         services: [
@@ -107,10 +107,10 @@ export const home = {
         founderEyebrow: 'The founder',
         founderTitle: 'Tatiana <em>Chance</em>',
         founder: [
-          'Twenty years in France, fourteen years of events, two cultures at heart. Tatiana understands French codes as well as the sensitivity of Russian-speaking clients.',
+          '23 years in France, 14 years in event planning, and a diplomatic background. Tatiana combines an in-depth understanding of French culture and the wedding market with a natural sensitivity to Russian-speaking clients and an international perspective shaped by European and Anglo-American wedding codes.',
           'She personally leads every project — and deliberately limits the number of weddings each year.',
         ],
-        founderCta: 'Her story',
+        founderSub: 'Tatiana Balduc — Founder of Agence Chance',
         servicesEyebrow: 'Our services',
         servicesTitle: 'Three ways <em>we can help</em>',
         services: [
@@ -169,10 +169,10 @@ export const home = {
         founderEyebrow: 'Основательница',
         founderTitle: 'Татьяна <em>Шанс</em>',
         founder: [
-          'Двадцать лет во Франции, четырнадцать лет в событиях, двойной культурный взгляд. Татьяна одинаково понимает французские правила и ожидания русскоязычных клиентов.',
+          '23 года во Франции, 14 лет в организации мероприятий и дипломатический опыт. Татьяна сочетает глубокое понимание французской культуры и свадебного рынка с природной чуткостью к русскоязычным клиентам и международным взглядом, сформированным европейскими и англо-американскими свадебными традициями.',
           'Она лично ведёт каждый проект — и сознательно ограничивает число свадеб в год.',
         ],
-        founderCta: 'Её история',
+        founderSub: 'Татьяна Бальдюк — основательница Agence Chance',
         servicesEyebrow: 'Услуги',
         servicesTitle: 'Три формата <em>сопровождения</em>',
         services: [
@@ -229,11 +229,12 @@ export const home = {
       { t: 'intro', eyebrow: t.introEyebrow, text: t.intro, cta: { label: t.introCta, href: r('about', l) } },
       {
         t: 'video', youtube: 'https://www.youtube.com/watch?v=PBzarYCaO1o', poster: 'video-presentation-2', tone: 'ivory',
+        eyebrow: ({ en: 'Video presentation', fr: 'Présentation vidéo', ru: 'Видеопрезентация' } as const)[l],
       },
       { t: 'stats', items: t.stats.map(([value, label]) => ({ value, label })) },
       {
-        t: 'split', image: 'tatiana-chance-founder', position: '50% 30%', alt: 'Tatiana Chance', eyebrow: t.founderEyebrow,
-        title: t.founderTitle, text: t.founder, cta: { label: t.founderCta, href: r('about', l) }, tone: undefined,
+        t: 'split', image: 'tatiana-chance-founder-2', position: '50% 30%', alt: 'Tatiana Chance', eyebrow: t.founderEyebrow,
+        title: t.founderTitle, subtitle: t.founderSub, text: t.founder, tone: undefined,
       },
       {
         t: 'pricing',

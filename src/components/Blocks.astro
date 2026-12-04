@@ -41,6 +41,7 @@ const playLabel = { fr: 'Lire la vidéo', en: 'Play video', ru: 'Смотрет�
             <div class="blk-split__text reveal">
               {b.eyebrow && <p class="eyebrow eyebrow--rule">{b.eyebrow}</p>}
               <h2 class="h2" set:html={b.title} />
+              {b.subtitle && <p class="blk-split__sub">{b.subtitle}</p>}
               <div class="blk-split__body">
                 {b.text?.map((p) => <p set:html={p} />)}
                 {b.list && <ul class="dash">{b.list.map((li) => <li set:html={li} />)}</ul>}
@@ -198,10 +199,10 @@ const playLabel = { fr: 'Lire la vidéo', en: 'Play video', ru: 'Смотрет�
       return (
         <section class:list={['section', b.tone ? tone(b.tone) : 'section--ink on-dark']}>
           <div class="wrap">
-            {b.title && (
-              <header class="blk-head center reveal">
+            {(b.title || b.eyebrow) && (
+              <header class:list={['blk-head center reveal', { 'blk-head--eyebrow': !b.title }]}>
                 {b.eyebrow && <p class="eyebrow eyebrow--rule">{b.eyebrow}</p>}
-                <h2 class="h2" set:html={b.title} />
+                {b.title && <h2 class="h2" set:html={b.title} />}
               </header>
             )}
             <div class="blk-video reveal">
@@ -344,6 +345,8 @@ const playLabel = { fr: 'Lire la vidéo', en: 'Play video', ru: 'Смотрет�
   /* ---- shared ---- */
   .blk-head { max-width: 46rem; margin-bottom: clamp(3rem, 6vw, 5rem); }
   .blk-head.center { margin-inline: auto; }
+  .blk-head--eyebrow { margin-bottom: clamp(1.6rem, 3vw, 2.4rem); }
+  .blk-split__sub { margin-top: 0.9rem; font-size: 0.78rem; letter-spacing: 0.16em; text-transform: uppercase; color: var(--stone); }
   .blk-head__lead { margin-top: 1.6rem; color: var(--ink-80); }
   .section--ink .blk-head__lead { color: rgba(255,255,255,.8); }
   :global(.dash) { list-style: none; display: grid; gap: 0.75rem; margin-top: 1.4rem; }

@@ -5,17 +5,17 @@ import type { Lang } from '../i18n';
 interface Props { lang: Lang; eyebrow?: string; title?: string }
 const { lang, eyebrow, title } = Astro.props;
 const t = {
-  fr: { eyebrow: 'Avis Google', title: 'Ils nous ont confié <em>leur jour</em>', prev: 'Précédent', next: 'Suivant', excellent: 'Excellent', based: (n: number) => `Basé sur <b>${n} avis</b>`, more: 'Lire la suite', less: 'Réduire', verified: 'Avis vérifié', stars: '5 étoiles sur 5' },
-  en: { eyebrow: 'Google reviews', title: 'They trusted us with <em>their day</em>', prev: 'Previous', next: 'Next', excellent: 'Excellent', based: (n: number) => `Based on <b>${n} reviews</b>`, more: 'Read more', less: 'Show less', verified: 'Verified review', stars: '5 out of 5 stars' },
-  ru: { eyebrow: 'Отзывы Google', title: 'Нам доверили <em>свой день</em>', prev: 'Назад', next: 'Вперёд', excellent: 'Отлично', based: (n: number) => `На основе <b>${n} отзывов</b>`, more: 'Читать полностью', less: 'Свернуть', verified: 'Проверенный отзыв', stars: '5 звёзд из 5' },
+  fr: { eyebrow: 'Avis Google', prev: 'Précédent', next: 'Suivant', excellent: 'Excellent', based: (n: number) => `Basé sur <b>${n} avis</b>`, more: 'Lire la suite', less: 'Réduire', verified: 'Avis vérifié', stars: '5 étoiles sur 5' },
+  en: { eyebrow: 'Google reviews', prev: 'Previous', next: 'Next', excellent: 'Excellent', based: (n: number) => `Based on <b>${n} reviews</b>`, more: 'Read more', less: 'Show less', verified: 'Verified review', stars: '5 out of 5 stars' },
+  ru: { eyebrow: 'Отзывы Google', prev: 'Назад', next: 'Вперёд', excellent: 'Отлично', based: (n: number) => `На основе <b>${n} отзывов</b>`, more: 'Читать полностью', less: 'Свернуть', verified: 'Проверенный отзыв', stars: '5 звёзд из 5' },
 }[lang];
 const AVATAR = ['#5e35b1', '#00897b', '#c0392b', '#3949ab', '#8e24aa', '#6d4c41', '#00796b'];
 ---
 <section class="section section--tight section--sand rv" data-slider>
   <div class="wrap rv__grid">
     <header class="rv__head reveal">
-      <p class="eyebrow eyebrow--rule">{eyebrow ?? t.eyebrow}</p>
-      <h2 class="h2" set:html={title ?? t.title} />
+      <h2 class="eyebrow eyebrow--rule rv__eyebrow">{eyebrow ?? t.eyebrow}</h2>
+      {title && <h2 class="h2" set:html={title} />}
       <div class="rv__badge" aria-label={`Google · ${REVIEW_RATING}/5 · ${REVIEW_TOTAL}`}>
         <p class="rv__excellent">{t.excellent}</p>
         <p class="rv__stars rv__stars--lg" aria-hidden="true">★★★★★</p>
