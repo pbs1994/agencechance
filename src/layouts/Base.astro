@@ -7,6 +7,7 @@ import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 import Consent from '../components/Consent.astro';
 import Lightbox from '../components/Lightbox.astro';
+import ContactDrawer from '../components/ContactDrawer.astro';
 import { HTML_LANG, LOCALE, LANGS, type Lang, type T } from '../i18n';
 
 interface Props {
@@ -89,6 +90,7 @@ const ADS = 'AW-17852208284';
     <Footer lang={lang} />
     <Consent lang={lang} />
     <Lightbox />
+    <ContactDrawer lang={lang} />
     <script>
       import '../scripts/site.ts';
     </script>

@@ -198,10 +198,12 @@ const playLabel = { fr: 'Lire la vidéo', en: 'Play video', ru: 'Смотрет�
       return (
         <section class:list={['section', b.tone ? tone(b.tone) : 'section--ink on-dark']}>
           <div class="wrap">
-            <header class="blk-head center reveal">
-              {b.eyebrow && <p class="eyebrow eyebrow--rule">{b.eyebrow}</p>}
-              <h2 class="h2" set:html={b.title} />
-            </header>
+            {b.title && (
+              <header class="blk-head center reveal">
+                {b.eyebrow && <p class="eyebrow eyebrow--rule">{b.eyebrow}</p>}
+                <h2 class="h2" set:html={b.title} />
+              </header>
+            )}
             <div class="blk-video reveal">
               <button class="blk-video__btn" type="button" data-yt={ytId(b.youtube)} aria-label={playLabel}>
                 <img src={b.poster ? src(b.poster, 1920) : `https://i.ytimg.com/vi/${ytId(b.youtube)}/maxresdefault.jpg`} alt="" loading="lazy" />
@@ -285,6 +287,30 @@ const playLabel = { fr: 'Lire la vidéo', en: 'Play video', ru: 'Смотрет�
 
     case 'reviews':
       return <Reviews lang={lang} eyebrow={b.eyebrow} title={b.title} />;
+
+    case 'faq':
+      return (
+        <section class:list={['section', tone(b.tone)]} id="faq">
+          <div class="wrap blk-faq">
+            <header class="blk-head center reveal">
+              {b.eyebrow && <p class="eyebrow eyebrow--rule">{b.eyebrow}</p>}
+              {b.title && <h2 class="h2" set:html={b.title} />}
+            </header>
+            <div class="blk-faq__list reveal">
+              {b.items.map((it) => (
+                <details class="blk-faq__item">
+                  <summary><span set:html={it.q} /><span class="blk-faq__icon" aria-hidden="true"></span></summary>
+                  <div class="blk-faq__a" set:html={it.a} />
+                </details>
+              ))}
+            </div>
+          </div>
+          <script type="application/ld+json" set:html={JSON.stringify({
+            '@context': 'https://schema.org', '@type': 'FAQPage',
+            mainEntity: b.items.map((it) => ({ '@type': 'Question', name: it.q.replace(/<[^>]+>/g, ''), acceptedAnswer: { '@type': 'Answer', text: it.a.replace(/<[^>]+>/g, '') } })),
+          })} />
+        </section>
+      );
 
     case 'prose':
       return (
@@ -438,6 +464,21 @@ const playLabel = { fr: 'Lire la vidéo', en: 'Play video', ru: 'Смотрет�
   /* ---- video ---- */
   .blk-video { position: relative; aspect-ratio: 16 / 9; background: #000; }
   .blk-video :global(iframe), .blk-video__btn { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+  .blk-faq__list { max-width: 52rem; margin-inline: auto; border-top: 1px solid var(--hairline); }
+  .blk-faq__item { border-bottom: 1px solid var(--hairline); }
+  .blk-faq__item summary {
+    display: flex; justify-content: space-between; align-items: center; gap: 2rem;
+    padding: 1.5rem 0; cursor: pointer; list-style: none;
+    font-family: var(--font-display); font-size: clamp(1.05rem, 1.5vw, 1.25rem); line-height: 1.4;
+  }
+  .blk-faq__item summary::-webkit-details-marker { display: none; }
+  .blk-faq__item summary:hover { color: var(--plum); }
+  .blk-faq__icon { position: relative; flex: none; width: 0.9rem; height: 0.9rem; }
+  .blk-faq__icon::before, .blk-faq__icon::after { content: ''; position: absolute; left: 0; top: 50%; width: 100%; height: 1px; background: currentColor; transition: transform 0.4s var(--ease); }
+  .blk-faq__icon::after { transform: rotate(90deg); }
+  .blk-faq__item[open] .blk-faq__icon::after { transform: rotate(0deg); }
+  .blk-faq__a { padding: 0 3rem 1.7rem 0; color: var(--ink-80); line-height: 1.75; }
+  .blk-faq__a :global(p + p) { margin-top: 0.8rem; }
   .blk-video__btn { padding: 0; cursor: pointer; background: #000; }
   .blk-video__btn img { width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: opacity 0.6s; }
   .blk-video__btn:hover img { opacity: 1; }

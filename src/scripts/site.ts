@@ -52,6 +52,32 @@ document.addEventListener('keydown', (e) => {
   if (e.key === 'Escape' && menu && !menu.hidden) setMenu(false);
 });
 
+/* ---------- Contact drawer (header "Contact us" + floating button) ---------- */
+const cd = document.querySelector<HTMLDialogElement>('[data-cdrawer]');
+if (cd) {
+  let opener: HTMLElement | null = null;
+  const closeCd = () => {
+    if (!cd.open) return;
+    cd.classList.remove('is-open');
+    document.body.classList.remove('is-locked');
+    const done = () => { cd.close(); opener?.focus(); };
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) done();
+    else setTimeout(done, 450);
+  };
+  document.querySelectorAll<HTMLElement>('[data-cdrawer-open]').forEach((b) =>
+    b.addEventListener('click', (e) => {
+      e.preventDefault();
+      opener = b;
+      cd.showModal();
+      document.body.classList.add('is-locked');
+      requestAnimationFrame(() => cd.classList.add('is-open'));
+    }),
+  );
+  cd.querySelector('[data-cdrawer-close]')?.addEventListener('click', closeCd);
+  cd.addEventListener('cancel', (e) => { e.preventDefault(); closeCd(); });
+  cd.addEventListener('click', (e) => { if (e.target === cd) closeCd(); });
+}
+
 /* ---------- Reveal ---------- */
 const io = new IntersectionObserver(
   (entries) => entries.forEach((e) => {
@@ -134,7 +160,7 @@ document.querySelectorAll<HTMLFormElement>('form[data-contact]').forEach((form) 
       form.reset();
       status.textContent = form.dataset.ok ?? 'OK';
       status.dataset.state = 'ok';
-      window.dataLayer?.push({ event: 'generate_lead', form_id: 'contact', page_path: location.pathname });
+      window.dataLayer?.push({ event: 'generate_lead', form_id: form.dataset.form ?? 'contact', page_path: location.pathname });
     } catch {
       status.textContent = form.dataset.error ?? 'Error';
       status.dataset.state = 'error';

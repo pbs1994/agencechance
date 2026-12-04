@@ -45,6 +45,11 @@ $lead = [
     'date'    => $field('date', 60),
     'guests'  => $field('guests', 20),
     'place'   => $field('place', 120),
+    'country' => $field('country', 80),
+    'lang_groom'  => $field('lang_groom', 80),
+    'lang_bride'  => $field('lang_bride', 80),
+    'lang_guests' => $field('lang_guests', 120),
+    'budget'  => $field('budget', 60),
     'message' => $field('message', 4000),
     'lang'    => $field('lang', 5),
     'page'    => $field('page', 200),
@@ -66,11 +71,13 @@ $subject = $prefix . 'Nouvelle demande — ' . $lead['name'] . ($lead['date'] ? 
 
 $labels = [
     'name' => 'Nom', 'email' => 'E-mail', 'phone' => 'Téléphone', 'date' => 'Date', 'guests' => 'Invités',
-    'place' => 'Lieu / région', 'message' => 'Message', 'lang' => 'Langue', 'page' => 'Page',
+    'place' => 'Lieu / région', 'country' => 'Pays',
+    'lang_groom' => 'Langues marié', 'lang_bride' => 'Langues mariée', 'lang_guests' => 'Langues invités', 'budget' => 'Budget',
+    'message' => 'Message', 'lang' => 'Langue', 'page' => 'Page',
 ];
 $body = '';
 foreach ($labels as $k => $label) {
-    if ($lead[$k] !== '') $body .= str_pad($label . ':', 14) . $lead[$k] . "\n";
+    if ($lead[$k] !== '') $body .= str_pad($label . ':', 17) . $lead[$k] . "\n";
 }
 $body .= "\nIP: " . ($_SERVER['REMOTE_ADDR'] ?? '-') . "\nUA: " . mb_substr($_SERVER['HTTP_USER_AGENT'] ?? '-', 0, 200) . "\n";
 if ($flags) $body .= 'Flags: ' . implode(', ', $flags) . "\n";

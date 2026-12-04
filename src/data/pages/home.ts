@@ -229,8 +229,6 @@ export const home = {
       { t: 'intro', eyebrow: t.introEyebrow, text: t.intro, cta: { label: t.introCta, href: r('about', l) } },
       {
         t: 'video', youtube: 'https://www.youtube.com/watch?v=PBzarYCaO1o', poster: 'video-presentation', tone: 'ivory',
-        eyebrow: ({ en: 'Video presentation', fr: 'Présentation vidéo', ru: 'Видеопрезентация' } as const)[l],
-        title: ({ en: 'Destination wedding <em>in France</em>', fr: 'Destination wedding <em>en France</em>', ru: 'Destination wedding <em>во Франции</em>' } as const)[l],
       },
       { t: 'stats', items: t.stats.map(([value, label]) => ({ value, label })) },
       {
@@ -265,22 +263,39 @@ export const home = {
       },
       { t: 'reviews' },
       {
-        t: 'cards', eyebrow: t.servicesEyebrow, title: t.servicesTitle, layout: 'three', tone: 'ivory',
-        items: t.services.map(([title, text, href, image]) => ({ title, text, href, image, label: t.more })),
+        t: 'faq',
+        eyebrow: 'FAQ',
+        title: ({ en: 'Frequently asked <em>questions</em>', fr: 'Questions <em>fréquentes</em>', ru: 'Частые <em>вопросы</em>' } as const)[l],
+        items: ({
+          en: [
+            ['How much do your services cost?', 'Our agency fee is 10% of the overall wedding budget. Our wedding planning services are designed for weddings and wedding weekends with an overall budget starting at €60,000, excluding attire and rings.'],
+            ['Can we legally get married in France?', 'A civil marriage in France requires at least one of the partners to have lived in the town for at least one month before the banns are published. That is why most international couples marry legally in their home country and celebrate in France with a symbolic ceremony, which we design and lead for you.'],
+            ['In which languages do you work?', 'In English, French and Russian. We communicate with you, your families and your vendors in the language that suits everyone, and the ceremony and evening can be hosted in all three languages.'],
+            ['Where do you organise weddings?', 'In Paris, Normandy and across France: in châteaux, private estates and prestigious venues that we know personally.'],
+            ['Do we need to come to France to prepare the wedding?', 'No. Most of the preparation is done remotely, by video call and messaging. If you wish, we organise venue visits and tastings when you come to France.'],
+            ['How far in advance should we contact you?', 'Ideally 12 to 18 months before the date: the most sought-after châteaux are booked early, especially for summer weekends. Shorter timelines are possible depending on availability.'],
+            ['What happens after we contact you?', 'We start with a 30 to 45 minute online conversation to get to know you and your project. You then receive a detailed proposal.'],
+          ],
+          fr: [
+            ['Combien coûtent vos services ?', 'Nos honoraires représentent 10 % du budget global du mariage. Nos prestations de wedding planning sont conçues pour les mariages et les week-ends de mariage dont le budget global commence à 60 000 €, hors tenues et alliances.'],
+            ['Pouvons-nous nous marier civilement en France ?', 'Un mariage civil en France suppose qu’au moins l’un des futurs époux réside dans la commune depuis au moins un mois avant la publication des bans. C’est pourquoi la plupart des couples internationaux se marient civilement dans leur pays et célèbrent leur mariage en France avec une cérémonie laïque, que nous concevons et animons pour vous.'],
+            ['Dans quelles langues travaillez-vous ?', 'En français, en anglais et en russe. Nous échangeons avec vous, vos familles et les prestataires dans la langue qui convient à chacun, et la cérémonie comme la soirée peuvent être animées dans les trois langues.'],
+            ['Où organisez-vous les mariages ?', 'À Paris, en Normandie et partout en France : dans des châteaux, des domaines privés et des lieux prestigieux que nous connaissons personnellement.'],
+            ['Faut-il venir en France pour préparer le mariage ?', 'Non. L’essentiel de la préparation se fait à distance, en visioconférence et par messagerie. Si vous le souhaitez, nous organisons les visites de lieux et les dégustations lors de votre venue en France.'],
+            ['Combien de temps à l’avance faut-il vous contacter ?', 'Idéalement 12 à 18 mois avant la date : les châteaux les plus demandés sont réservés tôt, surtout pour les week-ends d’été. Des délais plus courts restent possibles selon les disponibilités.'],
+            ['Que se passe-t-il après notre premier contact ?', 'Nous commençons par un échange en ligne de 30 à 45 minutes pour faire connaissance et comprendre votre projet. Vous recevez ensuite une proposition détaillée.'],
+          ],
+          ru: [
+            ['Сколько стоят ваши услуги?', 'Гонорар агентства составляет 10 % от общего бюджета свадьбы. Мы работаем со свадьбами и свадебными выходными с общим бюджетом от 60 000 € без учёта нарядов и колец.'],
+            ['Можно ли официально пожениться во Франции?', 'Для гражданского брака во Франции хотя бы один из будущих супругов должен прожить в коммуне не меньше месяца до публикации объявления о браке. Поэтому большинство международных пар регистрируют брак у себя на родине, а во Франции празднуют свадьбу с выездной церемонией, которую мы придумываем и проводим для вас.'],
+            ['На каких языках вы работаете?', 'На русском, французском и английском. Мы общаемся с вами, вашими семьями и подрядчиками на удобном для всех языке, а церемонию и вечер можем вести на всех трёх языках.'],
+            ['Где вы организуете свадьбы?', 'В Париже, Нормандии и по всей Франции: в замках, частных поместьях и престижных площадках, которые мы знаем лично.'],
+            ['Нужно ли приезжать во Францию для подготовки?', 'Нет. Основная часть подготовки проходит удалённо: по видеосвязи и в мессенджерах. Если захотите, мы организуем осмотр площадок и дегустации, когда вы приедете во Францию.'],
+            ['За сколько времени до свадьбы к вам обращаться?', 'Лучше всего за 12–18 месяцев до даты: самые востребованные замки бронируют заранее, особенно на летние выходные. Более короткие сроки возможны, если площадки свободны.'],
+            ['Что происходит после первого обращения?', 'Сначала мы проводим онлайн-встречу на 30–45 минут, чтобы познакомиться и обсудить ваш проект. После неё вы получите подробное предложение.'],
+          ],
+        } as const)[l].map(([q, a]) => ({ q, a })),
       },
-      { t: 'full', image: '202510-1h2a4443-retouched', quote: t.quote, cite: 'Tatiana Chance' },
-      { t: 'features', eyebrow: t.whyEyebrow, title: t.whyTitle, items: t.why.map(([title, text]) => ({ title, text })) },
-      {
-        t: 'cards', eyebrow: t.forEyebrow, title: t.forTitle, layout: 'two', tone: 'sand',
-        items: t.for.map(([title, text, href, image]) => ({ title, text, href, image, label: t.more })),
-      },
-      {
-        t: 'cards', eyebrow: t.venuesEyebrow, title: t.venuesTitle, layout: 'three',
-        items: t.venues.map(([title, meta, href, image]) => ({ title, meta, href, image })),
-      },
-      { t: 'steps', eyebrow: t.stepsEyebrow, title: t.stepsTitle, items: t.steps.map(([title, text]) => ({ title, text })) },
-      { t: 'cta', image: '202510-1h2a1565-retouched', title: t.ctaTitle, text: t.ctaText, button: { label: t.ctaBtn, href: '#contact' } },
-      { t: 'contact' },
     ];
   },
 } satisfies PageData;
