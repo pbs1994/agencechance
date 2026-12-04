@@ -263,6 +263,7 @@ export const home = {
         prev: ({ en: 'Previous', fr: 'Précédent', ru: 'Назад' } as const)[l],
         next: ({ en: 'Next', fr: 'Suivant', ru: 'Вперёд' } as const)[l],
       },
+      { t: 'reviews' },
       {
         t: 'cards', eyebrow: t.servicesEyebrow, title: t.servicesTitle, layout: 'three', tone: 'ivory',
         items: t.services.map(([title, text, href, image]) => ({ title, text, href, image, label: t.more })),
@@ -277,7 +278,6 @@ export const home = {
         t: 'cards', eyebrow: t.venuesEyebrow, title: t.venuesTitle, layout: 'three',
         items: t.venues.map(([title, meta, href, image]) => ({ title, meta, href, image })),
       },
-      { t: 'reviews' },
       { t: 'steps', eyebrow: t.stepsEyebrow, title: t.stepsTitle, items: t.steps.map(([title, text]) => ({ title, text })) },
       { t: 'cta', image: '202510-1h2a1565-retouched', title: t.ctaTitle, text: t.ctaText, button: { label: t.ctaBtn, href: '#contact' } },
       { t: 'contact' },
