@@ -2651,5 +2651,41 @@
    640,
    1280
   ]
+ },
+ "local:why-multicultural": {
+  "base": "why-multicultural",
+  "w": 1280,
+  "h": 1920,
+  "widths": [
+   640,
+   1280
+  ]
+ },
+ "local:why-french-market": {
+  "base": "why-french-market",
+  "w": 1280,
+  "h": 1707,
+  "widths": [
+   640,
+   1280
+  ]
+ },
+ "local:why-turnkey": {
+  "base": "why-turnkey",
+  "w": 860,
+  "h": 1216,
+  "widths": [
+   640,
+   860
+  ]
+ },
+ "local:why-responsibility": {
+  "base": "why-responsibility",
+  "w": 1280,
+  "h": 1920,
+  "widths": [
+   640,
+   1280
+  ]
  }
 }

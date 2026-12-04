@@ -324,6 +324,41 @@ const playLabel = { fr: 'Lire la vidéo', en: 'Play video', ru: 'Смотрет�
         </section>
       );
 
+    case 'why':
+      return (
+        <section class:list={['section', tone(b.tone), 'blk-why']}>
+          <div class="wrap">
+            <header class="blk-head center reveal">
+              {b.eyebrow && <p class="eyebrow eyebrow--rule">{b.eyebrow}</p>}
+              {b.title && <h2 class="h2" set:html={b.title} />}
+            </header>
+            <ul class="blk-why__grid">
+              {b.items.map((it, i) => (
+                <li class:list={['blk-why__card reveal', it.stats && 'blk-why__card--stats']} style={`--d:${(i % 2) * 90}ms`}>
+                  <div class="blk-why__media"><Img base={it.image} alt={it.alt ?? ''} position={it.position} sizes="(max-width: 900px) 100vw, 22vw" /></div>
+                  <div class="blk-why__body">
+                    <span class="blk-why__icon" aria-hidden="true">
+                      {it.icon === 'globe' && <svg viewBox="0 0 40 40"><circle cx="20" cy="20" r="14" /><ellipse cx="20" cy="20" rx="6" ry="14" /><path d="M6.5 15.5h27M6.5 24.5h27" /></svg>}
+                      {it.icon === 'chateau' && <svg viewBox="0 0 40 40"><path d="M5 34h30M8 34V17l3-5 3 5v17M26 34V17l3-5 3 5v17M14 34V21h12v13M17 34v-6a3 3 0 0 1 6 0v6M14 21l6-6 6 6M20 15v-5M20 10h3v2h-3M10.5 22v3M29.5 22v3" /></svg>}
+                      {it.icon === 'cloche' && <svg viewBox="0 0 40 40"><path d="M5 30h30M7 33h26M8 30a12 12 0 0 1 24 0M20 18v-3M18 15h4" /></svg>}
+                      {it.icon === 'mark' && <span class="blk-why__mark"></span>}
+                    </span>
+                    <h3 class="blk-why__title" set:html={it.title} />
+                    <p class="blk-why__text" set:html={it.text} />
+                  </div>
+                  {it.tags && <p class="blk-why__tags">{it.tags.join(' · ')}</p>}
+                  {it.stats && (
+                    <ul class="blk-why__stats">
+                      {it.stats.map((s) => <li><span class="blk-why__value">{s.value}</span><span class="blk-why__label">{s.label}</span></li>)}
+                    </ul>
+                  )}
+                </li>
+              ))}
+            </ul>
+          </div>
+        </section>
+      );
+
     case 'faq':
       return (
         <section class:list={['section', tone(b.tone)]} id="faq">
@@ -547,6 +582,46 @@ const playLabel = { fr: 'Lire la vidéo', en: 'Play video', ru: 'Смотрет�
   .blk-video__play::after { content: ''; position: absolute; left: 54%; top: 50%; transform: translate(-50%, -50%); border-style: solid; border-width: 0.7rem 0 0.7rem 1.1rem; border-color: transparent transparent transparent #fff; }
 
   /* ---- stats ---- */
+  /* Why choose us: 2x2 cards, photo fading in from the right */
+  .blk-why__grid { list-style: none; display: grid; grid-template-columns: 1fr 1fr; gap: clamp(1rem, 2vw, 1.75rem); }
+  .blk-why__card {
+    position: relative; overflow: hidden; display: grid; grid-template-columns: 62% 1fr; grid-template-rows: 1fr auto;
+    min-height: 26rem; border: 1px solid var(--hairline); background: var(--paper);
+  }
+  .blk-why__media { grid-column: 2; grid-row: 1 / -1; margin-left: -30%; position: relative; z-index: 0;
+    -webkit-mask-image: linear-gradient(to right, transparent 0%, #000 65%); mask-image: linear-gradient(to right, transparent 0%, #000 65%); }
+  .blk-why__card--stats .blk-why__media { grid-row: 1; }
+  .blk-why__media :global(img) { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+  .blk-why__body { grid-column: 1; grid-row: 1; position: relative; z-index: 1; padding: clamp(1.8rem, 3vw, 2.8rem) 1.2rem 1.6rem clamp(1.5rem, 3vw, 2.8rem); }
+  .blk-why__icon { display: block; width: 2.6rem; height: 2.6rem; margin-bottom: 1.4rem; color: var(--plum); }
+  .blk-why__icon svg { width: 100%; height: 100%; fill: none; stroke: currentColor; stroke-width: 1.2; stroke-linecap: round; stroke-linejoin: round; }
+  .blk-why__mark { display: block; width: 100%; height: 100%; background: var(--plum);
+    -webkit-mask: url('/brand/mark-ink.png') center / contain no-repeat; mask: url('/brand/mark-ink.png') center / contain no-repeat; }
+  .blk-why__title { margin-bottom: 1.1rem; font: 400 clamp(1.4rem, 2.2vw, 1.85rem)/1.2 var(--font-display); }
+  .blk-why__text { color: var(--ink-80); font-size: 0.95rem; line-height: 1.75; }
+  .blk-why__tags {
+    grid-column: 1; grid-row: 2; position: relative; z-index: 1; margin: 0 0 0 clamp(1.5rem, 3vw, 2.8rem); padding: 1.1rem 0 clamp(1.6rem, 3vw, 2.4rem);
+    border-top: 1px solid var(--hairline); font-size: 0.66rem; letter-spacing: 0.2em; line-height: 2; text-transform: uppercase; color: var(--ink);
+  }
+  .blk-why__stats { grid-column: 1 / -1; grid-row: 2; list-style: none; display: grid; grid-template-columns: repeat(3, 1fr);
+    margin: 0 clamp(1.5rem, 3vw, 2.8rem); padding: 1.4rem 0 clamp(1.4rem, 2.6vw, 2.2rem); border-top: 1px solid var(--hairline); }
+  .blk-why__stats li { display: flex; flex-direction: column; align-items: center; text-align: center; padding: 0 0.6rem; }
+  .blk-why__stats li + li { border-left: 1px solid var(--hairline); }
+  .blk-why__value { font-family: var(--font-display); font-size: clamp(2rem, 3vw, 2.6rem); font-weight: 300; line-height: 1; color: var(--plum); }
+  .blk-why__label { margin-top: 0.7rem; font-size: 0.6rem; letter-spacing: 0.2em; line-height: 1.6; text-transform: uppercase; color: var(--stone); }
+  @media (max-width: 1100px) {
+    .blk-why__grid { grid-template-columns: 1fr; max-width: 46rem; margin-inline: auto; }
+  }
+  @media (max-width: 600px) {
+    .blk-why__card { grid-template-columns: 1fr; grid-template-rows: auto auto auto; min-height: 0; }
+    .blk-why__media { grid-column: 1; grid-row: 1; margin: 0; aspect-ratio: 4 / 3;
+      -webkit-mask-image: linear-gradient(to bottom, #000 60%, transparent); mask-image: linear-gradient(to bottom, #000 60%, transparent); }
+    .blk-why__card--stats .blk-why__media { grid-row: 1; }
+    .blk-why__body { grid-row: 2; margin-top: -2.5rem; padding: 0 1.5rem 1.4rem; }
+    .blk-why__tags { grid-row: 3; margin-right: 1.5rem; }
+    .blk-why__stats { grid-row: 3; margin-inline: 1.5rem; }
+    .blk-why__stats li { padding: 0 0.3rem; }
+  }
   .blk-stats-wrap { border-block: 1px solid var(--hairline); }
   .blk-stats { list-style: none; display: grid; grid-template-columns: repeat(4, 1fr); }
   .blk-stats li { display: flex; flex-direction: column; align-items: center; text-align: center; padding: 1rem; }

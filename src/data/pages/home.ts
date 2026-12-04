@@ -3,6 +3,75 @@ import type { Block, PageData } from '../../lib/blocks';
 
 const r = (k: keyof typeof ROUTES, l: Lang) => ROUTES[k][l];
 
+type WhyItem = { title: string; text: string; tags?: string[]; stats?: { value: string; label: string }[] };
+const WHY_ICONS = ['globe', 'chateau', 'cloche', 'mark'] as const;
+const WHY_IMAGES = ['why-multicultural', 'why-french-market', 'why-turnkey', 'why-responsibility'];
+const WHY: Record<Lang, WhyItem[]> = {
+  en: [
+    {
+      title: 'Multicultural Expertise',
+      text: 'We bridge cultures, languages and traditions, connecting couples, vendors and guests to ensure everyone feels comfortable and understood — throughout the planning process and on the wedding day.',
+      tags: ['French', 'English', 'Russian', 'German'],
+    },
+    {
+      title: 'French Market Experience',
+      text: 'With 14 years of experience in event planning in France, we offer an in-depth understanding of the local market, alongside a carefully curated network of exceptional venues and trusted wedding professionals.',
+      stats: [{ value: '14', label: 'years of experience' }, { value: '20+', label: 'exceptional venues' }, { value: '50+', label: 'trusted vendors' }],
+    },
+    {
+      title: 'Turnkey Approach',
+      text: 'We lead the entire process, from the initial idea and concept development to vendor selection and budget management, ensuring every element works together to deliver a harmonious final result.',
+      tags: ['Planning', 'Art direction', 'Scenography', 'Decoration', 'Hosting', 'Coordination'],
+    },
+    {
+      title: 'Responsibility & Peace of Mind',
+      text: 'Wedding planning is not simply about assistance — it is about taking responsibility for the final result. We coordinate the entire process, bring together trusted professionals and oversee every detail, giving you peace of mind and confidence that your wedding in France is in safe hands, even when planning from abroad.',
+    },
+  ],
+  fr: [
+    {
+      title: 'Expertise multiculturelle',
+      text: 'Nous faisons le lien entre les cultures, les langues et les traditions, en réunissant mariés, prestataires et invités pour que chacun se sente à l’aise et compris — tout au long de la préparation comme le jour du mariage.',
+      tags: ['Français', 'Anglais', 'Russe', 'Allemand'],
+    },
+    {
+      title: 'Connaissance du marché français',
+      text: 'Forts de 14 ans d’expérience dans l’événementiel en France, nous connaissons en profondeur le marché local et nous appuyons sur un réseau soigneusement choisi de lieux d’exception et de prestataires de confiance.',
+      stats: [{ value: '14', label: 'ans d’expérience' }, { value: '20+', label: 'lieux d’exception' }, { value: '50+', label: 'prestataires de confiance' }],
+    },
+    {
+      title: 'Une approche clé en main',
+      text: 'Nous pilotons l’ensemble du projet, de l’idée initiale et de la conception au choix des prestataires et à la gestion du budget, pour que chaque élément s’accorde et donne un résultat final harmonieux.',
+      tags: ['Organisation', 'Direction artistique', 'Scénographie', 'Décoration', 'Animation', 'Coordination'],
+    },
+    {
+      title: 'Responsabilité & sérénité',
+      text: 'Organiser un mariage, ce n’est pas seulement accompagner : c’est assumer la responsabilité du résultat final. Nous coordonnons l’ensemble du projet, réunissons des professionnels de confiance et veillons à chaque détail, pour que vous sachiez votre mariage en France entre de bonnes mains, même en le préparant depuis l’étranger.',
+    },
+  ],
+  ru: [
+    {
+      title: 'Мультикультурная экспертиза',
+      text: 'Мы соединяем культуры, языки и традиции, выстраивая общение между парой, подрядчиками и гостями, чтобы всем было комфортно и все понимали друг друга — и во время подготовки, и в день свадьбы.',
+      tags: ['Французский', 'Английский', 'Русский', 'Немецкий'],
+    },
+    {
+      title: 'Знание французского рынка',
+      text: '14 лет опыта в организации мероприятий во Франции — это глубокое понимание местного рынка и тщательно отобранная сеть исключительных площадок и проверенных свадебных профессионалов.',
+      stats: [{ value: '14', label: 'лет опыта' }, { value: '20+', label: 'исключительных площадок' }, { value: '50+', label: 'проверенных подрядчиков' }],
+    },
+    {
+      title: 'Подход «под ключ»',
+      text: 'Мы ведём весь процесс — от первоначальной идеи и разработки концепции до выбора подрядчиков и управления бюджетом, — чтобы все элементы складывались в гармоничный результат.',
+      tags: ['Планирование', 'Арт-дирекшн', 'Сценография', 'Декор', 'Ведение', 'Координация'],
+    },
+    {
+      title: 'Ответственность и спокойствие',
+      text: 'Организация свадьбы — это не просто помощь, а ответственность за конечный результат. Мы координируем весь процесс, собираем команду проверенных профессионалов и следим за каждой деталью, чтобы вы были спокойны и уверены: ваша свадьба во Франции в надёжных руках, даже если вы готовитесь к ней из-за границы.',
+    },
+  ],
+};
+
 export const home = {
   meta: {
     fr: { title: 'Agence Chance | Mariage en France clé en main', description: 'Organisation de mariage en France : Paris, Normandie, châteaux. Mariages multiculturels clé en main, en français, russe et anglais.' },
@@ -41,7 +110,6 @@ export const home = {
         introEyebrow: 'Agence Chance',
         intro: 'Agence de wedding planning pour les couples internationaux qui célèbrent leur mariage en France. Nous créons des mariages et des week-ends de destination wedding dans des châteaux d’exception et des lieux prestigieux, à Paris, en Normandie et au-delà, en anglais, en français et en russe.',
         introCta: 'Découvrir l’agence',
-        stats: [['14', 'années d’expérience'], ['1 200', 'invités heureux'], ['50+', 'prestataires de confiance'], ['20+', 'lieux d’exception']],
         founderEyebrow: 'La fondatrice',
         founderTitle: 'Tatiana <em>Chance</em>',
         founder: [
@@ -103,7 +171,6 @@ export const home = {
         introEyebrow: 'Agence Chance',
         intro: 'A wedding planning agency for international couples celebrating in France. We create weddings and destination wedding weekends in exceptional châteaux and prestigious venues across Paris, Normandy and beyond, in English, French and Russian.',
         introCta: 'About the agency',
-        stats: [['14', 'years of experience'], ['1,200', 'happy guests'], ['50+', 'trusted vendors'], ['20+', 'exceptional venues']],
         founderEyebrow: 'The founder',
         founderTitle: 'Tatiana <em>Chance</em>',
         founder: [
@@ -165,7 +232,6 @@ export const home = {
         introEyebrow: 'Agence Chance',
         intro: 'Свадебное агентство для международных пар, которые празднуют свадьбу во Франции. Мы организуем свадьбы и свадебные выходные в формате destination wedding в великолепных замках и на престижных площадках Парижа, Нормандии и других регионов — на английском, французском и русском языках.',
         introCta: 'Об агентстве',
-        stats: [['14', 'лет опыта'], ['1 200', 'счастливых гостей'], ['50+', 'проверенных подрядчиков'], ['20+', 'исключительных площадок']],
         founderEyebrow: 'Основательница',
         founderTitle: 'Татьяна <em>Шанс</em>',
         founder: [
@@ -231,7 +297,12 @@ export const home = {
         t: 'video', youtube: 'https://www.youtube.com/watch?v=PBzarYCaO1o', poster: 'video-presentation-2', tone: 'ivory',
         eyebrow: ({ en: 'Video presentation', fr: 'Présentation vidéo', ru: 'Видеопрезентация' } as const)[l],
       },
-      { t: 'stats', items: t.stats.map(([value, label]) => ({ value, label })) },
+      {
+        t: 'why',
+        eyebrow: ({ en: 'Why choose', fr: 'Pourquoi choisir', ru: 'Почему выбирают' } as const)[l],
+        title: 'Agence <em>Chance</em>',
+        items: WHY[l].map((it, i) => ({ ...it, icon: WHY_ICONS[i], image: WHY_IMAGES[i] })),
+      },
       {
         t: 'split', image: 'tatiana-chance-founder-2', position: '50% 30%', alt: 'Tatiana Chance', eyebrow: t.founderEyebrow,
         title: t.founderTitle, subtitle: t.founderSub, text: t.founder, tone: undefined,
