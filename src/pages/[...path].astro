@@ -3,7 +3,6 @@ import { getCollection, render } from 'astro:content';
 import Base from '../layouts/Base.astro';
 import Hero from '../components/Hero.astro';
 import Blocks from '../components/Blocks.astro';
-import Journal from '../components/Journal.astro';
 import PostCard from '../components/PostCard.astro';
 import Img from '../components/Img.astro';
 import { LANGS, ROUTES, UI, type Lang, type RouteKey } from '../i18n';
@@ -58,7 +57,7 @@ if (key === 'home') {
   blocksAfter = blocks.slice(i);
   blocks = blocks.slice(0, i);
 }
-const latest = key === 'home' || kind === 'blog' ? await postsFor(lang) : [];
+const latest = kind === 'blog' ? await postsFor(lang) : [];
 
 // ---- post
 let Content: Awaited<ReturnType<typeof render>>['Content'] | undefined;
@@ -117,7 +116,6 @@ const schema =
       scrollLabel={key === 'home' ? ({ fr: 'Découvrir', en: 'Scroll', ru: 'Листайте' })[lang] : undefined}
     />
     <Blocks blocks={blocks} lang={lang} />
-    {key === 'home' && <Journal lang={lang} posts={latest.slice(0, 3)} />}
     {blocksAfter.length > 0 && <Blocks blocks={blocksAfter} lang={lang} />}
   </Base>
 )}

@@ -53,9 +53,9 @@ export type RouteKey = keyof typeof ROUTES;
 export const BLOG_BASE: T = { fr: '/fr/blog/info/', en: '/en/blog/information/', ru: '/ru/blog/info/' };
 
 export const CONTACT = {
-  phone: '+33 7 44 60 35 45',
-  phoneHref: 'tel:+33744603545',
-  whatsapp: 'https://wa.me/33744603545',
+  phone: '+33 7 57 53 24 91',
+  phoneHref: 'tel:+33757532491',
+  whatsapp: 'https://wa.me/33757532491',
   telegram: 'https://t.me/tatashelia',
   email: 'contact@agencechance.com',
   instagram: 'https://instagram.com/agence.chance/',
