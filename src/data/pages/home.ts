@@ -304,10 +304,6 @@ export const home = {
         items: WHY[l].map((it, i) => ({ ...it, icon: WHY_ICONS[i], image: WHY_IMAGES[i] })),
       },
       {
-        t: 'split', image: 'tatiana-chance-founder-2', position: '50% 30%', alt: 'Tatiana Chance', eyebrow: t.founderEyebrow,
-        title: t.founderTitle, subtitle: t.founderSub, text: t.founder, tone: undefined,
-      },
-      {
         t: 'pricing',
         eyebrow: ({ en: 'Prices', fr: 'Tarifs', ru: 'Цены' } as const)[l],
         title: ({ en: 'Agency <em>fee</em>', fr: 'Nos <em>honoraires</em>', ru: 'Гонорар <em>агентства</em>' } as const)[l],
