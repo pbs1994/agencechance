@@ -23,7 +23,7 @@ const playLabel = { fr: 'Lire la vidéo', en: 'Play video', ru: 'Смотрет�
             {b.eyebrow && <p class="eyebrow">{b.eyebrow}</p>}
             {b.title && <h2 class="h2 blk-intro__title" set:html={b.title} />}
             <div class="lede" set:html={b.text} />
-            {b.cta && <div class="actions"><a class="link-arrow" href={b.cta.href}>{b.cta.label}</a></div>}
+            {b.cta && <div class="actions"><a class="link-arrow link-arrow--plum" href={b.cta.href}>{b.cta.label}</a></div>}
           </div>
         </section>
       );
@@ -355,6 +355,7 @@ const playLabel = { fr: 'Lire la vidéo', en: 'Play video', ru: 'Смотрет�
                 </li>
               ))}
             </ul>
+            {b.cta && <div class="actions blk-why__cta reveal"><a class="link-arrow link-arrow--plum" href={b.cta.href}>{b.cta.label}</a></div>}
           </div>
         </section>
       );
@@ -488,7 +489,9 @@ const playLabel = { fr: 'Lire la vidéo', en: 'Play video', ru: 'Смотрет�
   .blk-car__progress span { position: absolute; left: 0; top: -0.5px; height: 2px; width: 33%; background: var(--plum); transition: left 0.3s linear; }
   @media (max-width: 760px) {
     .blk-car__track { grid-auto-columns: 85%; gap: 1rem; }
-    .blk-car__head { align-items: flex-start; flex-direction: column; }
+    .blk-car__head { align-items: center; flex-direction: column; gap: 1.6rem; text-align: center; }
+    .blk-car__head .eyebrow--rule { justify-content: center; }
+    .blk-car__head .eyebrow--rule::after { content: ''; width: 2.6rem; height: 1px; background: currentColor; opacity: 0.6; }
   }
 
   /* ---- pricing ---- */
@@ -583,6 +586,7 @@ const playLabel = { fr: 'Lire la vidéo', en: 'Play video', ru: 'Смотрет�
 
   /* ---- stats ---- */
   /* Why choose us: 2x2 cards, photo fading in from the right */
+  .blk-why__cta { justify-content: center; margin-top: clamp(2.4rem, 4vw, 3.4rem); }
   .blk-why__grid { list-style: none; display: grid; grid-template-columns: 1fr 1fr; gap: clamp(1rem, 2vw, 1.75rem); }
   .blk-why__card {
     position: relative; overflow: hidden; display: grid; grid-template-columns: 62% 1fr; grid-template-rows: 1fr auto;

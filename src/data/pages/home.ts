@@ -109,7 +109,7 @@ export const home = {
       fr: {
         introEyebrow: 'Agence Chance',
         intro: 'Agence de wedding planning pour les couples internationaux qui célèbrent leur mariage en France. Nous créons des mariages et des week-ends de destination wedding dans des châteaux d’exception et des lieux prestigieux, à Paris, en Normandie et au-delà, en anglais, en français et en russe.',
-        introCta: 'Découvrir l’agence',
+        introCta: 'En savoir plus sur l’agence',
         founderEyebrow: 'La fondatrice',
         founderTitle: 'Tatiana <em>Chance</em>',
         founder: [
@@ -170,7 +170,7 @@ export const home = {
       en: {
         introEyebrow: 'Agence Chance',
         intro: 'A wedding planning agency for international couples celebrating in France. We create weddings and destination wedding weekends in exceptional châteaux and prestigious venues across Paris, Normandy and beyond, in English, French and Russian.',
-        introCta: 'About the agency',
+        introCta: 'More about the agency',
         founderEyebrow: 'The founder',
         founderTitle: 'Tatiana <em>Chance</em>',
         founder: [
@@ -231,7 +231,7 @@ export const home = {
       ru: {
         introEyebrow: 'Agence Chance',
         intro: 'Свадебное агентство для международных пар, которые празднуют свадьбу во Франции. Мы организуем свадьбы и свадебные выходные в формате destination wedding в великолепных замках и на престижных площадках Парижа, Нормандии и других регионов — на английском, французском и русском языках.',
-        introCta: 'Об агентстве',
+        introCta: 'Подробнее об агентстве',
         founderEyebrow: 'Основательница',
         founderTitle: 'Татьяна <em>Шанс</em>',
         founder: [
@@ -302,6 +302,7 @@ export const home = {
         eyebrow: ({ en: 'Why choose', fr: 'Pourquoi choisir', ru: 'Почему выбирают' } as const)[l],
         title: 'Agence <em>Chance</em>',
         items: WHY[l].map((it, i) => ({ ...it, icon: WHY_ICONS[i], image: WHY_IMAGES[i] })),
+        cta: { label: ({ en: 'More about us', fr: 'En savoir plus sur nous', ru: 'Подробнее о нас' } as const)[l], href: r('about', l) },
       },
       {
         t: 'pricing',

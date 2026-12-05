@@ -195,6 +195,8 @@ h1 em, h2 em, h3 em, .display em, .lede em { font-style: normal; color: var(--pl
   transition: width 0.6s var(--ease);
 }
 .link-arrow:hover::after { width: 3.6rem; }
+.link-arrow--plum { color: var(--plum); }
+.link-arrow--plum:hover { color: var(--plum-deep); }
 
 .actions { display: flex; flex-wrap: wrap; gap: 1rem 2.2rem; align-items: center; margin-top: 2.8rem; }
 .center .actions { justify-content: center; }

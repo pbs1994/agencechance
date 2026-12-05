@@ -109,7 +109,9 @@ const AVATAR = ['#5e35b1', '#00897b', '#c0392b', '#3949ab', '#8e24aa', '#6d4c41'
   @media (max-width: 960px) {
     .rv__grid { grid-template-columns: 1fr; }
     .rv__head { position: static; }
-    .rv__badge { max-width: 20rem; }
+    .rv__badge { max-width: 20rem; margin-inline: auto; }
+    .rv__eyebrow { justify-content: center; }
+    .rv__eyebrow::after { content: ''; width: 2.6rem; height: 1px; background: currentColor; opacity: 0.6; }
   }
   @media (max-width: 760px) { .rv__track { grid-auto-columns: 88%; gap: 1rem; } .rv__nav { display: none; } .rv__badge { max-width: none; } }
 </style>

@@ -46,7 +46,7 @@ export type Block =
   | { t: 'reviews'; eyebrow?: string; title?: string }
   | { t: 'pillars'; eyebrow?: string; title?: string; items: { id: string; label: string; title: string; text: string; image: string; alt?: string; cta?: Link }[]; tone?: Tone }
   | {
-      t: 'why'; eyebrow?: string; title?: string; tone?: Tone;
+      t: 'why'; eyebrow?: string; title?: string; tone?: Tone; cta?: Link;
       items: { icon: 'globe' | 'chateau' | 'cloche' | 'mark'; title: string; text: string; tags?: string[]; stats?: { value: string; label: string }[]; image: string; alt?: string; position?: string }[];
     }
   | { t: 'faq'; eyebrow?: string; title?: string; items: { q: string; a: string }[]; tone?: Tone }
