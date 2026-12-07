@@ -57,7 +57,7 @@ export type Card = { image: string; title: string; text?: string; href: string; 
 
 export type PageData = {
   meta?: T<{ title: string; description: string }>;
-  hero?: T<{ eyebrow?: string; title: string; lead?: string; cta?: Link; cta2?: Link; links?: Link[] }> & { image?: string; video?: boolean; position?: string; size?: 'full' | 'tall'; align?: 'center' };
+  hero?: T<{ eyebrow?: string; title: string; lead?: string; cta?: Link; cta2?: Link; links?: Link[] }> & { image?: string; mobileImage?: string; mobilePosition?: string; video?: boolean; position?: string; size?: 'full' | 'tall'; align?: 'center' };
   blocks: (lang: Lang) => Block[];
   image?: string;
 };

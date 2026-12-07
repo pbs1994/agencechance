@@ -73,6 +73,8 @@ export const destination: PageData = {
   hero: {
     image: 'destination-hero-2',
     position: '45% 40%',
+    mobileImage: 'destination-hero-m',
+    mobilePosition: '29% 50%',
     align: 'center',
     en: { title: '<span class="hero__brand">Agence Chance</span> <span class="hero__line">Destination Wedding Weekends in France</span>' },
     fr: { title: '<span class="hero__brand">Agence Chance</span> <span class="hero__line">Week-ends de mariage en France</span>' },

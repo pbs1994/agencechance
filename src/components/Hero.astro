@@ -1,5 +1,6 @@
 ---
 import Img from './Img.astro';
+import { srcset } from '../lib/media';
 interface Props {
   image?: string;
   video?: boolean;
@@ -13,11 +14,14 @@ interface Props {
   scrollLabel?: string;
   links?: { label: string; href: string }[];
   align?: 'center';
+  /** separate photo for phones (portrait crop), with its own focal point */
+  mobileImage?: string;
+  mobilePosition?: string;
 }
-const { image, video = false, eyebrow, title, lead, cta, cta2, position, size = 'full', scrollLabel, links, align } = Astro.props;
+const { image, video = false, eyebrow, title, lead, cta, cta2, position, size = 'full', scrollLabel, links, align, mobileImage, mobilePosition } = Astro.props;
 ---
 <section class:list={['hero', `hero--${size}`, { 'hero--center': align === 'center' }, 'on-dark']}>
-  <div class="hero__media">
+  <div class="hero__media" style={mobilePosition ? `--mpos:${mobilePosition}` : undefined}>
     {video ? (
       <video
         muted
@@ -30,6 +34,11 @@ const { image, video = false, eyebrow, title, lead, cta, cta2, position, size = 
         data-src-small="/video/hero-540.mp4"
         aria-hidden="true"
       ></video>
+    ) : image && mobileImage ? (
+      <picture>
+        <source media="(max-width: 760px)" srcset={srcset(mobileImage)} sizes="150vh" />
+        <Img base={image} eager sizes="100vw" position={position} class="hero__img--m" />
+      </picture>
     ) : image ? (
       <Img base={image} eager sizes="100vw" position={position} />
     ) : null}
@@ -56,6 +65,8 @@ const { image, video = false, eyebrow, title, lead, cta, cta2, position, size = 
 <div id="after-hero"></div>
 
 <style>
+  .hero__media picture { display: contents; }
+  @media (max-width: 760px) { .hero__media :global(.hero__img--m) { object-position: var(--mpos, 50% 50%) !important; } }
   .hero { position: relative; display: flex; align-items: flex-end; color: var(--paper); overflow: hidden; background: var(--ink); }
   .hero--full { min-height: 100vh; min-height: 100svh; }
   .hero--tall { min-height: 88vh; min-height: 88svh; }
