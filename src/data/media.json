@@ -2649,16 +2649,6 @@
    1280
   ]
  },
- "local:fr-ru-hero": {
-  "base": "fr-ru-hero",
-  "w": 1536,
-  "h": 1024,
-  "widths": [
-   640,
-   1280,
-   1536
-  ]
- },
  "local:fr-ru-slavic-traditions-2": {
   "base": "fr-ru-slavic-traditions-2",
   "w": 1122,
@@ -2694,6 +2684,17 @@
   "widths": [
    640,
    1280
+  ]
+ },
+ "local:fr-ru-hero-2": {
+  "base": "fr-ru-hero-2",
+  "w": 2560,
+  "h": 1707,
+  "widths": [
+   640,
+   1280,
+   1920,
+   2560
   ]
  }
 }
