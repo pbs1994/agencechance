@@ -1,5 +1,6 @@
 import type { Lang } from '../../i18n';
 import type { Block, PageData } from '../../lib/blocks';
+import { feeBlock } from './home';
 
 /** Destination wedding weekends in French châteaux: intro, three clickable days, then the day-by-day programme. */
 const ul = (items: readonly string[]) => `<ul>${items.map((i) => `<li>${i}</li>`).join('')}</ul>`;
@@ -86,6 +87,7 @@ export const destination: PageData = {
         t: 'pillars', eyebrow: c.daysEyebrow, title: c.daysTitle, tone: 'ivory', cols: 3, listTitle: c.programTitle,
         items: c.days.map(([label, sub, n, title, list], i) => ({ id: ids[i], label, sub, n, title, text: ul(list), image: images[i], alt: alts[l][i] })),
       },
+      { ...feeBlock(l), tone: 'sand' } as Block,
     ];
   },
 };

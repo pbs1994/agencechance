@@ -3,6 +3,27 @@ import type { Block, PageData } from '../../lib/blocks';
 
 const r = (k: keyof typeof ROUTES, l: Lang) => ROUTES[k][l];
 
+/** Agency fee block, shared by the home and destination pages. */
+export const feeBlock = (l: Lang): Block => ({
+  t: 'pricing',
+  eyebrow: ({ en: 'Prices', fr: 'Tarifs', ru: 'Цены' } as const)[l],
+  title: ({ en: 'Agency <em>fee</em>', fr: 'Nos <em>honoraires</em>', ru: 'Гонорар <em>агентства</em>' } as const)[l],
+  price: ({
+    en: '10% <small>of the overall wedding budget</small>',
+    fr: '10 % <small>du budget global du mariage</small>',
+    ru: '10 % <small>от общего бюджета свадьбы</small>',
+  } as const)[l],
+  text: [({
+    en: 'Our wedding planning services are designed for premium celebrations in France. We recommend a budget starting at €60,000 for a one-day wedding and €100,000 for a wedding weekend, excluding attire and rings.',
+    fr: 'Nos prestations de wedding planning sont pensées pour des célébrations haut de gamme en France. Nous recommandons un budget à partir de 60 000 € pour un mariage d’une journée et de 100 000 € pour un week-end de mariage, hors tenues et alliances.',
+    ru: 'Наши услуги по организации свадеб рассчитаны на премиальные торжества во Франции. Мы рекомендуем бюджет от 60 000 € для однодневной свадьбы и от 100 000 € для свадебного уикенда без учёта нарядов и колец.',
+  } as const)[l]],
+  cta: {
+    label: ({ en: 'See the detailed description of our services', fr: 'Voir le détail de nos services', ru: 'Подробнее о наших услугах' } as const)[l],
+    href: ROUTES.services[l],
+  },
+});
+
 type WhyItem = { title: string; text: string; tags?: string[]; stats?: { value: string; label: string }[] };
 const WHY_ICONS = ['globe', 'chateau', 'cloche', 'mark'] as const;
 const WHY_IMAGES = ['why-multicultural', 'why-french-market', 'why-turnkey', 'why-responsibility'];
@@ -304,25 +325,7 @@ export const home = {
         items: WHY[l].map((it, i) => ({ ...it, icon: WHY_ICONS[i], image: WHY_IMAGES[i] })),
         cta: { label: ({ en: 'More about us', fr: 'En savoir plus sur nous', ru: 'Подробнее о нас' } as const)[l], href: r('about', l) },
       },
-      {
-        t: 'pricing',
-        eyebrow: ({ en: 'Prices', fr: 'Tarifs', ru: 'Цены' } as const)[l],
-        title: ({ en: 'Agency <em>fee</em>', fr: 'Nos <em>honoraires</em>', ru: 'Гонорар <em>агентства</em>' } as const)[l],
-        price: ({
-          en: '10% <small>of the overall wedding budget</small>',
-          fr: '10 % <small>du budget global du mariage</small>',
-          ru: '10 % <small>от общего бюджета свадьбы</small>',
-        } as const)[l],
-        text: [({
-          en: 'Our wedding planning services are designed for premium celebrations in France. We recommend a budget starting at €60,000 for a one-day wedding and €100,000 for a wedding weekend, excluding attire and rings.',
-          fr: 'Nos prestations de wedding planning sont pensées pour des célébrations haut de gamme en France. Nous recommandons un budget à partir de 60 000 € pour un mariage d’une journée et de 100 000 € pour un week-end de mariage, hors tenues et alliances.',
-          ru: 'Наши услуги по организации свадеб рассчитаны на премиальные торжества во Франции. Мы рекомендуем бюджет от 60 000 € для однодневной свадьбы и от 100 000 € для свадебного уикенда без учёта нарядов и колец.',
-        } as const)[l]],
-        cta: {
-          label: ({ en: 'See the detailed description of our services', fr: 'Voir le détail de nos services', ru: 'Подробнее о наших услугах' } as const)[l],
-          href: r('services', l),
-        },
-      },
+      feeBlock(l),
       {
         t: 'carousel', eyebrow: t.weddingsEyebrow, title: t.weddingsTitle,
         items: t.weddings.map(([title, , href, image]) => ({ title, href, image })),

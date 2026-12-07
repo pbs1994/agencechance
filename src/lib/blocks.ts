@@ -34,6 +34,7 @@ export type Block =
       extras?: { title: string; items: string[] };
       cta?: Link;
       image?: string;
+      tone?: Tone;
     }
   | { t: 'cards'; id?: string; eyebrow?: string; title?: string; lead?: string; items: Card[]; layout?: 'three' | 'two' | 'four'; tone?: Tone }
   | { t: 'gallery'; eyebrow?: string; title?: string; images: string[]; alt?: string; credit?: string }

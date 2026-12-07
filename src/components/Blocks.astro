@@ -115,7 +115,7 @@ const playLabel = { fr: 'Lire la vidéo', en: 'Play video', ru: 'Смотрет�
 
     case 'pricing':
       return (
-        <section class="section section--ivory" id="pricing">
+        <section class:list={["section", tone(b.tone ?? "ivory")]} id="pricing">
           <div class:list={['wrap', 'blk-price', { 'blk-price--solo': !b.includes && !b.extras }]}>
             <div class="blk-price__main reveal">
               {b.eyebrow && <p class="eyebrow eyebrow--rule">{b.eyebrow}</p>}
