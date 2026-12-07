@@ -314,9 +314,9 @@ export const home = {
           ru: '10 % <small>от общего бюджета свадьбы</small>',
         } as const)[l],
         text: [({
-          en: 'Our expertise in venue and vendor selection is included in our wedding planning services, designed for weddings and wedding weekends with an overall budget starting at €60,000, excluding attire and rings.',
-          fr: 'Notre expertise dans le choix des lieux et des prestataires est incluse dans nos prestations de wedding planning, conçues pour les mariages et les week-ends de mariage dont le budget global commence à 60 000 €, hors tenues et alliances.',
-          ru: 'Наша экспертиза в подборе площадок и подрядчиков входит в услуги по организации свадьбы. Мы работаем со свадьбами и свадебными выходными с общим бюджетом от 60 000 € без учёта нарядов и колец.',
+          en: 'Our wedding planning services are designed for premium celebrations in France. We recommend a budget starting at €60,000 for a one-day wedding and €100,000 for a wedding weekend, excluding attire and rings.',
+          fr: 'Nos prestations de wedding planning sont pensées pour des célébrations haut de gamme en France. Nous recommandons un budget à partir de 60 000 € pour un mariage d’une journée et de 100 000 € pour un week-end de mariage, hors tenues et alliances.',
+          ru: 'Наши услуги по организации свадеб рассчитаны на премиальные торжества во Франции. Мы рекомендуем бюджет от 60 000 € для однодневной свадьбы и от 100 000 € для свадебного уикенда без учёта нарядов и колец.',
         } as const)[l]],
         cta: {
           label: ({ en: 'See the detailed description of our services', fr: 'Voir le détail de nos services', ru: 'Подробнее о наших услугах' } as const)[l],
