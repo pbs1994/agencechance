@@ -55,7 +55,8 @@ const t = {
 
 const ids = ['art-de-vivre', 'slavic-traditions', 'wedding-host', 'multilingual-vendors'];
 const hostLink = { en: 'Discover our wedding host service', fr: 'Découvrir notre maître de cérémonie', ru: 'Подробнее о ведущем на свадьбу' } as const;
-const images = ['fr-ru-art-de-vivre', 'fr-ru-slavic-traditions', 'fr-ru-wedding-host', 'fr-ru-multilingual-vendors'];
+const images = ['fr-ru-art-de-vivre', 'fr-ru-slavic-traditions-2', 'fr-ru-wedding-host-2', 'fr-ru-multilingual-vendors-2'];
+const offer = { en: 'Discover our <em>special offer</em>', fr: 'Découvrez notre <em>offre spéciale</em>', ru: 'Узнайте о нашем <em>специальном предложении</em>' } as const;
 
 export const francoRussian: PageData = {
   meta: {
@@ -63,16 +64,24 @@ export const francoRussian: PageData = {
     fr: { title: 'Mariage franco-russe en France | Agence Chance', description: 'Mariages franco-russes et multiculturels en France : art de vivre à la française, traditions slaves, maître de cérémonie et prestataires en français, anglais et russe.' },
     ru: { title: 'Франко-русская свадьба во Франции | Agence Chance', description: 'Франко-русские и мультикультурные свадьбы во Франции: французский art de vivre, славянские традиции, ведущий и подрядчики, говорящие на французском, английском и русском.' },
   },
-  image: 'fr-ru-art-de-vivre',
+  image: 'fr-ru-hero',
+  hero: {
+    image: 'fr-ru-hero',
+    position: '50% 35%',
+    align: 'center',
+    en: { title: '<span class="hero__brand">Agence Chance</span> <span class="hero__line">Franco-Russian weddings</span>' },
+    fr: { title: '<span class="hero__brand">Agence Chance</span> <span class="hero__line">Mariages franco-russes</span>' },
+    ru: { title: '<span class="hero__brand">Agence Chance</span> <span class="hero__line">Франко-русские свадьбы</span>' },
+  },
   blocks: (l: Lang): Block[] => {
     const c = t[l];
     return [
-      { t: 'video', youtube: 'https://www.youtube.com/watch?v=nDkbvONIVek', poster: 'video-franco-russian', tone: 'ivory', eyebrow: c.eyebrow, title: c.title, h1: true },
-      { t: 'intro', text: c.intro.map((p) => `<p>${p}</p>`).join('') },
+      { t: 'intro', eyebrow: c.eyebrow, text: c.intro.map((p) => `<p>${p}</p>`).join('') },
       {
         t: 'pillars', eyebrow: c.mustEyebrow, title: c.mustTitle, tone: 'ivory',
         items: c.items.map(([label, title, text], i) => ({ id: ids[i], label, title, text: `<p>${text}</p>`, image: images[i], cta: ids[i] === 'wedding-host' ? { label: hostLink[l], href: ROUTES.host[l] } : undefined })),
       },
+      { t: 'video', youtube: 'https://www.youtube.com/watch?v=nDkbvONIVek', poster: 'video-franco-russian-2', title: offer[l], tone: 'sand' },
     ];
   },
 };

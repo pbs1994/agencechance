@@ -2613,45 +2613,6 @@
    1708
   ]
  },
- "local:fr-ru-slavic-traditions": {
-  "base": "fr-ru-slavic-traditions",
-  "w": 1708,
-  "h": 2560,
-  "widths": [
-   640,
-   1280,
-   1708
-  ]
- },
- "local:fr-ru-wedding-host": {
-  "base": "fr-ru-wedding-host",
-  "w": 1708,
-  "h": 2560,
-  "widths": [
-   640,
-   1280,
-   1708
-  ]
- },
- "local:fr-ru-multilingual-vendors": {
-  "base": "fr-ru-multilingual-vendors",
-  "w": 1707,
-  "h": 2559,
-  "widths": [
-   640,
-   1280,
-   1707
-  ]
- },
- "local:video-franco-russian": {
-  "base": "video-franco-russian",
-  "w": 1280,
-  "h": 720,
-  "widths": [
-   640,
-   1280
-  ]
- },
  "local:why-multicultural": {
   "base": "why-multicultural",
   "w": 1280,
@@ -2683,6 +2644,53 @@
   "base": "why-responsibility",
   "w": 1280,
   "h": 1920,
+  "widths": [
+   640,
+   1280
+  ]
+ },
+ "local:fr-ru-hero": {
+  "base": "fr-ru-hero",
+  "w": 1536,
+  "h": 1024,
+  "widths": [
+   640,
+   1280,
+   1536
+  ]
+ },
+ "local:fr-ru-slavic-traditions-2": {
+  "base": "fr-ru-slavic-traditions-2",
+  "w": 1122,
+  "h": 1402,
+  "widths": [
+   640,
+   1122
+  ]
+ },
+ "local:fr-ru-wedding-host-2": {
+  "base": "fr-ru-wedding-host-2",
+  "w": 1122,
+  "h": 1402,
+  "widths": [
+   640,
+   1122
+  ]
+ },
+ "local:fr-ru-multilingual-vendors-2": {
+  "base": "fr-ru-multilingual-vendors-2",
+  "w": 2048,
+  "h": 2560,
+  "widths": [
+   640,
+   1280,
+   2048
+  ]
+ },
+ "local:video-franco-russian-2": {
+  "base": "video-franco-russian-2",
+  "w": 1280,
+  "h": 719,
   "widths": [
    640,
    1280
