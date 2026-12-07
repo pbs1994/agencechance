@@ -56,11 +56,11 @@ const t = {
 } as const;
 
 const ids = ['day-1', 'day-2', 'day-3'];
-const images = ['destination-day-1', 'destination-day-2', 'destination-day-3'];
+const images = ['destination-day-1-2', 'destination-day-2-2', 'destination-day-3-2'];
 const alts = {
-  en: ['Candlelit wedding table in a château marquee', 'Newlyweds kissing in front of the château chapel among their guests', 'Guests dancing on the château lawn'],
-  fr: ['Table de mariage aux chandelles sous la tente du château', 'Les mariés s’embrassent devant la chapelle du château, entourés de leurs invités', 'Invités dansant sur la pelouse du château'],
-  ru: ['Свадебный стол со свечами в шатре у шато', 'Молодожёны целуются у часовни шато в окружении гостей', 'Гости танцуют на лужайке у шато'],
+  en: ['Dinner table set on a château terrace among the columns', 'Newlyweds kissing under a shower of petals in front of the château', 'Champagne and lounge seating on the château lawn'],
+  fr: ['Table dressée sur la terrasse à colonnes du château', 'Baiser des mariés sous une pluie de pétales devant le château', 'Champagne et salon de jardin sur la pelouse du château'],
+  ru: ['Накрытый стол на террасе шато с колоннадой', 'Поцелуй молодожёнов под дождём из лепестков у шато', 'Шампанское и лаунж-зона на лужайке у шато'],
 } as const;
 
 export const destination: PageData = {
