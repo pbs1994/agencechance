@@ -15,7 +15,6 @@ const t = {
     daysEyebrow: 'Weekend experience',
     daysTitle: 'Wedding weekend <em>experience</em>',
     programTitle: 'Program of your <em>wedding weekend</em>',
-    contact: 'Let’s plan your <em>wedding weekend</em>',
     days: [
       ['Day 1 — The Welcome', 'An intimate evening to gather your guests, enjoy the first moments together and set the tone for the weekend.', 'Day 1', 'Arrival & Welcome', ['Guest arrivals and transfers to the château', 'Check-in', 'Welcome dinner in a relaxed and convivial atmosphere']],
       ['Day 2 — The Celebration', 'From the ceremony to the wedding dinner and dancing, a day thoughtfully designed around your story.', 'Day 2', 'The Wedding Day', ['Breakfast and leisure time', 'Light lunch for all guests', 'Bridal and groom preparations', 'Photo sessions with bridesmaids and groomsmen', 'The First Look shooting', 'Guest welcome before the ceremony', 'Wedding ceremony — the defining moment of the day', 'Cocktail reception and dinner celebration', 'Dancing party']],
@@ -32,7 +31,6 @@ const t = {
     daysEyebrow: 'L’expérience du week-end',
     daysTitle: 'Votre week-end de <em>mariage</em>',
     programTitle: 'Le programme de votre <em>week-end de mariage</em>',
-    contact: 'Préparons votre <em>week-end de mariage</em>',
     days: [
       ['Jour 1 — L’accueil', 'Une soirée intime pour réunir vos invités, partager les premiers moments ensemble et donner le ton du week-end.', 'Jour 1', 'Arrivée & bienvenue', ['Arrivée des invités et transferts vers le château', 'Installation dans les chambres', 'Dîner de bienvenue dans une ambiance détendue et conviviale']],
       ['Jour 2 — La célébration', 'De la cérémonie au dîner et à la soirée dansante, une journée pensée autour de votre histoire.', 'Jour 2', 'Le jour du mariage', ['Petit-déjeuner et temps libre', 'Déjeuner léger pour tous les invités', 'Préparatifs de la mariée et du marié', 'Séances photo avec les demoiselles et garçons d’honneur', 'La séance photo du First Look', 'Accueil des invités avant la cérémonie', 'La cérémonie — le moment fort de la journée', 'Cocktail et dîner de réception', 'Soirée dansante']],
@@ -49,7 +47,6 @@ const t = {
     daysEyebrow: 'Свадебный уикенд',
     daysTitle: 'Три дня <em>вашей свадьбы</em>',
     programTitle: 'Программа <em>свадебного уикенда</em>',
-    contact: 'Спланируем ваш <em>свадебный уикенд</em>',
     days: [
       ['День 1 — Встреча', 'Камерный вечер, чтобы собрать гостей, провести первые часы вместе и задать настроение всем выходным.', 'День 1', 'Приезд и welcome-ужин', ['Приезд гостей и трансфер в шато', 'Заселение', 'Приветственный ужин в непринуждённой, дружеской атмосфере']],
       ['День 2 — Торжество', 'От церемонии до свадебного ужина и танцев — день, продуманный вокруг вашей истории.', 'День 2', 'День свадьбы', ['Завтрак и свободное время', 'Лёгкий обед для всех гостей', 'Сборы невесты и жениха', 'Фотосессия с подружками невесты и друзьями жениха', 'Съёмка First Look', 'Встреча гостей перед церемонией', 'Свадебная церемония — главный момент дня', 'Коктейль и праздничный ужин', 'Танцевальная вечеринка']],
@@ -89,7 +86,6 @@ export const destination: PageData = {
         t: 'pillars', eyebrow: c.daysEyebrow, title: c.daysTitle, tone: 'ivory', cols: 3, listTitle: c.programTitle,
         items: c.days.map(([label, sub, n, title, list], i) => ({ id: ids[i], label, sub, n, title, text: ul(list), image: images[i], alt: alts[l][i] })),
       },
-      { t: 'contact', title: c.contact },
     ];
   },
 };
