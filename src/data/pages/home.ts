@@ -1,4 +1,4 @@
-import { BLOG_BASE, ROUTES, type Lang } from '../../i18n';
+import { ROUTES, type Lang } from '../../i18n';
 import type { Block, PageData } from '../../lib/blocks';
 
 const r = (k: keyof typeof ROUTES, l: Lang) => ROUTES[k][l];
@@ -85,21 +85,21 @@ export const home = {
     en: {
       title: '<span class="hero__brand">Agence Chance</span> <span class="hero__line">Wedding in France</span>',
       links: [
-        { label: 'Destination wedding', href: BLOG_BASE.en + 'destination-wedding-paris/' },
+        { label: 'Destination wedding', href: ROUTES.destination.en },
         { label: 'Franco-Russian wedding', href: ROUTES.francoRussian.en },
       ],
     },
     fr: {
       title: '<span class="hero__brand">Agence Chance</span> <span class="hero__line">Mariage en France</span>',
       links: [
-        { label: 'Destination wedding', href: BLOG_BASE.fr + 'destination-wedding-paris/' },
+        { label: 'Destination wedding', href: ROUTES.destination.fr },
         { label: 'Mariage franco-russe', href: ROUTES.francoRussian.fr },
       ],
     },
     ru: {
       title: '<span class="hero__brand">Agence Chance</span> <span class="hero__line">Свадьба во Франции</span>',
       links: [
-        { label: 'Destination wedding', href: BLOG_BASE.ru + 'destination-wedding-paris/' },
+        { label: 'Destination wedding', href: ROUTES.destination.ru },
         { label: 'Франко-русская свадьба', href: ROUTES.francoRussian.ru },
       ],
     },
