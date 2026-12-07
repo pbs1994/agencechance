@@ -37,6 +37,7 @@ export const ROUTES = {
     en: '/en/wedding-venues-france/the-great-waterfall/',
     ru: '/ru/wedding-venues-france/la-grande-cascade/',
   },
+  destination: { fr: '/fr/destination-wedding-france/', en: '/en/destination-wedding-france/', ru: '/ru/destination-wedding-france/' },
   francoRussian: { fr: '/fr/mariage-franco-russe/', en: '/en/franco-russian-wedding/', ru: '/ru/franco-russian-wedding/' },
   portfolio: { fr: '/fr/portfolio/', en: '/en/portfolio/', ru: '/ru/portfolio/' },
   ekaterina: { fr: '/fr/portfolio/ekaterina-et-christoph/', en: '/en/portfolio/ekaterina-and-christoph/', ru: '/ru/portfolio/ekaterina-and-christoph/' },

@@ -2696,5 +2696,43 @@
    1920,
    2560
   ]
+ },
+ "local:destination-hero": {
+  "base": "destination-hero",
+  "w": 2560,
+  "h": 1707,
+  "widths": [
+   640,
+   1280,
+   1920,
+   2560
+  ]
+ },
+ "local:destination-day-1": {
+  "base": "destination-day-1",
+  "w": 1280,
+  "h": 1920,
+  "widths": [
+   640,
+   1280
+  ]
+ },
+ "local:destination-day-2": {
+  "base": "destination-day-2",
+  "w": 1280,
+  "h": 1920,
+  "widths": [
+   640,
+   1280
+  ]
+ },
+ "local:destination-day-3": {
+  "base": "destination-day-3",
+  "w": 1121,
+  "h": 1403,
+  "widths": [
+   640,
+   1121
+  ]
  }
 }
