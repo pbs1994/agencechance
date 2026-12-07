@@ -289,39 +289,56 @@ const playLabel = { fr: 'Lire la vidéo', en: 'Play video', ru: 'Смотрет�
     case 'reviews':
       return <Reviews lang={lang} eyebrow={b.eyebrow} title={b.title} />;
 
-    case 'pillars':
+    case 'pillars': {
+      const tiles = (
+        <>
+          <header class="blk-head center reveal">
+            {b.eyebrow && <p class="eyebrow eyebrow--rule">{b.eyebrow}</p>}
+            {b.title && <h2 class="h2" set:html={b.title} />}
+          </header>
+          <ul class:list={['blk-pil__tiles', b.cols === 3 && 'blk-pil__tiles--3']}>
+            {b.items.map((it, i) => (
+              <li class="reveal" style={`--d:${i * 80}ms`}>
+                <a href={`#${it.id}`}>
+                  <div class="media ratio-portrait media--zoom"><Img base={it.image} alt={it.alt ?? it.label} sizes={b.cols === 3 ? '(max-width: 760px) 100vw, 33vw' : '(max-width: 760px) 50vw, 25vw'} position={it.position} /></div>
+                  <span class="blk-pil__label" set:html={it.label} />
+                  {it.sub && <span class="blk-pil__sub">{it.sub}</span>}
+                </a>
+              </li>
+            ))}
+          </ul>
+        </>
+      );
+      const list = (
+        <div class:list={['blk-pil__list', b.listTitle && 'blk-pil__list--titled']}>
+          {b.items.map((it, i) => (
+            <article class:list={['blk-pil__item reveal', it.n && 'blk-pil__item--stack']} id={it.id}>
+              <p class:list={['blk-pil__n', it.n && 'blk-pil__n--word']}>{it.n ?? `0${i + 1}`}</p>
+              <h3 class="h3" set:html={it.title} />
+              <div class="blk-pil__text" set:html={it.text} />
+              {it.cta && <div class="actions blk-pil__cta"><a class="link-arrow" href={it.cta.href}>{it.cta.label}</a></div>}
+            </article>
+          ))}
+        </div>
+      );
+      // with a list title, the detailed list gets its own white section so backgrounds alternate
+      if (b.listTitle) return (
+        <>
+          <section class:list={['section', tone(b.tone), 'blk-pil']}><div class="wrap">{tiles}</div></section>
+          <section class="section blk-pil">
+            <div class="wrap">
+              <h2 class="h2 center reveal" set:html={b.listTitle} />
+              {list}
+            </div>
+          </section>
+        </>
+      );
       return (
         <section class:list={['section', tone(b.tone), 'blk-pil']}>
-          <div class="wrap">
-            <header class="blk-head center reveal">
-              {b.eyebrow && <p class="eyebrow eyebrow--rule">{b.eyebrow}</p>}
-              {b.title && <h2 class="h2" set:html={b.title} />}
-            </header>
-            <ul class:list={['blk-pil__tiles', b.cols === 3 && 'blk-pil__tiles--3']}>
-              {b.items.map((it, i) => (
-                <li class="reveal" style={`--d:${i * 80}ms`}>
-                  <a href={`#${it.id}`}>
-                    <div class="media ratio-portrait media--zoom"><Img base={it.image} alt={it.alt ?? it.label} sizes={b.cols === 3 ? '(max-width: 760px) 100vw, 33vw' : '(max-width: 760px) 50vw, 25vw'} position={it.position} /></div>
-                    <span class="blk-pil__label" set:html={it.label} />
-                    {it.sub && <span class="blk-pil__sub">{it.sub}</span>}
-                  </a>
-                </li>
-              ))}
-            </ul>
-            {b.listTitle && <h2 class="h2 center blk-pil__list-title reveal" set:html={b.listTitle} />}
-            <div class:list={['blk-pil__list', b.listTitle && 'blk-pil__list--titled']}>
-              {b.items.map((it, i) => (
-                <article class:list={['blk-pil__item reveal', it.n && 'blk-pil__item--stack']} id={it.id}>
-                  <p class:list={['blk-pil__n', it.n && 'blk-pil__n--word']}>{it.n ?? `0${i + 1}`}</p>
-                  <h3 class="h3" set:html={it.title} />
-                  <div class="blk-pil__text" set:html={it.text} />
-                  {it.cta && <div class="actions blk-pil__cta"><a class="link-arrow" href={it.cta.href}>{it.cta.label}</a></div>}
-                </article>
-              ))}
-            </div>
-          </div>
+          <div class="wrap">{tiles}{list}</div>
         </section>
       );
+    }
 
     case 'why':
       return (
@@ -544,7 +561,6 @@ const playLabel = { fr: 'Lire la vidéo', en: 'Play video', ru: 'Смотрет�
   .blk-pil__label { display: block; margin-top: 1.2rem; text-align: center; font-family: var(--font-display); font-size: clamp(1rem, 1.5vw, 1.25rem); line-height: 1.35; }
   .blk-pil__tiles--3 { grid-template-columns: repeat(3, 1fr); gap: clamp(1rem, 2vw, 2rem); }
   .blk-pil__sub { display: block; max-width: 24rem; margin: 0.7rem auto 0; text-align: center; font-size: 0.92rem; line-height: 1.7; color: var(--ink-60); }
-  .blk-pil__list-title { margin-top: clamp(4.5rem, 9vw, 8rem); }
   .blk-pil__list--titled { margin-top: clamp(2.5rem, 5vw, 4rem); }
   .blk-pil__text :global(ul) { padding-left: 1.2rem; }
   .blk-pil__text :global(li) { padding-left: 0.3rem; }
