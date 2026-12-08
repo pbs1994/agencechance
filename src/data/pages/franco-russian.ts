@@ -55,7 +55,7 @@ const t = {
 
 const ids = ['art-de-vivre', 'slavic-traditions', 'wedding-host', 'multilingual-vendors'];
 const hostLink = { en: 'Discover our wedding host service', fr: 'Découvrir notre maître de cérémonie', ru: 'Подробнее о ведущем на свадьбу' } as const;
-const images = ['fr-ru-art-de-vivre', 'fr-ru-slavic-traditions-2', 'fr-ru-wedding-host-2', 'fr-ru-multilingual-vendors-2'];
+const images = ['fr-ru-art-de-vivre-2', 'fr-ru-slavic-traditions-3', 'fr-ru-wedding-host-3', 'fr-ru-multilingual-vendors-3'];
 const offer = { en: 'Discover our <em>special offer</em>', fr: 'Découvrez notre <em>offre spéciale</em>', ru: 'Узнайте о нашем <em>специальном предложении</em>' } as const;
 
 export const francoRussian: PageData = {
