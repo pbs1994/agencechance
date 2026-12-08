@@ -64,10 +64,10 @@ export const francoRussian: PageData = {
     fr: { title: 'Mariage franco-russe en France | Agence Chance', description: 'Mariages franco-russes et multiculturels en France : art de vivre à la française, traditions slaves, maître de cérémonie et prestataires en français, anglais et russe.' },
     ru: { title: 'Франко-русская свадьба во Франции | Agence Chance', description: 'Франко-русские и мультикультурные свадьбы во Франции: французский art de vivre, славянские традиции, ведущий и подрядчики, говорящие на французском, английском и русском.' },
   },
-  image: 'fr-ru-hero-2',
+  image: 'fr-ru-hero-3',
   hero: {
-    image: 'fr-ru-hero-2',
-    position: '60% 30%',
+    image: 'fr-ru-hero-3',
+    position: '70% 5%',
     align: 'center',
     en: { title: '<span class="hero__brand">Agence Chance</span> <span class="hero__line">Franco-Russian weddings</span>' },
     fr: { title: '<span class="hero__brand">Agence Chance</span> <span class="hero__line">Mariages franco-russes</span>' },

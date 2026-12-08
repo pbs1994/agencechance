@@ -2686,17 +2686,6 @@
    1280
   ]
  },
- "local:fr-ru-hero-2": {
-  "base": "fr-ru-hero-2",
-  "w": 2560,
-  "h": 1707,
-  "widths": [
-   640,
-   1280,
-   1920,
-   2560
-  ]
- },
  "local:destination-hero-3": {
   "base": "destination-hero-3",
   "w": 2560,
@@ -2733,6 +2722,17 @@
   "widths": [
    640,
    1280
+  ]
+ },
+ "local:fr-ru-hero-3": {
+  "base": "fr-ru-hero-3",
+  "w": 2560,
+  "h": 1708,
+  "widths": [
+   640,
+   1280,
+   1920,
+   2560
   ]
  }
 }
