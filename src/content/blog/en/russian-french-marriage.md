@@ -122,4 +122,4 @@ Our approach sees your wedding as much more than an event: it is the first chapt
 
 Your wedding will be more than a personal union — it will be a new chapter in the long story of French-Russian relations. We put our historical, cultural and logistical expertise at your service to create a memorable event, in the spirit of the inspiration shared by the well-known blog [French Wedding Style](https://frenchweddingstyle.com/).
 
-[Contact us](/en/contacts/) today to turn administrative complexity into a simple love story, and make your French-Russian wedding the start of a beautiful family adventure.
+[Contact us](#contact) today to turn administrative complexity into a simple love story, and make your French-Russian wedding the start of a beautiful family adventure.

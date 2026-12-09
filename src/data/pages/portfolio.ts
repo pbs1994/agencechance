@@ -121,7 +121,7 @@ export const portfolio = {
       tone: i % 2 === 1 ? 'ivory' : undefined,
       cta: { label: { fr: 'Voir le mariage', en: 'View the wedding', ru: 'Смотреть свадьбу' }[l], href: r(c.key, l) },
     })),
-    { t: 'cta', image: '202510-1h2a1901-retouched', title: common[l].plan, button: { label: common[l].planBtn, href: r('contacts', l) } },
+    { t: 'cta', image: '202510-1h2a1901-retouched', title: common[l].plan, button: { label: common[l].planBtn, href: '#contact' } },
   ],
 } satisfies Omit<PageData, 'meta'> as unknown as PageData;
 
@@ -148,7 +148,7 @@ export const couplePages = Object.fromEntries(
           ],
           tone: 'ivory',
         },
-        { t: 'cta', image: '202510-1h2a1402-retouched', title: common[l].plan, button: { label: common[l].planBtn, href: r('contacts', l) } },
+        { t: 'cta', image: '202510-1h2a1402-retouched', title: common[l].plan, button: { label: common[l].planBtn, href: '#contact' } },
       ],
     } as unknown as PageData;
     return [c.key, page];

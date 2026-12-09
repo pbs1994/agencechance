@@ -89,7 +89,7 @@
     },
     {
       "source": "/contacts",
-      "destination": "/ru/contacts/",
+      "destination": "/ru/",
       "permanent": true
     },
     {
@@ -225,6 +225,11 @@
     {
       "source": "/en/chance-agency-copy",
       "destination": "/en/wedding-venues-france/",
+      "permanent": true
+    },
+    {
+      "source": "/en/contacts",
+      "destination": "/en/",
       "permanent": true
     },
     {
@@ -400,6 +405,11 @@
     {
       "source": "/fr/blog/page/3",
       "destination": "/fr/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/contacts",
+      "destination": "/fr/",
       "permanent": true
     },
     {
@@ -595,6 +605,11 @@
     {
       "source": "/ru/blog/page/3",
       "destination": "/ru/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/contacts",
+      "destination": "/ru/",
       "permanent": true
     },
     {

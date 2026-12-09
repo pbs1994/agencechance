@@ -215,4 +215,4 @@ You can choose a classic cream puff tower, order a tiered cake from a master pas
 
 In France, there is a solution for every taste.
 
-If you are planning a wedding in Paris, in a château or elsewhere in France, [get in touch](/en/contacts/). We will help you find the [venue](/en/wedding-venues-france/), caterer and pastry chef so that your wedding dessert becomes one of the highlights of the celebration.
+If you are planning a wedding in Paris, in a château or elsewhere in France, [get in touch](#contact). We will help you find the [venue](/en/wedding-venues-france/), caterer and pastry chef so that your wedding dessert becomes one of the highlights of the celebration.

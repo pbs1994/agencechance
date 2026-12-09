@@ -23,7 +23,7 @@ const services = {
 }[lang] as [keyof typeof ROUTES, string][];
 
 const main: [keyof typeof ROUTES, string][] = [
-  ['about', n.about], ['services', n.services], ['venues', n.venues], ['portfolio', n.portfolio], ['blog', n.blog], ['contacts', n.contacts],
+  ['about', n.about], ['services', n.services], ['venues', n.venues], ['portfolio', n.portfolio], ['blog', n.blog]
 ];
 ---
 <header class:list={['hdr', { 'hdr--over': overHero }]} data-header>
@@ -46,7 +46,7 @@ const main: [keyof typeof ROUTES, string][] = [
         <a href={r('home') + '#pricing'}>{n.prices}</a>
         <a href={r('portfolio')} aria-current={current === r('portfolio') ? 'page' : undefined}>{n.portfolioShort}</a>
       </nav>
-      <a class="hdr__cta" href={r('contacts')} data-cdrawer-open aria-haspopup="dialog">{n.contactUs}</a>
+      <a class="hdr__cta" href="#contact" data-cdrawer-open aria-haspopup="dialog">{n.contactUs}</a>
       <div class="langdd" data-langdd>
         <button class="langdd__btn" type="button" aria-expanded="false" aria-controls="langdd-list" aria-label={`${n.language}: ${LANG_NAME[lang]}`} data-langdd-btn>
           <Flag lang={lang} />

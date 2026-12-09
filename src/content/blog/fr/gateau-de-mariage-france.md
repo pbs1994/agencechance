@@ -217,4 +217,4 @@ On peut choisir une pyramide classique composée de tranches de pâte à sucre. 
 
 En France, on peut trouver une solution pour tous les goûts.
 
-Si vous envisagez de célébrer votre mariage à Paris, dans un château ou dans une autre région de France, [Contactez-nous](/fr/contacts/). Nous vous aiderons à choisir [Un espace](/fr/lieux-de-mariage-en-france/), Catering et pâtissier pour que votre dessert de mariage soit l’un des moments les plus mémorables de la fête.
+Si vous envisagez de célébrer votre mariage à Paris, dans un château ou dans une autre région de France, [Contactez-nous](#contact). Nous vous aiderons à choisir [Un espace](/fr/lieux-de-mariage-en-france/), Catering et pâtissier pour que votre dessert de mariage soit l’un des moments les plus mémorables de la fête.

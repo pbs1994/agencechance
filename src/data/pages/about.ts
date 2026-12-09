@@ -97,18 +97,6 @@ export const about = {
       }, l).map(([title, text]) => ({ title, text })),
     },
     { t: 'reviews' },
-    { t: 'cta', image: '202510-chetkaya-organizaciya1', title: pick({ fr: 'Parlons de <em>votre mariage</em>', en: 'Let’s talk about <em>your wedding</em>', ru: 'Обсудим <em>вашу свадьбу</em>' }, l), button: { label: pick({ fr: 'Prendre rendez-vous', en: 'Book a consultation', ru: 'Записаться на консультацию' }, l), href: r('contacts', l) } },
-  ],
-} as unknown as PageData;
-
-export const contacts = {
-  hero: {
-    image: '202510-1h2a9297-retouched', size: 'tall',
-    fr: { eyebrow: 'Contact', title: 'Consultation <em>personnalisée</em>', lead: 'Commencez à imaginer votre mariage en France.' },
-    en: { eyebrow: 'Contact', title: 'Personal <em>consultation</em>', lead: 'Start imagining your wedding in France.' },
-    ru: { eyebrow: 'Контакты', title: 'Персональная <em>консультация</em>', lead: 'Начните представлять свою свадьбу во Франции.' },
-  },
-  blocks: (l: Lang): Block[] => [
-    { t: 'contact', lead: pick({ fr: 'Écrivez-nous sur WhatsApp ou Telegram, ou laissez votre demande : nous revenons vers vous pour convenir d’un premier échange en ligne de 30 à 45 minutes.', en: 'Message us on WhatsApp or Telegram, or leave a request: we will get back to you to arrange a first 30–45 minute online call.', ru: 'Напишите нам в WhatsApp или Telegram или оставьте заявку — мы свяжемся с вами, чтобы договориться о первой онлайн-встрече на 30–45 минут.' }, l) },
+    { t: 'cta', image: '202510-chetkaya-organizaciya1', title: pick({ fr: 'Parlons de <em>votre mariage</em>', en: 'Let’s talk about <em>your wedding</em>', ru: 'Обсудим <em>вашу свадьбу</em>' }, l), button: { label: pick({ fr: 'Prendre rendez-vous', en: 'Book a consultation', ru: 'Записаться на консультацию' }, l), href: '#contact' } },
   ],
 } as unknown as PageData;

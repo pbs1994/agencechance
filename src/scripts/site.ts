@@ -64,15 +64,17 @@ if (cd) {
     if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) done();
     else setTimeout(done, 450);
   };
-  document.querySelectorAll<HTMLElement>('[data-cdrawer-open]').forEach((b) =>
-    b.addEventListener('click', (e) => {
-      e.preventDefault();
-      opener = b;
-      cd.showModal();
-      document.body.classList.add('is-locked');
-      requestAnimationFrame(() => cd.classList.add('is-open'));
-    }),
-  );
+  // Header button, floating button and every in-content "#contact" link open the drawer
+  document.addEventListener('click', (e) => {
+    const b = (e.target as Element | null)?.closest<HTMLElement>('[data-cdrawer-open], a[href="#contact"]');
+    if (!b || cd.open) return;
+    e.preventDefault();
+    opener = b;
+    document.querySelector<HTMLElement>('[data-menu]:not([hidden]) [data-menu-close]')?.click();
+    cd.showModal();
+    document.body.classList.add('is-locked');
+    requestAnimationFrame(() => cd.classList.add('is-open'));
+  });
   cd.querySelector('[data-cdrawer-close]')?.addEventListener('click', closeCd);
   cd.addEventListener('cancel', (e) => { e.preventDefault(); closeCd(); });
   cd.addEventListener('click', (e) => { if (e.target === cd) closeCd(); });

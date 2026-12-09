@@ -162,7 +162,7 @@ export const venuesHub = {
       t: 'cta', image: '202605-dsc02822dsc02822dsc02822', position: '50% 30%',
       title: { fr: 'Trouvons <em>votre lieu</em>', en: 'Let’s find <em>your venue</em>', ru: 'Найдём <em>вашу площадку</em>' }[l],
       text: { fr: 'Nous orchestrons l’organisation, la coordination et la logistique du jour J.', en: 'We handle the planning, coordination and logistics of the day.', ru: 'Мы берём на себя организацию, координацию и логистику дня свадьбы.' }[l],
-      button: { label: c[l].btn, href: r('contacts', l) },
+      button: { label: c[l].btn, href: '#contact' },
     },
   ],
 } as unknown as PageData;
@@ -182,11 +182,11 @@ export const venuePages = Object.fromEntries(
         { t: 'intro', text: v.intro[l] },
         { t: 'split', image: g.images[0] ?? v.cover, title: c[l].highlights, list: v.facts[l], ratio: 'tall' },
         { t: 'features', title: v.name, items: v.features[l].map(([title, text]) => ({ title, text })), tone: 'ivory' },
-        { t: 'split', image: v.split.image, title: v.split.title[l], text: v.split.text[l], reverse: true, ratio: 'land', cta: { label: c[l].btn, href: r('contacts', l) } },
+        { t: 'split', image: v.split.image, title: v.split.title[l], text: v.split.text[l], reverse: true, ratio: 'land', cta: { label: c[l].btn, href: '#contact' } },
         ...(g.videos.length ? [{ t: 'video', youtube: g.videos[0], title: c[l].film } as Block] : []),
         { t: 'gallery', eyebrow: c[l].gallery, images: g.gallery, alt: v.name, credit: v.credit[l] },
         { t: 'cards', eyebrow: c[l].other, layout: 'two', tone: 'ivory', items: others.map((o) => ({ image: o.cover, title: o.name, meta: o.tagline[l], href: r(o.key, l) })) },
-        { t: 'cta', image: v.cover, title: c[l].ask, button: { label: c[l].btn, href: r('contacts', l) } },
+        { t: 'cta', image: v.cover, title: c[l].ask, button: { label: c[l].btn, href: '#contact' } },
       ],
     } as unknown as PageData;
     return [v.key, page];
