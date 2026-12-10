@@ -23,7 +23,7 @@ const playLabel = { fr: 'Lire la vidéo', en: 'Play video', ru: 'Смотрет�
             {b.eyebrow && <p class="eyebrow">{b.eyebrow}</p>}
             {b.title && <h2 class:list={['h2', 'blk-intro__title', { 'blk-intro__title--sub': b.sub }]} set:html={b.title} />}
             {b.sub && <p class="blk-intro__sub">{b.sub}</p>}
-            <div class="lede" set:html={b.text} />
+            <div class="lede blk-intro__lede" set:html={b.text} />
             {b.cta && <div class="actions"><a class="link-arrow link-arrow--plum" href={b.cta.href}>{b.cta.label}</a></div>}
           </div>
         </section>
@@ -260,6 +260,31 @@ const playLabel = { fr: 'Lire la vidéo', en: 'Play video', ru: 'Смотрет�
         </section>
       );
 
+    case 'icons':
+      return (
+        <section class:list={['section', tone(b.tone)]}>
+          <div class="wrap">
+            <header class:list={['blk-head center reveal', { 'blk-head--eyebrow': !b.title }]}>
+              {b.eyebrow && <p class="eyebrow eyebrow--rule">{b.eyebrow}</p>}
+              {b.title && <h2 class="h2" set:html={b.title} />}
+            </header>
+            <ul class="blk-icons">
+              {b.items.map((it, i) => (
+                <li class="reveal" style={`--d:${i * 80}ms`}>
+                  <span class="blk-icons__icon" aria-hidden="true">
+                    {it.icon === 'cloche' && <svg viewBox="0 0 40 40"><path d="M5 30h30M7 33h26M8 30a12 12 0 0 1 24 0M20 18v-3M18 15h4" /></svg>}
+                    {it.icon === 'fan' && <svg viewBox="0 0 40 40"><path d="M5.9 24.9A15 15 0 0 1 34.1 24.9M14.4 27.9A6 6 0 0 1 25.6 27.9M20 30 5.9 24.9M20 30l-8.6-12.3M20 30V15M20 30l8.6-12.3M20 30l14.1-5.1M20 30v4" /><circle cx="20" cy="30" r="1.2" /></svg>}
+                    {it.icon === 'mic' && <svg viewBox="0 0 40 40"><circle cx="27" cy="13" r="6" /><path d="M22.8 8.8l8.4 8.4M22.8 17.2 10.5 31.5l1.9 1.9 14.4-12.2M11.4 32.4c-1.8 2-3.8 2.4-5.6 1.4" /></svg>}
+                  </span>
+                  <h3 class="blk-icons__title">{it.href ? <a href={it.href}>{it.title}</a> : it.title}</h3>
+                  <p class="blk-icons__text" set:html={it.text} />
+                </li>
+              ))}
+            </ul>
+          </div>
+        </section>
+      );
+
     case 'quote':
       return (
         <section class="section">
@@ -430,6 +455,21 @@ const playLabel = { fr: 'Lire la vidéo', en: 'Play video', ru: 'Смотрет�
 </script>
 
 <style>
+  /* ---- icons: three columns with line icons, hairline dividers ---- */
+  .blk-icons { list-style: none; display: grid; grid-template-columns: repeat(3, 1fr); max-width: 72rem; margin-inline: auto; }
+  .blk-icons li { display: flex; flex-direction: column; align-items: center; text-align: center; padding: 0.4rem clamp(1.2rem, 3vw, 2.8rem); }
+  .blk-icons li + li { border-left: 1px solid var(--hairline); }
+  .blk-icons__icon { display: block; width: 3rem; height: 3rem; margin-bottom: 1.6rem; color: var(--plum); }
+  .blk-icons__icon svg { width: 100%; height: 100%; fill: none; stroke: currentColor; stroke-width: 1.2; stroke-linecap: round; stroke-linejoin: round; }
+  .blk-icons__title { margin-bottom: 1.1rem; font: 400 clamp(1.4rem, 2.2vw, 1.85rem)/1.2 var(--font-display); }
+  .blk-icons__title a { background: linear-gradient(currentColor, currentColor) left bottom / 0 1px no-repeat; transition: background-size 0.5s var(--ease); }
+  .blk-icons__title a:hover { background-size: 100% 1px; }
+  .blk-icons__text { max-width: 19rem; color: var(--ink-80); font-size: 0.95rem; line-height: 1.75; }
+  @media (max-width: 760px) {
+    .blk-icons { grid-template-columns: 1fr; gap: 2.8rem; }
+    .blk-icons li + li { border-left: 0; border-top: 1px solid var(--hairline); padding-top: 2.8rem; }
+  }
+
   /* ---- shared ---- */
   .blk-head { max-width: 46rem; margin-bottom: clamp(3rem, 6vw, 5rem); }
   .blk-head.center { margin-inline: auto; }
@@ -441,6 +481,7 @@ const playLabel = { fr: 'Lire la vidéo', en: 'Play video', ru: 'Смотрет�
   :global(.dash li) { position: relative; padding-left: 1.8rem; }
   :global(.dash li)::before { content: ''; position: absolute; left: 0; top: 0.9em; width: 0.9rem; height: 1px; background: var(--plum); }
   .blk-intro__title { margin-bottom: 2rem; }
+  .blk-intro__lede, .blk-quote p { text-wrap: balance; }
   .blk-intro__title--sub { margin-bottom: 0.9rem; }
   .blk-intro__sub { margin-bottom: 2rem; font-size: 0.78rem; letter-spacing: 0.16em; text-transform: uppercase; color: var(--stone); }
 
