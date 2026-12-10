@@ -108,9 +108,6 @@ const { image, video = false, eyebrow, title, lead, cta, cta2, position, size = 
   /* Two-line H1 on home: brand as a spaced signature above the main line (line break replaces a dash) */
   .hero__title :global(.hero__brand), .hero__title :global(.hero__line) { display: block; }
   .hero__title :global(.hero__brand) { margin-bottom: 0.7rem; font-size: clamp(0.8rem, 1vw, 0.95rem); letter-spacing: 0.34em; text-transform: uppercase; }
-  /* Signature under the main line (about page): spaced caps followed by a short rule */
-  .hero__title :global(.hero__sig) { display: flex; align-items: center; gap: 1.4rem; margin-top: 1.6rem; font-size: clamp(0.8rem, 1vw, 0.95rem); letter-spacing: 0.34em; line-height: 1.4; text-transform: uppercase; }
-  .hero__title :global(.hero__sig)::after { content: ''; width: 3rem; height: 1px; background: currentColor; opacity: 0.8; }
   .hero__links {
     display: flex; flex-wrap: wrap; justify-content: center; gap: 0.8rem 2rem;
     margin-top: 1.8rem; list-style: none;

@@ -3,7 +3,7 @@ import type { Lang, T } from '../i18n';
 export type Link = { label: string; href: string };
 
 export type Block =
-  | { t: 'intro'; eyebrow?: string; title?: string; text: string; cta?: Link; tone?: Tone }
+  | { t: 'intro'; eyebrow?: string; title?: string; sub?: string; text: string; cta?: Link; tone?: Tone }
   | {
       t: 'split';
       image: string;
@@ -20,7 +20,7 @@ export type Block =
       caption?: string;
       position?: string;
     }
-  | { t: 'full'; image: string; alt?: string; quote?: string; cite?: string; position?: string }
+  | { t: 'full'; image: string; alt?: string; quote?: string; cite?: string; position?: string; natural?: boolean }
   | { t: 'features'; eyebrow?: string; title: string; lead?: string; items: { title: string; text: string }[]; tone?: Tone }
   | { t: 'steps'; eyebrow?: string; title: string; lead?: string; items: { title: string; text: string }[]; tone?: Tone }
   | {
@@ -50,11 +50,6 @@ export type Block =
       t: 'why'; eyebrow?: string; title?: string; tone?: Tone; cta?: Link;
       items: { icon: 'globe' | 'chateau' | 'cloche' | 'mark'; title: string; text: string; tags?: string[]; stats?: { value: string; label: string }[]; image: string; alt?: string; position?: string }[];
     }
-  | {
-      t: 'founder'; eyebrow?: string; lead: string; name: string; aka?: string; text: string; quote: string; tone?: Tone;
-      expertise?: { eyebrow: string; items: { icon: 'cloche' | 'fan' | 'mic'; title: string; text: string; href?: string }[] };
-    }
-  | { t: 'team'; image: string; alt?: string; title: string; text: string; position?: string }
   | { t: 'faq'; eyebrow?: string; title?: string; items: { q: string; a: string }[]; tone?: Tone }
   | { t: 'prose'; eyebrow?: string; title?: string; html: string; tone?: Tone };
 
