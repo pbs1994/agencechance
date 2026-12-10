@@ -1,10 +1,9 @@
 import { ROUTES, type Lang } from '../../i18n';
 import type { Block, PageData } from '../../lib/blocks';
 
-/** About us: founder portrait hero, agency lead, Tatiana, her quote, three areas of expertise, full-bleed team photo. */
+/** About us: founder portrait hero, Tatiana, her quote, three areas of expertise, full-bleed team photo. */
 const t = {
   en: {
-    lead: 'A wedding planning agency for international couples celebrating in France.',
     title: 'Tatiana Chance',
     sub: 'Tatiana Balduc — Founder of Agence Chance',
     text: '23 years in France, 14 years in event planning, and a diplomatic background. Tatiana combines an in-depth understanding of French culture and the wedding market with a natural sensitivity to Russian-speaking clients and an international perspective shaped by European and Anglo-American wedding codes.',
@@ -20,7 +19,6 @@ const t = {
     teamAlt: 'The Agence Chance team in front of a French château',
   },
   fr: {
-    lead: 'Une agence d’organisation de mariages pour les couples internationaux qui célèbrent leur union en France.',
     title: 'Tatiana Chance',
     sub: 'Tatiana Balduc — fondatrice d’Agence Chance',
     text: '23 ans en France, 14 ans dans l’organisation d’événements et un parcours diplomatique. Tatiana allie une connaissance approfondie de la culture française et du marché du mariage à une sensibilité naturelle envers la clientèle russophone, et à un regard international nourri des codes du mariage européens et anglo-américains.',
@@ -36,7 +34,6 @@ const t = {
     teamAlt: 'L’équipe d’Agence Chance devant un château français',
   },
   ru: {
-    lead: 'Агентство по организации свадеб для интернациональных пар, которые празднуют во Франции.',
     title: 'Татьяна Шанс',
     sub: 'Татьяна Бальдюк — основательница Agence Chance',
     text: '23 года во Франции, 14 лет в организации мероприятий и дипломатический опыт. Татьяна сочетает глубокое понимание французской культуры и свадебного рынка с естественной чуткостью к русскоязычным клиентам и международным взглядом, сформированным европейскими и англо-американскими свадебными традициями.',
@@ -63,14 +60,13 @@ export const about: PageData = {
     mobileImage: 'about-hero-tatiana',
     mobilePosition: '64% 40%',
     align: 'center',
-    en: { title: '<span class="hero__brand">Agence Chance</span> <span class="hero__line">About us</span>' },
-    fr: { title: '<span class="hero__brand">Agence Chance</span> <span class="hero__line">À propos de nous</span>' },
-    ru: { title: '<span class="hero__brand">Agence Chance</span> <span class="hero__line">О нас</span>' },
+    en: { title: '<span class="hero__brand">Agence Chance</span> <span class="hero__line">Wedding Planner</span>' },
+    fr: { title: '<span class="hero__brand">Agence Chance</span> <span class="hero__line">Wedding Planner</span>' },
+    ru: { title: '<span class="hero__brand">Agence Chance</span> <span class="hero__line">Организатор свадеб</span>' },
   },
   blocks: (l: Lang): Block[] => {
     const c = t[l];
     return [
-      { t: 'intro', eyebrow: 'Agence Chance', text: `<p>${c.lead}</p>` },
       { t: 'intro', title: c.title, sub: c.sub, text: `<p>${c.text}</p>`, tone: 'ivory' },
       { t: 'quote', text: c.quote, cite: c.title },
       {
