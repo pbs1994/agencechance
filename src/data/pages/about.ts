@@ -74,7 +74,7 @@ export const about: PageData = {
         items: c.items.map(([title, text], i) => ({ icon: icons[i], title, text, href: links[i]?.[l] })),
       },
       { t: 'intro', title: c.team, text: `<p>${c.teamText}</p>` },
-      { t: 'full', image: 'about-team', alt: c.teamAlt, position: '50% 70%', natural: true },
+      { t: 'full', image: 'about-team-2', alt: c.teamAlt, position: '50% 70%', natural: true },
     ];
   },
 };

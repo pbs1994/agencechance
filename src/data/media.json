@@ -2744,10 +2744,10 @@
    2528
   ]
  },
- "local:about-team": {
-  "base": "about-team",
+ "local:about-team-2": {
+  "base": "about-team-2",
   "w": 2560,
-  "h": 1708,
+  "h": 1707,
   "widths": [
    640,
    1280,
