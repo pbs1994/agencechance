@@ -40,21 +40,21 @@ export type Block =
   | { t: 'gallery'; eyebrow?: string; title?: string; images: string[]; alt?: string; credit?: string }
   | { t: 'video'; youtube: string; title?: string; h1?: boolean; eyebrow?: string; credit?: string; poster?: string; tone?: Tone }
   | { t: 'carousel'; eyebrow?: string; title?: string; items: { title: string; href: string; image: string; alt?: string }[]; label: string; prev: string; next: string; tone?: Tone }
-  | { t: 'stats'; items: { value: string; label: string }[] }
+  | { t: 'stats'; eyebrow?: string; title?: string; note?: string; tone?: Tone; items: { value: string; label: string }[] }
   | { t: 'quote'; text: string; cite?: string }
   | { t: 'cta'; image: string; eyebrow?: string; title: string; text?: string; button: Link; position?: string }
   | { t: 'contact'; title?: string; lead?: string }
   | { t: 'reviews'; eyebrow?: string; title?: string }
-  | { t: 'pillars'; eyebrow?: string; title?: string; cols?: 3 | 4; listTitle?: string; items: { id: string; label: string; sub?: string; n?: string; title: string; text: string; image: string; alt?: string; position?: string; cta?: Link }[]; tone?: Tone }
+  | { t: 'pillars'; eyebrow?: string; title?: string; cols?: 3 | 4; listTitle?: string; items: { id: string; label: string; sub?: string; n?: string; title: string; text: string; image: string; alt?: string; position?: string; cta?: Link; price?: string }[]; tone?: Tone }
   | {
       t: 'why'; eyebrow?: string; title?: string; tone?: Tone; cta?: Link;
       items: { icon: 'globe' | 'chateau' | 'cloche' | 'mark'; title: string; text: string; tags?: string[]; stats?: { value: string; label: string }[]; image: string; alt?: string; position?: string }[];
     }
-  | { t: 'icons'; eyebrow?: string; title?: string; items: { icon: 'cloche' | 'fan' | 'mic'; title: string; text: string; href?: string }[]; tone?: Tone }
+  | { t: 'icons'; eyebrow?: string; title?: string; items: { icon: 'cloche' | 'fan' | 'mic' | 'clipboard' | 'pin' | 'people' | 'chat' | 'calendar'; title: string; text: string; href?: string }[]; tone?: Tone }
   | { t: 'faq'; eyebrow?: string; title?: string; items: { q: string; a: string }[]; tone?: Tone }
   | { t: 'prose'; eyebrow?: string; title?: string; html: string; tone?: Tone };
 
-export type Tone = 'ivory' | 'sand' | 'ink';
+export type Tone = 'ivory' | 'sand' | 'ink' | 'paper';
 export type Card = { image: string; title: string; text?: string; href: string; label?: string; meta?: string };
 
 export type PageData = {
