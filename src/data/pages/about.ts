@@ -11,7 +11,7 @@ const t = {
     expEyebrow: 'Our expertise',
     items: [
       ['Planning', 'A seamless, custom-made organisation from the first idea to the final detail.'],
-      ['Art Direction', 'Personalised wedding concept, scenography, decoration and even production.'],
+      ['Art Direction', 'Personalised wedding concept, scenography, decoration and event production.'],
       ['Wedding Hosting', 'Professional, multilingual hosting to unite guests, cultures and traditions.'],
     ],
     team: 'Our team',
@@ -26,7 +26,7 @@ const t = {
     expEyebrow: 'Notre expertise',
     items: [
       ['Organisation', 'Une organisation fluide et sur mesure, de la première idée au moindre détail.'],
-      ['Direction artistique', 'Concept de mariage personnalisé, scénographie, décoration et même production.'],
+      ['Direction artistique', 'Concept de mariage personnalisé, scénographie, décoration et production événementielle.'],
       ['Maître de cérémonie', 'Une animation professionnelle et multilingue qui réunit invités, cultures et traditions.'],
     ],
     team: 'Notre équipe',
@@ -41,7 +41,7 @@ const t = {
     expEyebrow: 'Наша экспертиза',
     items: [
       ['Организация', 'Безупречная организация под ключ — от первой идеи до последней детали.'],
-      ['Арт-дирекшн', 'Индивидуальная концепция свадьбы, сценография, декор и даже продакшн.'],
+      ['Арт-дирекшн', 'Индивидуальная концепция свадьбы, сценография, декор и ивент-продакшн.'],
       ['Ведущий на свадьбу', 'Профессиональный многоязычный ведущий, который объединит гостей, культуры и традиции.'],
     ],
     team: 'Наша команда',
