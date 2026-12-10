@@ -50,6 +50,11 @@ export type Block =
       t: 'why'; eyebrow?: string; title?: string; tone?: Tone; cta?: Link;
       items: { icon: 'globe' | 'chateau' | 'cloche' | 'mark'; title: string; text: string; tags?: string[]; stats?: { value: string; label: string }[]; image: string; alt?: string; position?: string }[];
     }
+  | {
+      t: 'founder'; eyebrow?: string; lead: string; name: string; aka?: string; text: string; quote: string; tone?: Tone;
+      expertise?: { eyebrow: string; items: { icon: 'cloche' | 'fan' | 'mic'; title: string; text: string; href?: string }[] };
+    }
+  | { t: 'team'; image: string; alt?: string; title: string; text: string; position?: string }
   | { t: 'faq'; eyebrow?: string; title?: string; items: { q: string; a: string }[]; tone?: Tone }
   | { t: 'prose'; eyebrow?: string; title?: string; html: string; tone?: Tone };
 

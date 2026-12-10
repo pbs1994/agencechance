@@ -2732,5 +2732,27 @@
    640,
    1122
   ]
+ },
+ "local:about-hero-tatiana": {
+  "base": "about-hero-tatiana",
+  "w": 2528,
+  "h": 1422,
+  "widths": [
+   640,
+   1280,
+   1920,
+   2528
+  ]
+ },
+ "local:about-team": {
+  "base": "about-team",
+  "w": 2560,
+  "h": 1708,
+  "widths": [
+   640,
+   1280,
+   1920,
+   2560
+  ]
  }
 }
