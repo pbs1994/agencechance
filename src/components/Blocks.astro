@@ -30,9 +30,7 @@ const playLabel = { fr: 'Lire la vidéo', en: 'Play video', ru: 'Смотрет�
       return (
         <section class:list={['section', tone(b.tone)]}>
           <div class="wrap wrap--text center reveal">
-            {b.image
-              ? <div class="media ratio-portrait blk-intro__portrait"><Img base={b.image} alt={b.alt ?? ''} sizes="(max-width: 760px) 80vw, 380px" /></div>
-              : <span class="ornament" aria-hidden="true"></span>}
+            <span class="ornament" aria-hidden="true"></span>
             {b.eyebrow && <p class="eyebrow">{b.eyebrow}</p>}
             {b.title && <h2 class:list={['h2', 'blk-intro__title', { 'blk-intro__title--sub': b.sub }]} set:html={b.title} />}
             {b.sub && <p class="blk-intro__sub">{b.sub}</p>}
@@ -43,6 +41,20 @@ const playLabel = { fr: 'Lire la vidéo', en: 'Play video', ru: 'Смотрет�
       );
 
     case 'split':
+      if (b.bleed) return (
+        <section class:list={['blk-bleed', tone(b.tone), { 'blk-bleed--rev': b.reverse }]}>
+          <figure class="media reveal-img blk-bleed__media">
+            <Img base={b.image} alt={b.alt ?? ''} sizes="(max-width: 860px) 100vw, 50vw" position={b.position} />
+          </figure>
+          <div class="blk-bleed__text reveal">
+            {b.eyebrow && <p class="eyebrow eyebrow--rule">{b.eyebrow}</p>}
+            <h2 class="h2" set:html={b.title} />
+            {b.subtitle && <p class="blk-split__sub">{b.subtitle}</p>}
+            <div class="blk-split__body lede">{b.text?.map((p) => <p set:html={p} />)}</div>
+            {b.cta && <div class="actions"><a class="link-arrow" href={b.cta.href}>{b.cta.label}</a></div>}
+          </div>
+        </section>
+      );
       return (
         <section class:list={['section', tone(b.tone)]}>
           <div class:list={['wrap', 'blk-split', { 'blk-split--rev': b.reverse }]}>
@@ -499,7 +511,6 @@ const playLabel = { fr: 'Lire la vidéo', en: 'Play video', ru: 'Смотрет�
   :global(.dash li) { position: relative; padding-left: 1.8rem; }
   :global(.dash li)::before { content: ''; position: absolute; left: 0; top: 0.9em; width: 0.9rem; height: 1px; background: var(--plum); }
   .blk-intro__title { margin-bottom: 2rem; }
-  .blk-intro__portrait { width: min(100%, 380px); margin: 0 auto 3rem; }
   .blk-intro__lede, .blk-quote p { text-wrap: balance; }
   .blk-intro__title--sub { margin-bottom: 0.9rem; }
   .blk-intro__sub { margin-bottom: 2rem; font-size: 0.78rem; letter-spacing: 0.16em; text-transform: uppercase; color: var(--stone); }
@@ -507,6 +518,16 @@ const playLabel = { fr: 'Lire la vidéo', en: 'Play video', ru: 'Смотрет�
   /* ---- split ---- */
   .blk-split { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(3rem, 8vw, 8rem); align-items: center; }
   .blk-split--rev .blk-split__media { order: 2; }
+  /* split, photo bleeding to the screen edge at full height */
+  .blk-bleed { display: grid; grid-template-columns: 1fr 1fr; align-items: center; }
+  .blk-bleed__media { margin: 0; height: max(100svh, 40rem); }
+  .blk-bleed__text { max-width: 34rem; padding: var(--space) clamp(1.5rem, 6vw, 7rem); }
+  .blk-bleed--rev .blk-bleed__media { order: 2; }
+  @media (max-width: 860px) {
+    .blk-bleed { grid-template-columns: 1fr; }
+    .blk-bleed__media { height: auto; aspect-ratio: 4 / 5; }
+    .blk-bleed--rev .blk-bleed__media { order: 0; }
+  }
   .blk-split__media { margin: 0; }
   .blk-split__text { max-width: 32rem; }
   .blk-split__body { margin-top: 2rem; color: var(--ink-80); }

@@ -14,6 +14,7 @@ const t = {
       ['Entertainment', 'Setting the tone for the reception, encouraging interaction between guests from different countries and bringing Slavic traditions into the celebration.'],
     ],
     name: 'Tatiana Chance',
+    role: 'Your wedding host',
     bio: 'Tatiana Chance hosts weddings organised by Agence Chance, bringing together guests, traditions and cultures for a seamless and memorable celebration.',
     alt: 'Tatiana Chance, wedding host, in a burgundy gown on the steps of a French château',
     priceEyebrow: 'Prices',
@@ -33,6 +34,7 @@ const t = {
       ['Animation', 'Donner le ton de la réception, créer des liens entre des invités venus de différents pays et intégrer les traditions slaves à la fête.'],
     ],
     name: 'Tatiana Chance',
+    role: 'Votre maître de cérémonie',
     bio: 'Tatiana Chance anime les mariages organisés par Agence Chance, en réunissant invités, traditions et cultures pour une célébration fluide et mémorable.',
     alt: 'Tatiana Chance, maître de cérémonie, en robe bordeaux sur les marches d’un château français',
     priceEyebrow: 'Tarifs',
@@ -52,6 +54,7 @@ const t = {
       ['Программа вечера', 'Ведущая задаёт тон банкету, знакомит и объединяет гостей из разных стран и вплетает в праздник славянские традиции.'],
     ],
     name: 'Татьяна Шанс',
+    role: 'Ваша ведущая',
     bio: 'Татьяна Шанс ведёт свадьбы, организованные Agence Chance, объединяя гостей, традиции и культуры ради безупречного и запоминающегося праздника.',
     alt: 'Татьяна Шанс, ведущая на свадьбу, в бордовом платье на ступенях французского шато',
     priceEyebrow: 'Цены',
@@ -81,7 +84,7 @@ export const host: PageData = {
     return [
       { t: 'intro', eyebrow: c.langs, text: `<p>${c.intro}</p>` },
       { t: 'icons', eyebrow: c.whyEyebrow, tone: 'ivory', items: c.why.map(([title, text], i) => ({ icon: icons[i], title, text })) },
-      { t: 'intro', image: 'host-tatiana', alt: c.alt, title: c.name, text: `<p>${c.bio}</p>` },
+      { t: 'split', bleed: true, image: 'host-tatiana', alt: c.alt, position: '50% 40%', eyebrow: c.role, title: c.name, text: [c.bio] },
       {
         t: 'pricing', eyebrow: c.priceEyebrow, title: c.priceTitle, price: c.price, text: [c.exclusive], tone: 'sand',
         cta: { label: c.planningLink, href: ROUTES.planning[l] },

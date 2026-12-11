@@ -3,7 +3,7 @@ import type { Lang, T } from '../i18n';
 export type Link = { label: string; href: string };
 
 export type Block =
-  | { t: 'intro'; image?: string; alt?: string; eyebrow?: string; title?: string; sub?: string; text: string; cta?: Link; tone?: Tone }
+  | { t: 'intro'; eyebrow?: string; title?: string; sub?: string; text: string; cta?: Link; tone?: Tone }
   | {
       t: 'split';
       image: string;
@@ -19,6 +19,8 @@ export type Block =
       ratio?: 'portrait' | 'land' | 'tall';
       caption?: string;
       position?: string;
+      /** photo flush to the screen edge at full viewport height */
+      bleed?: boolean;
     }
   | { t: 'full'; image: string; alt?: string; quote?: string; cite?: string; position?: string; natural?: boolean }
   | { t: 'features'; eyebrow?: string; title: string; lead?: string; items: { title: string; text: string }[]; tone?: Tone }
