@@ -19,7 +19,7 @@ export type Block =
       ratio?: 'portrait' | 'land' | 'tall';
       caption?: string;
       position?: string;
-      /** photo flush to the screen edge at full viewport height */
+      /** photo at full viewport height */
       bleed?: boolean;
     }
   | { t: 'full'; image: string; alt?: string; quote?: string; cite?: string; position?: string; natural?: boolean }

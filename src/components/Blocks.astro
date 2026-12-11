@@ -42,7 +42,8 @@ const playLabel = { fr: 'Lire la vidéo', en: 'Play video', ru: 'Смотрет�
 
     case 'split':
       if (b.bleed) return (
-        <section class:list={['blk-bleed', tone(b.tone), { 'blk-bleed--rev': b.reverse }]}>
+        <section class:list={['section', tone(b.tone)]}>
+          <div class:list={['wrap', 'blk-bleed', { 'blk-bleed--rev': b.reverse }]}>
           <figure class="media reveal-img blk-bleed__media">
             <Img base={b.image} alt={b.alt ?? ''} sizes="(max-width: 860px) 100vw, 50vw" position={b.position} />
           </figure>
@@ -52,6 +53,7 @@ const playLabel = { fr: 'Lire la vidéo', en: 'Play video', ru: 'Смотрет�
             {b.subtitle && <p class="blk-split__sub">{b.subtitle}</p>}
             <div class="blk-split__body lede">{b.text?.map((p) => <p set:html={p} />)}</div>
             {b.cta && <div class="actions"><a class="link-arrow" href={b.cta.href}>{b.cta.label}</a></div>}
+          </div>
           </div>
         </section>
       );
@@ -518,10 +520,10 @@ const playLabel = { fr: 'Lire la vidéo', en: 'Play video', ru: 'Смотрет�
   /* ---- split ---- */
   .blk-split { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(3rem, 8vw, 8rem); align-items: center; }
   .blk-split--rev .blk-split__media { order: 2; }
-  /* split, photo bleeding to the screen edge at full height */
-  .blk-bleed { display: grid; grid-template-columns: 1fr 1fr; align-items: center; }
+  /* split with a full-height photo */
+  .blk-bleed { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(3rem, 8vw, 8rem); align-items: center; }
   .blk-bleed__media { margin: 0; height: max(100svh, 40rem); }
-  .blk-bleed__text { max-width: 34rem; padding: var(--space) clamp(1.5rem, 6vw, 7rem); }
+  .blk-bleed__text { max-width: 32rem; }
   .blk-bleed--rev .blk-bleed__media { order: 2; }
   @media (max-width: 860px) {
     .blk-bleed { grid-template-columns: 1fr; }
