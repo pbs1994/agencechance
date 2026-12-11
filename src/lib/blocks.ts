@@ -3,7 +3,7 @@ import type { Lang, T } from '../i18n';
 export type Link = { label: string; href: string };
 
 export type Block =
-  | { t: 'intro'; eyebrow?: string; title?: string; sub?: string; text: string; cta?: Link; tone?: Tone }
+  | { t: 'intro'; image?: string; alt?: string; eyebrow?: string; title?: string; sub?: string; text: string; cta?: Link; tone?: Tone }
   | {
       t: 'split';
       image: string;

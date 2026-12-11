@@ -30,7 +30,9 @@ const playLabel = { fr: 'Lire la vidéo', en: 'Play video', ru: 'Смотрет�
       return (
         <section class:list={['section', tone(b.tone)]}>
           <div class="wrap wrap--text center reveal">
-            <span class="ornament" aria-hidden="true"></span>
+            {b.image
+              ? <div class="media ratio-portrait blk-intro__portrait"><Img base={b.image} alt={b.alt ?? ''} sizes="(max-width: 760px) 80vw, 380px" /></div>
+              : <span class="ornament" aria-hidden="true"></span>}
             {b.eyebrow && <p class="eyebrow">{b.eyebrow}</p>}
             {b.title && <h2 class:list={['h2', 'blk-intro__title', { 'blk-intro__title--sub': b.sub }]} set:html={b.title} />}
             {b.sub && <p class="blk-intro__sub">{b.sub}</p>}
@@ -497,6 +499,7 @@ const playLabel = { fr: 'Lire la vidéo', en: 'Play video', ru: 'Смотрет�
   :global(.dash li) { position: relative; padding-left: 1.8rem; }
   :global(.dash li)::before { content: ''; position: absolute; left: 0; top: 0.9em; width: 0.9rem; height: 1px; background: var(--plum); }
   .blk-intro__title { margin-bottom: 2rem; }
+  .blk-intro__portrait { width: min(100%, 380px); margin: 0 auto 3rem; }
   .blk-intro__lede, .blk-quote p { text-wrap: balance; }
   .blk-intro__title--sub { margin-bottom: 0.9rem; }
   .blk-intro__sub { margin-bottom: 2rem; font-size: 0.78rem; letter-spacing: 0.16em; text-transform: uppercase; color: var(--stone); }
