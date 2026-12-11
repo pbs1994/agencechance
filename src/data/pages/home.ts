@@ -20,7 +20,7 @@ export const feeBlock = (l: Lang): Block => ({
   } as const)[l]],
   cta: {
     label: ({ en: 'See the detailed description of our services', fr: 'Voir le détail de nos services', ru: 'Подробнее о наших услугах' } as const)[l],
-    href: ROUTES.services[l],
+    href: ROUTES.planning[l],
   },
 });
 
@@ -130,7 +130,6 @@ export const home = {
       fr: {
         introEyebrow: 'Agence Chance',
         intro: 'Agence de wedding planning pour les couples internationaux qui célèbrent leur mariage en France. Nous créons des mariages et des week-ends de destination wedding dans des châteaux d’exception et des lieux prestigieux, à Paris, en Normandie et au-delà, en anglais, en français et en russe.',
-        introCta: 'En savoir plus sur l’agence',
         founderEyebrow: 'La fondatrice',
         founderTitle: 'Tatiana <em>Chance</em>',
         founder: [
@@ -191,7 +190,6 @@ export const home = {
       en: {
         introEyebrow: 'Agence Chance',
         intro: 'A wedding planning agency for international couples celebrating in France. We create weddings and destination wedding weekends in exceptional châteaux and prestigious venues across Paris, Normandy and beyond, in English, French and Russian.',
-        introCta: 'More about the agency',
         founderEyebrow: 'The founder',
         founderTitle: 'Tatiana <em>Chance</em>',
         founder: [
@@ -252,7 +250,6 @@ export const home = {
       ru: {
         introEyebrow: 'Agence Chance',
         intro: 'Свадебное агентство для международных пар, которые празднуют свадьбу во Франции. Мы организуем свадьбы и свадебные выходные в формате destination wedding в великолепных замках и на престижных площадках Парижа, Нормандии и других регионов — на английском, французском и русском языках.',
-        introCta: 'Подробнее об агентстве',
         founderEyebrow: 'Основательница',
         founderTitle: 'Татьяна <em>Шанс</em>',
         founder: [
@@ -313,7 +310,7 @@ export const home = {
     }[l];
 
     return [
-      { t: 'intro', eyebrow: t.introEyebrow, text: t.intro, cta: { label: t.introCta, href: r('about', l) } },
+      { t: 'intro', eyebrow: t.introEyebrow, text: t.intro },
       {
         t: 'video', youtube: 'https://www.youtube.com/watch?v=PBzarYCaO1o', poster: 'video-presentation-2', tone: 'ivory',
         eyebrow: ({ en: 'Video presentation', fr: 'Présentation vidéo', ru: 'Видеопрезентация' } as const)[l],
