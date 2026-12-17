@@ -48,6 +48,7 @@ function setMenu(open: boolean) {
 }
 openBtn?.addEventListener('click', () => setMenu(true));
 closeBtn?.addEventListener('click', () => setMenu(false));
+menu?.addEventListener('click', (e) => { if (e.target === menu) setMenu(false); });
 document.addEventListener('keydown', (e) => {
   if (e.key === 'Escape' && menu && !menu.hidden) setMenu(false);
 });
