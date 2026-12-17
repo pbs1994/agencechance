@@ -199,7 +199,7 @@ export const venuesHub = {
     },
     ...cards.map((v, i): Block => ({
       t: 'split', image: v.image, alt: v.name, eyebrow: v.tagline, title: v.name, text: [v.text], ratio: 'land',
-      reverse: i % 2 === 1, tone: i % 2 === 1 ? 'ivory' : undefined, cta: v.href ? { label: c[l].more, href: v.href } : undefined,
+      reverse: i % 2 === 1, tone: i % 2 === 0 ? 'ivory' : undefined, cta: v.href ? { label: c[l].more, href: v.href } : undefined,
     })),
     ];
   },
