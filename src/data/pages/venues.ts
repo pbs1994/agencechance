@@ -201,12 +201,6 @@ export const venuesHub = {
       t: 'split', image: v.image, alt: v.name, eyebrow: v.tagline, title: v.name, text: [v.text], ratio: 'land',
       reverse: i % 2 === 1, tone: i % 2 === 1 ? 'ivory' : undefined, cta: v.href ? { label: c[l].more, href: v.href } : undefined,
     })),
-    {
-      t: 'cta', image: '202605-dsc02822dsc02822dsc02822', position: '50% 30%',
-      title: { fr: 'Trouvons <em>votre lieu</em>', en: 'Let’s find <em>your venue</em>', ru: 'Найдём <em>вашу площадку</em>' }[l],
-      text: { fr: 'Nous orchestrons l’organisation, la coordination et la logistique du jour J.', en: 'We handle the planning, coordination and logistics of the day.', ru: 'Мы берём на себя организацию, координацию и логистику дня свадьбы.' }[l],
-      button: { label: c[l].btn, href: '#contact' },
-    },
     ];
   },
 } as unknown as PageData;
