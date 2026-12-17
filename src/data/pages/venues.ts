@@ -7,6 +7,10 @@ const r = (k: keyof typeof ROUTES, l: Lang) => ROUTES[k][l];
 type Venue = {
   key: 'bonnemare' | 'bouffemont' | 'cascade';
   cover: string;
+  /** photo on the venues hub card, when it differs from the cover */
+  card?: string;
+  /** one-line description on the venues hub */
+  hub: T;
   name: string;
   tagline: T;
   short: T;
@@ -24,6 +28,11 @@ const venues: Venue[] = [
     cover: '202605-0016-resized',
     name: 'Château de Bonnemare',
     tagline: { fr: 'Normandie · à 1 h 30 de Paris', en: 'Normandy · 1h30 from Paris', ru: 'Нормандия · 1,5 часа от Парижа' },
+    hub: {
+      fr: 'Authentique château Renaissance du XVIe siècle, classé Monument historique.',
+      en: 'Authentic 16th-century Renaissance château, recognised as a French Historic Monument.',
+      ru: 'Подлинный ренессансный замок XVI века, признанный историческим памятником Франции.',
+    },
     short: {
       fr: 'Château du XVIe siècle classé Monument historique, suites d’époque et parc de 22 hectares.',
       en: 'A listed 16th-century château with period suites and a 22-hectare park.',
@@ -59,8 +68,14 @@ const venues: Venue[] = [
   {
     key: 'bouffemont',
     cover: '202605-chateau-bouffemont-france-demi-s-design-333',
+    card: 'chateau-bouffemont-aerial',
     name: 'Château Bouffémont',
-    tagline: { fr: 'Aux portes de Paris · 30 minutes', en: 'At the gates of Paris · 30 minutes', ru: 'У ворот Парижа · 30 минут' },
+    tagline: { fr: 'Aux portes de Paris', en: 'At the gates of Paris', ru: 'У ворот Парижа' },
+    hub: {
+      fr: 'Élégant château du XIXe siècle, entre grandeur historique et luxe contemporain.',
+      en: 'Elegant 19th-century château blending historic grandeur with contemporary luxury.',
+      ru: 'Элегантный замок XIX века, где историческое величие сочетается с современной роскошью.',
+    },
     short: {
       fr: 'Château Belle Époque privatisable, escaliers monumentaux et parc — à 30 minutes de Paris.',
       en: 'A private Belle Époque château with monumental staircases and a park — 30 minutes from Paris.',
@@ -98,6 +113,11 @@ const venues: Venue[] = [
     cover: '202605-001151',
     name: 'La Grande Cascade',
     tagline: { fr: 'Paris · Bois de Boulogne', en: 'Paris · Bois de Boulogne', ru: 'Париж · Булонский лес' },
+    hub: {
+      fr: 'Restaurant étoilé au Guide Michelin, pour une expérience gastronomique d’exception dans un lieu emblématique de Paris.',
+      en: 'Michelin-starred restaurant offering an exceptional gastronomic experience in an iconic Parisian setting.',
+      ru: 'Ресторан со звездой Michelin — исключительный гастрономический опыт в легендарном парижском месте.',
+    },
     short: {
       fr: 'Restaurant Belle Époque étoilé au Guide Michelin, pour un dîner de mariage intimiste jusqu’à 30 invités.',
       en: 'A Michelin-starred Belle Époque restaurant for an intimate wedding dinner of up to 30 guests.',
@@ -138,25 +158,48 @@ const c = {
   ru: { highlights: 'Главное', gallery: 'Атмосфера', film: 'Фильм', ask: 'Рассматриваете <em>эту площадку</em>?', btn: 'Записаться на консультацию', other: 'Другие площадки', more: 'Подробнее' },
 };
 
+/** Venues shown on the hub only, without a page of their own (yet) */
+const hubOnly: { after: Venue['key']; image: string; name: string; tagline: T; hub: T }[] = [
+  {
+    after: 'bouffemont',
+    image: 'chateau-aveny',
+    name: 'Château d’Aveny',
+    tagline: { fr: 'Normandie · à 1 h 30 de Paris', en: 'Normandy · 1h30 from Paris', ru: 'Нормандия · 1,5 часа от Парижа' },
+    hub: {
+      fr: 'Château du XVIIIe siècle à l’élégante architecture classique, avec une belle capacité d’accueil.',
+      en: '18th-century château with elegant classical architecture and generous guest capacity.',
+      ru: 'Замок XVIII века с изящной классической архитектурой и большой вместимостью для гостей.',
+    },
+  },
+];
+
 export const venuesHub = {
   hero: {
-    image: '202605-1h2a5472-resized',
-    fr: { eyebrow: 'Lieux', title: 'Lieux de mariage <em>en France</em>', lead: 'La sélection d’Agence Chance pour les mariages multiculturels et les destination weddings.' },
-    en: { eyebrow: 'Venues', title: 'Wedding venues <em>in France</em>', lead: 'Agence Chance’s selection for multicultural and destination weddings.' },
-    ru: { eyebrow: 'Площадки', title: 'Свадебные площадки <em>во Франции</em>', lead: 'Подборка Agence Chance для мультикультурных свадеб и destination weddings.' },
+    image: 'venues-hero-bouffemont',
+    position: '50% 60%',
+    align: 'center',
+    fr: { title: 'Lieux de mariage en France' },
+    en: { title: 'Wedding venues in France' },
+    ru: { title: 'Свадебные площадки во Франции' },
   },
-  blocks: (l: Lang): Block[] => [
+  blocks: (l: Lang): Block[] => {
+    const cards = venues.flatMap((v) => [
+      { image: v.card ?? v.cover, name: v.name, tagline: v.tagline[l], text: v.hub[l], href: r(v.key, l) as string | undefined },
+      ...hubOnly.filter((h) => h.after === v.key).map((h) => ({ image: h.image, name: h.name, tagline: h.tagline[l], text: h.hub[l], href: undefined })),
+    ]);
+    return [
     {
       t: 'intro',
+      eyebrow: { fr: 'La sélection Agence Chance', en: 'Agence Chance selection', ru: 'Подборка Agence Chance' }[l],
       text: {
-        fr: 'Chaque adresse est choisie autant pour sa beauté que pour <em>l’expérience</em> qu’elle offre à des invités venus d’horizons différents. Selon votre projet, nous sélectionnons d’autres propriétés d’exception partout en France.',
-        en: 'Every address is chosen as much for its beauty as for the <em>experience</em> it offers guests from different backgrounds. Depending on your project, we select other exceptional properties all over France.',
-        ru: 'Каждое место мы выбираем не только за красоту, но и за <em>впечатления</em>, которые оно дарит гостям из разных стран. Под ваш проект подберём и другие исключительные площадки по всей Франции.',
+        fr: '<p>Chaque lieu de notre sélection est choisi autant pour sa <em>beauté</em> que pour <em>l’expérience</em> qu’il offre à nos invités internationaux.</p><p>Notre sélection réunit des propriétés d’exception à Paris et en Normandie, tout en restant ouverte à des lieux remarquables partout en France, selon la vision de votre mariage.</p>',
+        en: '<p>Every venue in our selection is chosen as much for its <em>beauty</em> as for the <em>experience</em> it offers our international guests.</p><p>Our selection features exceptional properties in Paris and Normandy, while remaining open to remarkable venues throughout France, depending on your wedding vision.</p>',
+        ru: '<p>Каждую площадку в нашей подборке мы выбираем не только за <em>красоту</em>, но и за <em>впечатления</em>, которые она дарит нашим гостям из разных стран.</p><p>В подборке — исключительные места в Париже и Нормандии, но мы открыты и другим замечательным площадкам по всей Франции, в зависимости от того, какой вы видите свою свадьбу.</p>',
       }[l],
     },
-    ...venues.map((v, i): Block => ({
-      t: 'split', image: v.cover, alt: v.name, eyebrow: v.tagline[l], title: v.name, text: [v.short[l]], ratio: 'land',
-      reverse: i % 2 === 1, tone: i % 2 === 1 ? 'ivory' : undefined, cta: { label: c[l].more, href: r(v.key, l) },
+    ...cards.map((v, i): Block => ({
+      t: 'split', image: v.image, alt: v.name, eyebrow: v.tagline, title: v.name, text: [v.text], ratio: 'land',
+      reverse: i % 2 === 1, tone: i % 2 === 1 ? 'ivory' : undefined, cta: v.href ? { label: c[l].more, href: v.href } : undefined,
     })),
     {
       t: 'cta', image: '202605-dsc02822dsc02822dsc02822', position: '50% 30%',
@@ -164,7 +207,8 @@ export const venuesHub = {
       text: { fr: 'Nous orchestrons l’organisation, la coordination et la logistique du jour J.', en: 'We handle the planning, coordination and logistics of the day.', ru: 'Мы берём на себя организацию, координацию и логистику дня свадьбы.' }[l],
       button: { label: c[l].btn, href: '#contact' },
     },
-  ],
+    ];
+  },
 } as unknown as PageData;
 
 export const venuePages = Object.fromEntries(

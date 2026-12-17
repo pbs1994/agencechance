@@ -2803,5 +2803,37 @@
    640,
    1024
   ]
+ },
+ "local:venues-hero-bouffemont": {
+  "base": "venues-hero-bouffemont",
+  "w": 1500,
+  "h": 1013,
+  "widths": [
+   640,
+   1280,
+   1500
+  ]
+ },
+ "local:chateau-aveny": {
+  "base": "chateau-aveny",
+  "w": 2560,
+  "h": 1920,
+  "widths": [
+   640,
+   1280,
+   1920,
+   2560
+  ]
+ },
+ "local:chateau-bouffemont-aerial": {
+  "base": "chateau-bouffemont-aerial",
+  "w": 2556,
+  "h": 1704,
+  "widths": [
+   640,
+   1280,
+   1920,
+   2556
+  ]
  }
 }
