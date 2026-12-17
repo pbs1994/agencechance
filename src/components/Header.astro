@@ -1,5 +1,5 @@
 ---
-import { LANGS, LANG_NAME, ROUTES, UI, CONTACT, type Lang, type T } from '../i18n';
+import { LANGS, LANG_NAME, ROUTES, UI, type Lang, type T } from '../i18n';
 import Flag from './Flag.astro';
 interface Props { lang: Lang; alternates: Partial<T>; overHero: boolean }
 const { lang, alternates, overHero } = Astro.props;
@@ -7,24 +7,14 @@ const n = UI.nav[lang];
 const r = (k: keyof typeof ROUTES) => ROUTES[k][lang];
 const current = Astro.url.pathname;
 
-const services = {
-  fr: [
-    ['planning', 'Organisation clé en main'], ['host', 'Maître de cérémonie & coordination'], ['coordination', 'Coordination du jour J'],
-    ['vendors', 'Prestataires'], ['proposal', 'Demande en mariage'], ['forTwo', 'Mariage à deux'], ['anniversary', 'Anniversaire de mariage'], ['weekend', 'Week-end à Paris'],
-  ],
-  en: [
-    ['planning', 'Full wedding planning'], ['host', 'Wedding host & coordination'], ['coordination', 'Day-of coordination'],
-    ['vendors', 'Wedding vendors'], ['proposal', 'Proposal in Paris'], ['forTwo', 'Wedding for two'], ['anniversary', 'Wedding anniversary'], ['weekend', 'Weekend in Paris'],
-  ],
-  ru: [
-    ['planning', 'Свадьба под ключ'], ['host', 'Ведущий и координация'], ['coordination', 'Координация дня свадьбы'],
-    ['vendors', 'Подрядчики'], ['proposal', 'Предложение в Париже'], ['forTwo', 'Свадьба для двоих'], ['anniversary', 'Годовщина свадьбы'], ['weekend', 'Выходные в Париже'],
-  ],
-}[lang] as [keyof typeof ROUTES, string][];
-
-const main: [keyof typeof ROUTES, string][] = [
-  ['about', n.about], ['services', n.services], ['venues', n.venues], ['portfolio', n.portfolio], ['blog', n.blog]
-];
+// Menu (Louis Vuitton style): two featured pages in plum, then the main sections
+const menuLabels = {
+  en: { destination: 'Destination Wedding Weekend', francoRussian: 'Franco-Russian Weddings', about: 'About Us', services: 'Services', venues: 'Venues', portfolio: 'Portfolio', blog: 'Blog' },
+  fr: { destination: 'Destination Wedding Weekend', francoRussian: 'Mariages franco-russes', about: 'À propos', services: 'Services', venues: 'Lieux', portfolio: 'Portfolio', blog: 'Blog' },
+  ru: { destination: 'Destination Wedding Weekend', francoRussian: 'Франко-русские свадьбы', about: 'О нас', services: 'Услуги', venues: 'Площадки', portfolio: 'Портфолио', blog: 'Блог' },
+}[lang];
+const featured = (['destination', 'francoRussian'] as const).map((k) => [k, menuLabels[k]] as const);
+const main = (['about', 'services', 'venues', 'portfolio', 'blog'] as const).map((k) => [k, menuLabels[k]] as const);
 ---
 <header class:list={['hdr', { 'hdr--over': overHero }]} data-header>
   <div class="hdr__bar">
@@ -76,21 +66,15 @@ const main: [keyof typeof ROUTES, string][] = [
       <a class="menu__mark" href={r('home')} aria-label="Agence Chance"></a>
     </div>
     <nav class="menu__nav" aria-label={n.menu}>
+      <ul class="menu__group menu__group--featured">
+        {featured.map(([k, label]) => (
+          <li><a href={r(k)} aria-current={current === r(k) ? 'page' : undefined}>{label}</a></li>
+        ))}
+      </ul>
       <ul class="menu__group">
         {main.map(([k, label]) => (
           <li><a href={r(k)} aria-current={current === r(k) ? 'page' : undefined}>{label}</a></li>
         ))}
-      </ul>
-      <ul class="menu__group">
-        {services.map(([k, label]) => (
-          <li><a href={r(k)} aria-current={current === r(k) ? 'page' : undefined}>{label}</a></li>
-        ))}
-      </ul>
-      <ul class="menu__group">
-        <li><a href="#contact" data-cdrawer-open aria-haspopup="dialog">{n.contactUs}</a></li>
-        <li><a href={CONTACT.whatsapp} rel="noopener" target="_blank">WhatsApp</a></li>
-        <li><a href={CONTACT.telegram} rel="noopener" target="_blank">Telegram</a></li>
-        <li><a href={CONTACT.instagram} rel="noopener" target="_blank">Instagram</a></li>
       </ul>
     </nav>
     <nav class="menu__lang" aria-label={n.language}>
@@ -233,7 +217,8 @@ const main: [keyof typeof ROUTES, string][] = [
     mask: url('/brand/mark-ink.png') center / contain no-repeat;
   }
   .menu__group { list-style: none; }
-  .menu__group + .menu__group { margin-top: 2rem; }
+  .menu__group + .menu__group { margin-top: 2.4rem; }
+  .menu__group--featured a { color: var(--plum); }
   .menu__group a {
     display: inline-block; padding: 0.6rem 0;
     font: 400 1.125rem/1.35 var(--font-body); letter-spacing: 0.02em;
