@@ -14,7 +14,6 @@ type Venue = {
   name: string;
   tagline: T;
   short: T;
-  heroTitle: T;
   intro: T;
   facts: T<string[]>;
   features: T<[string, string][]>;
@@ -38,7 +37,6 @@ const venues: Venue[] = [
       en: 'A listed 16th-century château with period suites and a 22-hectare park.',
       ru: 'Замок XVI века, исторический памятник, старинные сьюты и парк 22 гектара.',
     },
-    heroTitle: { fr: 'Château de Bonnemare — <em>un mariage mythique</em> en Normandie', en: 'Château de Bonnemare — <em>a legendary wedding</em> in Normandy', ru: 'Château de Bonnemare — <em>легендарная свадьба</em> в Нормандии' },
     intro: {
       fr: 'Un authentique château français, une immersion rare dans l’art de vivre du XVIIIe siècle — idéal pour un <em>week-end de mariage</em> avec vos invités sur place.',
       en: 'An authentic French château, a rare immersion in 18th-century art de vivre — ideal for a <em>wedding weekend</em> with your guests staying on site.',
@@ -81,7 +79,6 @@ const venues: Venue[] = [
       en: 'A private Belle Époque château with monumental staircases and a park — 30 minutes from Paris.',
       ru: 'Замок эпохи Belle Époque с монументальными лестницами и парком — в 30 минутах от Парижа.',
     },
-    heroTitle: { fr: 'Château Bouffémont — <em>l’exception</em> aux portes de Paris', en: 'Château Bouffémont — <em>exceptional</em>, at the gates of Paris', ru: 'Château Bouffémont — <em>исключительная свадьба</em> у ворот Парижа' },
     intro: {
       fr: 'L’élégance de la Belle Époque, l’intimité d’un château privé et la proximité de Paris : une adresse pensée pour une <em>luxury destination wedding</em>.',
       en: 'Belle Époque elegance, the intimacy of a private château and Paris close by: an address made for a <em>luxury destination wedding</em>.',
@@ -123,7 +120,6 @@ const venues: Venue[] = [
       en: 'A Michelin-starred Belle Époque restaurant for an intimate wedding dinner of up to 30 guests.',
       ru: 'Ресторан Belle Époque со звездой Michelin — камерный свадебный ужин до 30 гостей.',
     },
-    heroTitle: { fr: 'La Grande Cascade — <em>un mariage gastronomique</em> à Paris', en: 'La Grande Cascade — <em>a gastronomic wedding</em> in Paris', ru: 'La Grande Cascade — <em>гастрономическая свадьба</em> в Париже' },
     intro: {
       fr: 'Au cœur du Bois de Boulogne, la haute gastronomie parisienne dans un décor Belle Époque : l’adresse d’un <em>dîner de mariage</em> d’exception.',
       en: 'In the heart of the Bois de Boulogne, Parisian haute cuisine in a Belle Époque setting: the address for an exceptional <em>wedding dinner</em>.',
@@ -209,12 +205,15 @@ export const venuePages = Object.fromEntries(
   venues.map((v) => {
     const g = galleries[v.key];
     const others = venues.filter((o) => o.key !== v.key);
+    // Same hero as the home and About pages: small brand line, venue name centred
+    const heroTitle = `<span class="hero__brand">Agence Chance</span> <span class="hero__line">${v.name}</span>`;
     const page = {
       hero: {
         image: v.cover,
-        fr: { eyebrow: v.tagline.fr, title: v.heroTitle.fr },
-        en: { eyebrow: v.tagline.en, title: v.heroTitle.en },
-        ru: { eyebrow: v.tagline.ru, title: v.heroTitle.ru },
+        align: 'center',
+        fr: { title: heroTitle },
+        en: { title: heroTitle },
+        ru: { title: heroTitle },
       },
       blocks: (l: Lang): Block[] => [
         { t: 'intro', text: v.intro[l] },
