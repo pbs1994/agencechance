@@ -138,6 +138,15 @@ const venues: Venue[] = [
       en: ['A true architectural jewel of the 18th century', 'Just 1h30 from Paris and 30 minutes from Giverny', '<em>Wedding reception and evening celebrations hosted within the château</em>', 'Reception capacity for up to 200 guests', '<em>On-site accommodation for up to 94 guests</em>', 'A complete wedding weekend experience, with accommodation and celebrations all in one place'],
       ru: ['Настоящая архитектурная жемчужина XVIII века', '1,5 часа от Парижа и 30 минут от Живерни', '<em>Свадебный приём и вечерний праздник — в стенах замка</em>', 'Банкет до 200 гостей', '<em>Проживание на месте до 94 гостей</em>', 'Полноценный свадебный уикенд: проживание и праздник в одном месте'],
     },
+    split: {
+      image: 'chateau-aveny-hero',
+      title: { fr: 'Pourquoi nous <em>le recommandons</em>', en: 'Why we <em>recommend it</em>', ru: 'Почему мы <em>его рекомендуем</em>' },
+      text: {
+        fr: ['Le château réunit tout ce qu’il faut pour une célébration mémorable de trois à quatre jours : l’hébergement de vos invités sur place, le dîner de bienvenue, la réception de mariage, une journée détente le lendemain et le brunch d’au revoir — autant de moments partagés, réunis dans un cadre d’exception.'],
+        en: ['The château offers everything needed for a memorable three- to four-day celebration: on-site accommodation for your guests, the welcome dinner, the wedding reception, a relaxed after-party day and a farewell brunch — a variety of shared moments, all in one exceptional setting.'],
+        ru: ['В замке есть всё для незабываемого праздника на три-четыре дня: проживание гостей на месте, приветственный ужин, свадебный банкет, спокойный день после праздника и прощальный бранч — множество общих моментов в одном исключительном месте.'],
+      },
+    },
     meta: {
       fr: { title: 'Lieu de mariage Château d’Aveny | Agence Chance', description: 'Lieu de mariage Château d’Aveny : un domaine historique avec hébergement hôtelier pour tous vos invités, idéal pour un week-end de mariage en France.' },
       en: { title: 'Wedding venue Château d’Aveny | Agence Chance', description: 'Wedding venue Château d’Aveny: a historic château estate with hotel accommodation for all your guests, ideal for a wedding weekend in France.' },
@@ -245,7 +254,8 @@ export const venuePages = Object.fromEntries(
         ...(v.split ? [{ t: 'split', image: v.split.image, title: v.split.title[l], text: v.split.text[l], reverse: true, ratio: 'land', tone: v.features ? undefined : 'ivory', cta: { label: c[l].btn, href: '#contact' } } as Block] : []),
         ...(g?.videos.length ? [{ t: 'video', youtube: g.videos[0], title: c[l].film } as Block] : []),
         ...(g?.gallery.length ? [{ t: 'gallery', eyebrow: c[l].gallery, images: g.gallery, alt: v.name, credit: v.credit?.[l] } as Block] : []),
-        { t: 'cards', eyebrow: c[l].other, layout: others.length === 3 ? 'three' : 'two', tone: 'ivory', items: others.map((o) => ({ image: o.card ?? o.cover, title: o.name, meta: o.tagline[l], href: r(o.key, l) })) },
+        // ivory, unless it would directly follow the ivory 'Why we recommend it' (no video or gallery in between)
+        { t: 'cards', eyebrow: c[l].other, layout: others.length === 3 ? 'three' : 'two', tone: g?.videos.length || g?.gallery.length || !v.split || v.features ? 'ivory' : undefined, items: others.map((o) => ({ image: o.card ?? o.cover, title: o.name, meta: o.tagline[l], href: r(o.key, l) })) },
         { t: 'cta', image: v.cover, title: c[l].ask, button: { label: c[l].btn, href: '#contact' } },
       ],
     } as unknown as PageData;
