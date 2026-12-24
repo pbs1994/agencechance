@@ -88,9 +88,9 @@ const venues: Venue[] = [
       ru: 'Отель-замок эпохи Belle Époque — камерное и изысканное место для исключительной свадьбы под Парижем.',
     },
     facts: {
-      fr: ['Château Belle Époque à 30 minutes de Paris', 'Escaliers monumentaux iconiques', 'Salons spacieux et parc pour une cérémonie en extérieur', 'Esthétique mode et éditoriale', 'Réceptions jusqu’à 150 invités', 'Hébergement sur place jusqu’à 30 personnes'],
-      en: ['Belle Époque château 30 minutes from Paris', 'Iconic monumental staircases', 'Spacious salons and a park for an outdoor ceremony', 'Fashion and editorial aesthetic', 'Receptions for up to 150 guests', 'On-site accommodation for up to 30'],
-      ru: ['Замок Belle Époque в 30 минутах от Парижа', 'Знаменитые монументальные лестницы', 'Просторные салоны и парк для церемонии на улице', 'Эстетика fashion и editorial', 'Банкет до 150 гостей', 'Проживание до 30 человек'],
+      fr: ['Château Belle Époque <em>à 30 minutes de Paris</em>', '<em>Escaliers monumentaux iconiques</em>', 'Salons spacieux et parc pour une cérémonie en extérieur', 'Esthétique mode et éditoriale', 'Réceptions jusqu’à 150 invités', 'Hébergement sur place jusqu’à 30 personnes'],
+      en: ['Belle Époque château <em>30 minutes from Paris</em>', '<em>Iconic monumental staircases</em>', 'Spacious salons and a park for an outdoor ceremony', 'Fashion and editorial aesthetic', 'Receptions for up to 150 guests', 'On-site accommodation for up to 30'],
+      ru: ['Замок Belle Époque <em>в 30 минутах от Парижа</em>', '<em>Знаменитые монументальные лестницы</em>', 'Просторные салоны и парк для церемонии на улице', 'Эстетика fashion и editorial', 'Банкет до 150 гостей', 'Проживание до 30 человек'],
     },
     split: {
       image: 'bouffemont-side',
