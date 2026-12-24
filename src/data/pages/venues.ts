@@ -21,6 +21,8 @@ type Venue = {
   introEyebrow?: T;
   /** the sections below are optional: a new venue page can start with hero + intro only */
   facts?: T<string[]>;
+  /** photo next to the highlights, when the venue has no gallery images */
+  factsImage?: string;
   features?: T<[string, string][]>;
   split?: { image: string; title: T; text: T<string[]> };
   credit?: T;
@@ -130,6 +132,12 @@ const venues: Venue[] = [
       en: 'A historic château estate offering prestigious hotel accommodation for all your guests, with the space and comfort to enjoy an immersive wedding weekend together.',
       ru: 'Историческое поместье с замком и престижным гостиничным размещением для всех ваших гостей — достаточно простора и комфорта, чтобы вместе провести свадебный уикенд с полным погружением.',
     },
+    factsImage: 'aveny-bride-roses',
+    facts: {
+      fr: ['Un véritable joyau architectural du XVIIIe siècle', 'À 1 h 30 de Paris et à 30 minutes de Giverny', '<em>Réception de mariage et soirée organisées au sein du château</em>', 'Réceptions jusqu’à 200 invités', '<em>Hébergement sur place jusqu’à 94 invités</em>', 'Une expérience complète de week-end de mariage, hébergement et festivités réunis en un seul lieu'],
+      en: ['A true architectural jewel of the 18th century', 'Just 1h30 from Paris and 30 minutes from Giverny', '<em>Wedding reception and evening celebrations hosted within the château</em>', 'Reception capacity for up to 200 guests', '<em>On-site accommodation for up to 94 guests</em>', 'A complete wedding weekend experience, with accommodation and celebrations all in one place'],
+      ru: ['Настоящая архитектурная жемчужина XVIII века', '1,5 часа от Парижа и 30 минут от Живерни', '<em>Свадебный приём и вечерний праздник — в стенах замка</em>', 'Банкет до 200 гостей', '<em>Проживание на месте до 94 гостей</em>', 'Полноценный свадебный уикенд: проживание и праздник в одном месте'],
+    },
     meta: {
       fr: { title: 'Lieu de mariage Château d’Aveny | Agence Chance', description: 'Lieu de mariage Château d’Aveny : un domaine historique avec hébergement hôtelier pour tous vos invités, idéal pour un week-end de mariage en France.' },
       en: { title: 'Wedding venue Château d’Aveny | Agence Chance', description: 'Wedding venue Château d’Aveny: a historic château estate with hotel accommodation for all your guests, ideal for a wedding weekend in France.' },
@@ -231,7 +239,7 @@ export const venuePages = Object.fromEntries(
       meta: v.meta,
       blocks: (l: Lang): Block[] => [
         { t: 'intro', eyebrow: v.introEyebrow?.[l], text: v.intro[l] },
-        ...(v.facts ? [{ t: 'split', image: g?.images[0] ?? v.cover, title: c[l].highlights, list: v.facts[l], ratio: 'tall' } as Block] : []),
+        ...(v.facts ? [{ t: 'split', image: v.factsImage ?? g?.images[0] ?? v.cover, title: c[l].highlights, list: v.facts[l], ratio: 'tall' } as Block] : []),
         ...(v.features ? [{ t: 'features', title: v.name, items: v.features[l].map(([title, text]) => ({ title, text })), tone: 'ivory' } as Block] : []),
         // without the features block, this section takes the ivory background so two white sections don't meet
         ...(v.split ? [{ t: 'split', image: v.split.image, title: v.split.title[l], text: v.split.text[l], reverse: true, ratio: 'land', tone: v.features ? undefined : 'ivory', cta: { label: c[l].btn, href: '#contact' } } as Block] : []),
