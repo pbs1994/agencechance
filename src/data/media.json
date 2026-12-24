@@ -2960,5 +2960,16 @@
    640,
    800
   ]
+ },
+ "local:chateau-aveny-hero": {
+  "base": "chateau-aveny-hero",
+  "w": 2560,
+  "h": 1920,
+  "widths": [
+   640,
+   1280,
+   1920,
+   2560
+  ]
  }
 }

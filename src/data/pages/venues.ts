@@ -108,8 +108,9 @@ const venues: Venue[] = [
   },
   {
     key: 'aveny',
-    cover: 'chateau-aveny-cover',
-    card: 'chateau-aveny',
+    cover: 'chateau-aveny-hero',
+    // sunny aerial is only 800 px wide: fine on the small hub card, too soft for the hero
+    card: 'chateau-aveny-cover',
     name: 'Château d’Aveny',
     tagline: { fr: 'Normandie · à 1 h 30 de Paris', en: 'Normandy · 1h30 from Paris', ru: 'Нормандия · 1,5 часа от Парижа' },
     hub: {
