@@ -46,9 +46,9 @@ const venues: Venue[] = [
       ru: 'Редкая возможность погрузиться в art de vivre XVI–XVIII веков.',
     },
     facts: {
-      fr: ['Château du XVIe siècle, Monument historique', 'Suites historiques des XVIIe et XVIIIe siècles', 'Parc privé de 22 hectares', 'Chapelle privée pour une cérémonie symbolique', 'Réceptions jusqu’à 300 invités', 'Hébergement jusqu’à 45 personnes'],
-      en: ['16th-century château, listed historic monument', 'Historic 17th and 18th-century suites', 'Private 22-hectare park', 'Private chapel for a symbolic ceremony', 'Receptions for up to 300 guests', 'On-site accommodation for up to 45'],
-      ru: ['Замок XVI века, памятник истории', 'Исторические сьюты XVII–XVIII веков', 'Частный парк 22 гектара', 'Собственная часовня для выездной церемонии', 'Банкет до 300 гостей', 'Проживание до 45 человек'],
+      fr: ['Château du XVIe siècle, Monument historique', '<em>Suites historiques des XVIIe et XVIIIe siècles pour les préparatifs des mariés</em>', 'Parc privé de 22 hectares', '<em>Chapelle privée pour une cérémonie symbolique</em>', 'Réceptions jusqu’à 300 invités', 'Hébergement jusqu’à 45 personnes', 'À seulement 1 h 30 de Paris, Dieppe ou Caen'],
+      en: ['16th-century château, listed historic monument', '<em>Historic 17th and 18th-century suites for the bride and groom’s preparations</em>', 'Private 22-hectare park', '<em>Private chapel for a symbolic ceremony</em>', 'Receptions for up to 300 guests', 'On-site accommodation for up to 45', 'Just 1h30 from Paris, Dieppe or Caen'],
+      ru: ['Замок XVI века, памятник истории', '<em>Исторические сьюты XVII–XVIII веков для сборов жениха и невесты</em>', 'Частный парк 22 гектара', '<em>Собственная часовня для выездной церемонии</em>', 'Банкет до 300 гостей', 'Проживание до 45 человек', 'Всего 1,5 часа от Парижа, Дьеппа или Кана'],
     },
     features: {
       fr: [['Art de vivre', 'Gastronomie raffinée et intérieurs d’époque préservés.'], ['Chapelle privée', 'Une cérémonie symbolique dans l’intimité du domaine.'], ['Week-end de mariage', 'Vos proches vivent le château avec vous, deux ou trois jours.']],
