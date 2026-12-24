@@ -15,6 +15,8 @@ type Venue = {
   tagline: T;
   short: T;
   intro: T;
+  /** small line above the intro text */
+  introEyebrow?: T;
   facts: T<string[]>;
   features: T<[string, string][]>;
   split: { image: string; title: T; text: T<string[]> };
@@ -37,10 +39,11 @@ const venues: Venue[] = [
       en: 'A listed 16th-century château with period suites and a 22-hectare park.',
       ru: 'Замок XVI века, исторический памятник, старинные сьюты и парк 22 гектара.',
     },
+    introEyebrow: { fr: 'Historique', en: 'Historical', ru: 'История' },
     intro: {
-      fr: 'Un authentique château français, une immersion rare dans l’art de vivre du XVIIIe siècle — idéal pour un <em>week-end de mariage</em> avec vos invités sur place.',
-      en: 'An authentic French château, a rare immersion in 18th-century art de vivre — ideal for a <em>wedding weekend</em> with your guests staying on site.',
-      ru: 'Настоящий французский замок и редкое погружение в атмосферу XVIII века — идеально для <em>свадебного уикенда</em> с проживанием гостей.',
+      fr: 'Une occasion rare de s’immerger dans l’art de vivre des XVIe–XVIIIe siècles.',
+      en: 'A rare opportunity to immerse yourself in the art of living of the 16th–18th centuries.',
+      ru: 'Редкая возможность погрузиться в art de vivre XVI–XVIII веков.',
     },
     facts: {
       fr: ['Château du XVIe siècle, Monument historique', 'Suites historiques des XVIIe et XVIIIe siècles', 'Parc privé de 22 hectares', 'Chapelle privée pour une cérémonie symbolique', 'Réceptions jusqu’à 300 invités', 'Hébergement jusqu’à 45 personnes'],
@@ -216,7 +219,7 @@ export const venuePages = Object.fromEntries(
         ru: { title: heroTitle },
       },
       blocks: (l: Lang): Block[] => [
-        { t: 'intro', text: v.intro[l] },
+        { t: 'intro', eyebrow: v.introEyebrow?.[l], text: v.intro[l] },
         { t: 'split', image: g.images[0] ?? v.cover, title: c[l].highlights, list: v.facts[l], ratio: 'tall' },
         { t: 'features', title: v.name, items: v.features[l].map(([title, text]) => ({ title, text })), tone: 'ivory' },
         { t: 'split', image: v.split.image, title: v.split.title[l], text: v.split.text[l], reverse: true, ratio: 'land', cta: { label: c[l].btn, href: '#contact' } },
