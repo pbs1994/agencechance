@@ -5,7 +5,7 @@ import galleries from '../galleries.json';
 const r = (k: keyof typeof ROUTES, l: Lang) => ROUTES[k][l];
 
 type Venue = {
-  key: 'bonnemare' | 'bouffemont' | 'cascade';
+  key: 'bonnemare' | 'bouffemont' | 'aveny' | 'cascade';
   cover: string;
   /** hero photo on the venue's own page, when it differs from the cover */
   hero?: string;
@@ -19,10 +19,13 @@ type Venue = {
   intro: T;
   /** small line above the intro text */
   introEyebrow?: T;
-  facts: T<string[]>;
+  /** the sections below are optional: a new venue page can start with hero + intro only */
+  facts?: T<string[]>;
   features?: T<[string, string][]>;
-  split: { image: string; title: T; text: T<string[]> };
-  credit: T;
+  split?: { image: string; title: T; text: T<string[]> };
+  credit?: T;
+  /** title and description for search engines, when not in legacy-meta.json */
+  meta?: T<{ title: string; description: string }>;
 };
 
 const venues: Venue[] = [
@@ -104,6 +107,34 @@ const venues: Venue[] = [
     credit: { fr: 'Vidéo : Keeley Wedding Films · Photos : Demi’s Design', en: 'Video: Keeley Wedding Films · Photos: Demi’s Design', ru: 'Видео: Keeley Wedding Films · Фото: Demi’s Design' },
   },
   {
+    key: 'aveny',
+    cover: 'chateau-aveny-cover',
+    card: 'chateau-aveny',
+    name: 'Château d’Aveny',
+    tagline: { fr: 'Normandie · à 1 h 30 de Paris', en: 'Normandy · 1h30 from Paris', ru: 'Нормандия · 1,5 часа от Парижа' },
+    hub: {
+      fr: 'Château du XVIIIe siècle à l’élégante architecture classique, avec une belle capacité d’accueil.',
+      en: '18th-century château with elegant classical architecture and generous guest capacity.',
+      ru: 'Замок XVIII века с изящной классической архитектурой и большой вместимостью для гостей.',
+    },
+    short: {
+      fr: 'Château du XVIIIe siècle à l’élégante architecture classique, avec une belle capacité d’accueil.',
+      en: '18th-century château with elegant classical architecture and generous guest capacity.',
+      ru: 'Замок XVIII века с изящной классической архитектурой и большой вместимостью для гостей.',
+    },
+    introEyebrow: { fr: 'Hospitalité', en: 'Hospitality', ru: 'Гостеприимство' },
+    intro: {
+      fr: 'Un domaine de château historique offrant un hébergement hôtelier prestigieux pour tous vos invités, avec l’espace et le confort nécessaires pour vivre ensemble un week-end de mariage immersif.',
+      en: 'A historic château estate offering prestigious hotel accommodation for all your guests, with the space and comfort to enjoy an immersive wedding weekend together.',
+      ru: 'Историческое поместье с замком и престижным гостиничным размещением для всех ваших гостей — достаточно простора и комфорта, чтобы вместе провести свадебный уикенд с полным погружением.',
+    },
+    meta: {
+      fr: { title: 'Lieu de mariage Château d’Aveny | Agence Chance', description: 'Lieu de mariage Château d’Aveny : un domaine historique avec hébergement hôtelier pour tous vos invités, idéal pour un week-end de mariage en France.' },
+      en: { title: 'Wedding venue Château d’Aveny | Agence Chance', description: 'Wedding venue Château d’Aveny: a historic château estate with hotel accommodation for all your guests, ideal for a wedding weekend in France.' },
+      ru: { title: 'Свадебная площадка Château d’Aveny | Agence Chance', description: 'Свадебная площадка Château d’Aveny: историческое поместье с гостиничным размещением для всех гостей — идеально для свадебного уикенда во Франции.' },
+    },
+  },
+  {
     key: 'cascade',
     cover: '202605-001151',
     name: 'La Grande Cascade',
@@ -152,21 +183,6 @@ const c = {
   ru: { highlights: 'Главное', gallery: 'Атмосфера', film: 'Фильм', ask: 'Рассматриваете <em>эту площадку</em>?', btn: 'Записаться на консультацию', other: 'Другие площадки', more: 'Подробнее' },
 };
 
-/** Venues shown on the hub only, without a page of their own (yet) */
-const hubOnly: { after: Venue['key']; image: string; name: string; tagline: T; hub: T }[] = [
-  {
-    after: 'bouffemont',
-    image: 'chateau-aveny',
-    name: 'Château d’Aveny',
-    tagline: { fr: 'Normandie · à 1 h 30 de Paris', en: 'Normandy · 1h30 from Paris', ru: 'Нормандия · 1,5 часа от Парижа' },
-    hub: {
-      fr: 'Château du XVIIIe siècle à l’élégante architecture classique, avec une belle capacité d’accueil.',
-      en: '18th-century château with elegant classical architecture and generous guest capacity.',
-      ru: 'Замок XVIII века с изящной классической архитектурой и большой вместимостью для гостей.',
-    },
-  },
-];
-
 export const venuesHub = {
   hero: {
     image: 'venues-hero-bouffemont',
@@ -177,10 +193,7 @@ export const venuesHub = {
     ru: { title: 'Свадебные площадки во Франции' },
   },
   blocks: (l: Lang): Block[] => {
-    const cards = venues.flatMap((v) => [
-      { image: v.card ?? v.cover, name: v.name, tagline: v.tagline[l], text: v.hub[l], href: r(v.key, l) as string | undefined },
-      ...hubOnly.filter((h) => h.after === v.key).map((h) => ({ image: h.image, name: h.name, tagline: h.tagline[l], text: h.hub[l], href: undefined })),
-    ]);
+    const cards = venues.map((v) => ({ image: v.card ?? v.cover, name: v.name, tagline: v.tagline[l], text: v.hub[l], href: r(v.key, l) }));
     return [
     {
       t: 'intro',
@@ -193,7 +206,7 @@ export const venuesHub = {
     },
     ...cards.map((v, i): Block => ({
       t: 'split', image: v.image, alt: v.name, eyebrow: v.tagline, title: v.name, text: [v.text], ratio: 'land',
-      reverse: i % 2 === 1, tone: i % 2 === 0 ? 'ivory' : undefined, cta: v.href ? { label: c[l].more, href: v.href } : undefined,
+      reverse: i % 2 === 1, tone: i % 2 === 0 ? 'ivory' : undefined, cta: { label: c[l].more, href: v.href },
     })),
     ];
   },
@@ -201,7 +214,7 @@ export const venuesHub = {
 
 export const venuePages = Object.fromEntries(
   venues.map((v) => {
-    const g = galleries[v.key];
+    const g = (galleries as Record<string, { images: string[]; gallery: string[]; videos: string[] } | undefined>)[v.key];
     const others = venues.filter((o) => o.key !== v.key);
     // Same hero as the home and About pages: small brand line, venue name centred
     const heroTitle = `<span class="hero__brand">Agence Chance</span> <span class="hero__line">${v.name}</span>`;
@@ -213,15 +226,16 @@ export const venuePages = Object.fromEntries(
         en: { title: heroTitle },
         ru: { title: heroTitle },
       },
+      meta: v.meta,
       blocks: (l: Lang): Block[] => [
         { t: 'intro', eyebrow: v.introEyebrow?.[l], text: v.intro[l] },
-        { t: 'split', image: g.images[0] ?? v.cover, title: c[l].highlights, list: v.facts[l], ratio: 'tall' },
+        ...(v.facts ? [{ t: 'split', image: g?.images[0] ?? v.cover, title: c[l].highlights, list: v.facts[l], ratio: 'tall' } as Block] : []),
         ...(v.features ? [{ t: 'features', title: v.name, items: v.features[l].map(([title, text]) => ({ title, text })), tone: 'ivory' } as Block] : []),
         // without the features block, this section takes the ivory background so two white sections don't meet
-        { t: 'split', image: v.split.image, title: v.split.title[l], text: v.split.text[l], reverse: true, ratio: 'land', tone: v.features ? undefined : 'ivory', cta: { label: c[l].btn, href: '#contact' } },
-        ...(g.videos.length ? [{ t: 'video', youtube: g.videos[0], title: c[l].film } as Block] : []),
-        { t: 'gallery', eyebrow: c[l].gallery, images: g.gallery, alt: v.name, credit: v.credit[l] },
-        { t: 'cards', eyebrow: c[l].other, layout: 'two', tone: 'ivory', items: others.map((o) => ({ image: o.cover, title: o.name, meta: o.tagline[l], href: r(o.key, l) })) },
+        ...(v.split ? [{ t: 'split', image: v.split.image, title: v.split.title[l], text: v.split.text[l], reverse: true, ratio: 'land', tone: v.features ? undefined : 'ivory', cta: { label: c[l].btn, href: '#contact' } } as Block] : []),
+        ...(g?.videos.length ? [{ t: 'video', youtube: g.videos[0], title: c[l].film } as Block] : []),
+        ...(g?.gallery.length ? [{ t: 'gallery', eyebrow: c[l].gallery, images: g.gallery, alt: v.name, credit: v.credit?.[l] } as Block] : []),
+        { t: 'cards', eyebrow: c[l].other, layout: others.length === 3 ? 'three' : 'two', tone: 'ivory', items: others.map((o) => ({ image: o.card ?? o.cover, title: o.name, meta: o.tagline[l], href: r(o.key, l) })) },
         { t: 'cta', image: v.cover, title: c[l].ask, button: { label: c[l].btn, href: '#contact' } },
       ],
     } as unknown as PageData;

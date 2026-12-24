@@ -32,6 +32,11 @@ export const ROUTES = {
     en: '/en/wedding-venues-france/chateau-bouffemont/',
     ru: '/ru/wedding-venues-france/chateau-bouffemont/',
   },
+  aveny: {
+    fr: '/fr/lieux-de-mariage-en-france/chateau-d-aveny/',
+    en: '/en/wedding-venues-france/chateau-d-aveny/',
+    ru: '/ru/wedding-venues-france/chateau-d-aveny/',
+  },
   cascade: {
     fr: '/fr/lieux-de-mariage-en-france/la-grande-cascade/',
     en: '/en/wedding-venues-france/the-great-waterfall/',

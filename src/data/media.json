@@ -2951,5 +2951,14 @@
    1920,
    2560
   ]
+ },
+ "local:chateau-aveny-cover": {
+  "base": "chateau-aveny-cover",
+  "w": 800,
+  "h": 533,
+  "widths": [
+   640,
+   800
+  ]
  }
 }
