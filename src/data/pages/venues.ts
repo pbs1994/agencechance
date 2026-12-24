@@ -18,7 +18,7 @@ type Venue = {
   /** small line above the intro text */
   introEyebrow?: T;
   facts: T<string[]>;
-  features: T<[string, string][]>;
+  features?: T<[string, string][]>;
   split: { image: string; title: T; text: T<string[]> };
   credit: T;
 };
@@ -49,11 +49,6 @@ const venues: Venue[] = [
       fr: ['Château du XVIe siècle, Monument historique', '<em>Suites historiques des XVIIe et XVIIIe siècles pour les préparatifs des mariés</em>', 'Parc privé de 22 hectares', '<em>Chapelle privée pour une cérémonie symbolique</em>', 'Réceptions jusqu’à 300 invités', 'Hébergement jusqu’à 45 personnes', 'À seulement 1 h 30 de Paris, Dieppe ou Caen'],
       en: ['16th-century château, listed historic monument', '<em>Historic 17th and 18th-century suites for the bride and groom’s preparations</em>', 'Private 22-hectare park', '<em>Private chapel for a symbolic ceremony</em>', 'Receptions for up to 300 guests', 'On-site accommodation for up to 45', 'Just 1h30 from Paris, Dieppe or Caen'],
       ru: ['Замок XVI века, памятник истории', '<em>Исторические сьюты XVII–XVIII веков для сборов жениха и невесты</em>', 'Частный парк 22 гектара', '<em>Собственная часовня для выездной церемонии</em>', 'Банкет до 300 гостей', 'Проживание до 45 человек', 'Всего 1,5 часа от Парижа, Дьеппа или Кана'],
-    },
-    features: {
-      fr: [['Art de vivre', 'Gastronomie raffinée et intérieurs d’époque préservés.'], ['Chapelle privée', 'Une cérémonie symbolique dans l’intimité du domaine.'], ['Week-end de mariage', 'Vos proches vivent le château avec vous, deux ou trois jours.']],
-      en: [['Art de vivre', 'Refined gastronomy and preserved period interiors.'], ['Private chapel', 'A symbolic ceremony in the intimacy of the estate.'], ['Wedding weekend', 'Your loved ones live the château with you for two or three days.']],
-      ru: [['Art de vivre', 'Изысканная кухня и сохранившиеся исторические интерьеры.'], ['Частная часовня', 'Выездная церемония в уединении поместья.'], ['Свадебный уикенд', 'Близкие проводят в замке вместе с вами два-три дня.']],
     },
     split: {
       image: '202605-0141-resized',
@@ -221,8 +216,9 @@ export const venuePages = Object.fromEntries(
       blocks: (l: Lang): Block[] => [
         { t: 'intro', eyebrow: v.introEyebrow?.[l], text: v.intro[l] },
         { t: 'split', image: g.images[0] ?? v.cover, title: c[l].highlights, list: v.facts[l], ratio: 'tall' },
-        { t: 'features', title: v.name, items: v.features[l].map(([title, text]) => ({ title, text })), tone: 'ivory' },
-        { t: 'split', image: v.split.image, title: v.split.title[l], text: v.split.text[l], reverse: true, ratio: 'land', cta: { label: c[l].btn, href: '#contact' } },
+        ...(v.features ? [{ t: 'features', title: v.name, items: v.features[l].map(([title, text]) => ({ title, text })), tone: 'ivory' } as Block] : []),
+        // without the features block, this section takes the ivory background so two white sections don't meet
+        { t: 'split', image: v.split.image, title: v.split.title[l], text: v.split.text[l], reverse: true, ratio: 'land', tone: v.features ? undefined : 'ivory', cta: { label: c[l].btn, href: '#contact' } },
         ...(g.videos.length ? [{ t: 'video', youtube: g.videos[0], title: c[l].film } as Block] : []),
         { t: 'gallery', eyebrow: c[l].gallery, images: g.gallery, alt: v.name, credit: v.credit[l] },
         { t: 'cards', eyebrow: c[l].other, layout: 'two', tone: 'ivory', items: others.map((o) => ({ image: o.cover, title: o.name, meta: o.tagline[l], href: r(o.key, l) })) },
