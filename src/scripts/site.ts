@@ -81,6 +81,36 @@ if (cd) {
   cd.addEventListener('click', (e) => { if (e.target === cd) closeCd(); });
 }
 
+/* ---------- Gallery: masonry in reading order ----------
+   CSS columns fill top-to-bottom, so photos read column by column. Here each photo goes, in order,
+   into the shortest column, so the grid reads left to right like the lightbox carousel. */
+const layoutGallery = (g: HTMLElement) => {
+  const items = [...g.children] as HTMLElement[];
+  const W = g.clientWidth;
+  const small = window.matchMedia('(max-width: 600px)').matches;
+  const gap = small ? 8 : 16;
+  const n = small ? 2 : Math.max(1, Math.min(3, Math.floor((W + gap) / (288 + gap))));
+  const colW = (W - gap * (n - 1)) / n;
+  const heights = new Array(n).fill(0);
+  items.forEach((el) => {
+    const im = el.querySelector('img');
+    const ratio = im && im.width && im.height ? Number(im.getAttribute('height')) / Number(im.getAttribute('width')) : 1;
+    const c = heights.indexOf(Math.min(...heights));
+    el.style.left = `${c * (colW + gap)}px`;
+    el.style.top = `${heights[c]}px`;
+    el.style.width = `${colW}px`;
+    heights[c] += colW * ratio + gap;
+  });
+  g.style.height = `${Math.max(...heights) - gap}px`;
+  g.classList.add('is-masonry');
+};
+const galleries = [...document.querySelectorAll<HTMLElement>('[data-gallery]')];
+if (galleries.length) {
+  const run = () => galleries.forEach(layoutGallery);
+  run();
+  new ResizeObserver(run).observe(document.documentElement);
+}
+
 /* ---------- Reveal ---------- */
 const io = new IntersectionObserver(
   (entries) => entries.forEach((e) => {

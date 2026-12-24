@@ -7,6 +7,8 @@ const r = (k: keyof typeof ROUTES, l: Lang) => ROUTES[k][l];
 type Venue = {
   key: 'bonnemare' | 'bouffemont' | 'cascade';
   cover: string;
+  /** hero photo on the venue's own page, when it differs from the cover */
+  hero?: string;
   /** photo on the venues hub card, when it differs from the cover */
   card?: string;
   /** one-line description on the venues hub */
@@ -27,6 +29,7 @@ const venues: Venue[] = [
   {
     key: 'bonnemare',
     cover: '202605-0016-resized',
+    hero: 'chateau-bonnemare-facade',
     name: 'Château de Bonnemare',
     tagline: { fr: 'Normandie · à 1 h 30 de Paris', en: 'Normandy · 1h30 from Paris', ru: 'Нормандия · 1,5 часа от Парижа' },
     hub: {
@@ -54,9 +57,9 @@ const venues: Venue[] = [
       image: '202605-0141-resized',
       title: { fr: 'Pourquoi nous <em>le recommandons</em>', en: 'Why we <em>recommend it</em>', ru: 'Почему мы <em>его рекомендуем</em>' },
       text: {
-        fr: ['Rares sont les lieux où l’on dort, se prépare et se marie dans un vrai château historique. Ici, les préparatifs des mariés se déroulent dans des suites d’époque.', 'Nous y organisons des mariages internationaux en trois langues, avec une logistique pensée pour les invités venus de loin.'],
-        en: ['Few venues let you sleep, get ready and marry in a genuine historic château. Here, the couple get ready in period suites.', 'We organise international weddings here in three languages, with logistics designed for guests travelling from afar.'],
-        ru: ['Немного мест, где можно жить, собираться и венчаться в настоящем историческом замке. Здесь сборы жениха и невесты проходят в старинных сьютах.', 'Мы проводим здесь международные свадьбы на трёх языках, с логистикой для гостей, приезжающих издалека.'],
+        fr: ['Ce château familial, remarquablement entretenu, offre une atmosphère chaleureuse et accueillante. Il s’en dégage une élégance discrète et rare — authentique, simple et raffinée à la fois, avec un véritable sens de l’art de vivre.'],
+        en: ['This is a family-run château, exceptionally well maintained and filled with a warm, welcoming atmosphere. It has a rare sense of understated elegance — authentic, simple yet refined, with a genuine appreciation for the art of living.'],
+        ru: ['Это семейный замок, в прекрасном состоянии и с тёплой, гостеприимной атмосферой. В нём чувствуется редкая сдержанная элегантность — подлинная, простая и в то же время утончённая, с настоящим вкусом к art de vivre.'],
       },
     },
     credit: { fr: 'Vidéo : Volodymyr Gerashchenko · Photos : Fox Slav', en: 'Video: Volodymyr Gerashchenko · Photos: Fox Slav', ru: 'Видео: Volodymyr Gerashchenko · Фото: Fox Slav' },
@@ -207,7 +210,7 @@ export const venuePages = Object.fromEntries(
     const heroTitle = `<span class="hero__brand">Agence Chance</span> <span class="hero__line">${v.name}</span>`;
     const page = {
       hero: {
-        image: v.cover,
+        image: v.hero ?? v.cover,
         align: 'center',
         fr: { title: heroTitle },
         en: { title: heroTitle },

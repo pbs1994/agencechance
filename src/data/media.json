@@ -2835,5 +2835,16 @@
    1920,
    2556
   ]
+ },
+ "local:chateau-bonnemare-facade": {
+  "base": "chateau-bonnemare-facade",
+  "w": 2560,
+  "h": 1707,
+  "widths": [
+   640,
+   1280,
+   1920,
+   2560
+  ]
  }
 }
