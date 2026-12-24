@@ -2971,5 +2971,15 @@
    1920,
    2560
   ]
+ },
+ "local:chateau-aveny-sunny": {
+  "base": "chateau-aveny-sunny",
+  "w": 1536,
+  "h": 1024,
+  "widths": [
+   640,
+   1280,
+   1536
+  ]
  }
 }

@@ -109,6 +109,7 @@ const venues: Venue[] = [
   {
     key: 'aveny',
     cover: 'chateau-aveny-hero',
+    hero: 'chateau-aveny-sunny',
     // sunny aerial is only 800 px wide: fine on the small hub card, too soft for the hero
     card: 'chateau-aveny-cover',
     name: 'Château d’Aveny',
