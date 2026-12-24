@@ -2886,5 +2886,70 @@
    1280,
    1707
   ]
+ },
+ "local:bouffemont-facade": {
+  "base": "bouffemont-facade",
+  "w": 2560,
+  "h": 1707,
+  "widths": [
+   640,
+   1280,
+   1920,
+   2560
+  ]
+ },
+ "local:bouffemont-side": {
+  "base": "bouffemont-side",
+  "w": 1382,
+  "h": 922,
+  "widths": [
+   640,
+   1280,
+   1382
+  ]
+ },
+ "local:bouffemont-terrace": {
+  "base": "bouffemont-terrace",
+  "w": 2560,
+  "h": 1707,
+  "widths": [
+   640,
+   1280,
+   1920,
+   2560
+  ]
+ },
+ "local:bouffemont-champagne": {
+  "base": "bouffemont-champagne",
+  "w": 2560,
+  "h": 1707,
+  "widths": [
+   640,
+   1280,
+   1920,
+   2560
+  ]
+ },
+ "local:bouffemont-hammock": {
+  "base": "bouffemont-hammock",
+  "w": 2560,
+  "h": 1852,
+  "widths": [
+   640,
+   1280,
+   1920,
+   2560
+  ]
+ },
+ "local:bouffemont-balloon": {
+  "base": "bouffemont-balloon",
+  "w": 2560,
+  "h": 1707,
+  "widths": [
+   640,
+   1280,
+   1920,
+   2560
+  ]
  }
 }
