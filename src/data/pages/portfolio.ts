@@ -6,7 +6,7 @@ const r = (k: keyof typeof ROUTES, l: Lang) => ROUTES[k][l];
 type G = keyof typeof galleries;
 
 type Couple = {
-  key: 'galina' | 'boryslava' | 'ekaterina' | 'maria' | 'jasmine' | 'veronica';
+  key: 'galina' | 'boryslava' | 'alla' | 'ekaterina' | 'maria' | 'jasmine' | 'veronica';
   cover: string;
   position?: string;
   name: T;
@@ -74,6 +74,25 @@ const couples: Couple[] = [
       fr: { title: 'Mariage de Boryslava et Benjamin | Agence Chance', description: 'Le mariage germano-ukrainien de Boryslava et Benjamin : un destination wedding intimiste à Paris, sur un yacht privé, organisé en un mois.' },
       en: { title: 'Boryslava and Benjamin’s wedding | Agence Chance', description: 'Boryslava and Benjamin’s German-Ukrainian wedding: an intimate destination wedding in Paris aboard a private yacht, organised in just one month.' },
       ru: { title: 'Свадьба Бориславы и Бенджамина | Agence Chance', description: 'Немецко-украинская свадьба Бориславы и Бенджамина: камерный праздник в Париже на борту частной яхты, организованный всего за месяц.' },
+    },
+  },
+  {
+    key: 'alla',
+    cover: 'alla-kirill-cover',
+    position: '54% 40%',
+    name: { fr: 'Alla & Kirill', en: 'Alla & Kirill', ru: 'Алла и Кирилл' },
+    place: { fr: 'Destination wedding russe', en: 'Russian destination wedding', ru: 'Русская destination wedding' },
+    heroLine: { fr: 'Destination wedding russe', en: 'Russian destination wedding', ru: 'Русская destination wedding' },
+    story: {
+      fr: ['Un mariage intimiste au château, qui a réuni amis et famille venus d’Amsterdam et de toute l’Europe pour trois jours de célébration chaleureuse, au cœur de l’élégance et des traditions du mariage à la française.'],
+      en: ['An intimate château wedding bringing together friends and family travelling from Amsterdam and across Europe for three days of warm celebration, immersed in the elegance and traditions of French weddings.'],
+      ru: ['Камерная свадьба в замке собрала друзей и близких из Амстердама и со всей Европы на три дня тёплого праздника в атмосфере элегантности и традиций французской свадьбы.'],
+    },
+    credit: { fr: 'Photos : Fox Slav', en: 'Photos: Fox Slav', ru: 'Фото: Fox Slav' },
+    meta: {
+      fr: { title: 'Mariage d’Alla et Kirill | Agence Chance', description: 'Le mariage d’Alla et Kirill : trois jours de célébration intimiste dans un château en France, avec des proches venus d’Amsterdam et de toute l’Europe.' },
+      en: { title: 'Alla and Kirill’s wedding | Agence Chance', description: 'Alla and Kirill’s Russian destination wedding: three days of intimate château celebration in France with guests from Amsterdam and across Europe.' },
+      ru: { title: 'Свадьба Аллы и Кирилла | Agence Chance', description: 'Свадьба Аллы и Кирилла: три дня камерного праздника во французском замке с друзьями и близкими из Амстердама и со всей Европы.' },
     },
   },
   {

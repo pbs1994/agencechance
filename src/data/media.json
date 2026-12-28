@@ -3376,5 +3376,335 @@
    1920,
    2560
   ]
+ },
+ "local:alla-kirill-cover": {
+  "base": "alla-kirill-cover",
+  "w": 2560,
+  "h": 1707,
+  "widths": [
+   640,
+   1280,
+   1920,
+   2560
+  ]
+ },
+ "local:alla-kirill-01": {
+  "base": "alla-kirill-01",
+  "w": 1707,
+  "h": 2560,
+  "widths": [
+   640,
+   1280,
+   1707
+  ]
+ },
+ "local:alla-kirill-02": {
+  "base": "alla-kirill-02",
+  "w": 1707,
+  "h": 2560,
+  "widths": [
+   640,
+   1280,
+   1707
+  ]
+ },
+ "local:alla-kirill-03": {
+  "base": "alla-kirill-03",
+  "w": 1707,
+  "h": 2560,
+  "widths": [
+   640,
+   1280,
+   1707
+  ]
+ },
+ "local:alla-kirill-04": {
+  "base": "alla-kirill-04",
+  "w": 1707,
+  "h": 2560,
+  "widths": [
+   640,
+   1280,
+   1707
+  ]
+ },
+ "local:alla-kirill-05": {
+  "base": "alla-kirill-05",
+  "w": 1707,
+  "h": 2560,
+  "widths": [
+   640,
+   1280,
+   1707
+  ]
+ },
+ "local:alla-kirill-06": {
+  "base": "alla-kirill-06",
+  "w": 1707,
+  "h": 2560,
+  "widths": [
+   640,
+   1280,
+   1707
+  ]
+ },
+ "local:alla-kirill-07": {
+  "base": "alla-kirill-07",
+  "w": 1707,
+  "h": 2560,
+  "widths": [
+   640,
+   1280,
+   1707
+  ]
+ },
+ "local:alla-kirill-08": {
+  "base": "alla-kirill-08",
+  "w": 1707,
+  "h": 2560,
+  "widths": [
+   640,
+   1280,
+   1707
+  ]
+ },
+ "local:alla-kirill-09": {
+  "base": "alla-kirill-09",
+  "w": 1707,
+  "h": 2560,
+  "widths": [
+   640,
+   1280,
+   1707
+  ]
+ },
+ "local:alla-kirill-10": {
+  "base": "alla-kirill-10",
+  "w": 1706,
+  "h": 2560,
+  "widths": [
+   640,
+   1280,
+   1706
+  ]
+ },
+ "local:alla-kirill-11": {
+  "base": "alla-kirill-11",
+  "w": 2560,
+  "h": 1707,
+  "widths": [
+   640,
+   1280,
+   1920,
+   2560
+  ]
+ },
+ "local:alla-kirill-12": {
+  "base": "alla-kirill-12",
+  "w": 1707,
+  "h": 2560,
+  "widths": [
+   640,
+   1280,
+   1707
+  ]
+ },
+ "local:alla-kirill-13": {
+  "base": "alla-kirill-13",
+  "w": 1707,
+  "h": 2560,
+  "widths": [
+   640,
+   1280,
+   1707
+  ]
+ },
+ "local:alla-kirill-14": {
+  "base": "alla-kirill-14",
+  "w": 1707,
+  "h": 2560,
+  "widths": [
+   640,
+   1280,
+   1707
+  ]
+ },
+ "local:alla-kirill-15": {
+  "base": "alla-kirill-15",
+  "w": 2560,
+  "h": 1707,
+  "widths": [
+   640,
+   1280,
+   1920,
+   2560
+  ]
+ },
+ "local:alla-kirill-16": {
+  "base": "alla-kirill-16",
+  "w": 2560,
+  "h": 1707,
+  "widths": [
+   640,
+   1280,
+   1920,
+   2560
+  ]
+ },
+ "local:alla-kirill-17": {
+  "base": "alla-kirill-17",
+  "w": 2560,
+  "h": 1707,
+  "widths": [
+   640,
+   1280,
+   1920,
+   2560
+  ]
+ },
+ "local:alla-kirill-18": {
+  "base": "alla-kirill-18",
+  "w": 1707,
+  "h": 2560,
+  "widths": [
+   640,
+   1280,
+   1707
+  ]
+ },
+ "local:alla-kirill-19": {
+  "base": "alla-kirill-19",
+  "w": 1707,
+  "h": 2560,
+  "widths": [
+   640,
+   1280,
+   1707
+  ]
+ },
+ "local:alla-kirill-20": {
+  "base": "alla-kirill-20",
+  "w": 1707,
+  "h": 2560,
+  "widths": [
+   640,
+   1280,
+   1707
+  ]
+ },
+ "local:alla-kirill-21": {
+  "base": "alla-kirill-21",
+  "w": 1707,
+  "h": 2560,
+  "widths": [
+   640,
+   1280,
+   1707
+  ]
+ },
+ "local:alla-kirill-22": {
+  "base": "alla-kirill-22",
+  "w": 2560,
+  "h": 1707,
+  "widths": [
+   640,
+   1280,
+   1920,
+   2560
+  ]
+ },
+ "local:alla-kirill-23": {
+  "base": "alla-kirill-23",
+  "w": 1707,
+  "h": 2560,
+  "widths": [
+   640,
+   1280,
+   1707
+  ]
+ },
+ "local:alla-kirill-24": {
+  "base": "alla-kirill-24",
+  "w": 2560,
+  "h": 1707,
+  "widths": [
+   640,
+   1280,
+   1920,
+   2560
+  ]
+ },
+ "local:alla-kirill-25": {
+  "base": "alla-kirill-25",
+  "w": 2560,
+  "h": 1707,
+  "widths": [
+   640,
+   1280,
+   1920,
+   2560
+  ]
+ },
+ "local:alla-kirill-26": {
+  "base": "alla-kirill-26",
+  "w": 2560,
+  "h": 1707,
+  "widths": [
+   640,
+   1280,
+   1920,
+   2560
+  ]
+ },
+ "local:alla-kirill-27": {
+  "base": "alla-kirill-27",
+  "w": 1707,
+  "h": 2560,
+  "widths": [
+   640,
+   1280,
+   1707
+  ]
+ },
+ "local:alla-kirill-28": {
+  "base": "alla-kirill-28",
+  "w": 1707,
+  "h": 2560,
+  "widths": [
+   640,
+   1280,
+   1707
+  ]
+ },
+ "local:alla-kirill-29": {
+  "base": "alla-kirill-29",
+  "w": 2560,
+  "h": 1707,
+  "widths": [
+   640,
+   1280,
+   1920,
+   2560
+  ]
+ },
+ "local:alla-kirill-30": {
+  "base": "alla-kirill-30",
+  "w": 1707,
+  "h": 2560,
+  "widths": [
+   640,
+   1280,
+   1707
+  ]
+ },
+ "local:alla-kirill-31": {
+  "base": "alla-kirill-31",
+  "w": 1707,
+  "h": 2560,
+  "widths": [
+   640,
+   1280,
+   1707
+  ]
  }
 }
