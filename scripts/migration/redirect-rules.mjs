@@ -21,15 +21,17 @@ export const OVERRIDES = [
   [/^\/(fr|en)\/about\/$/, (m) => ABOUT[m[1]]],
   [/^\/about\/$/, () => ABOUT.ru],
   // Old venue slugs (were 404 or redirected to the home page)
-  [/^\/(?:fr\/lieux-de-mariage-en-france|en\/wedding-venues-france|wedding-venues-france)\/(chateau-bouffemont|chateau-de-bonnemare|la-grande-cascade)(?:-paris)?-wedding(?:-diner)?\/$/, (m, p) => {
+  [/^\/(?:fr\/lieux-de-mariage-en-france|en\/wedding-venues-france|wedding-venues-france)\/(chateau-bouffemont|chateau-de-bonnemare)(?:-paris)?-wedding(?:-diner)?\/$/, (m, p) => {
     const lang = p.startsWith('/fr/') ? 'fr' : p.startsWith('/en/') ? 'en' : 'ru';
     const map = {
-      fr: { 'chateau-bouffemont': 'chateau-de-bouffemont', 'chateau-de-bonnemare': 'chateau-de-bonnemare', 'la-grande-cascade': 'la-grande-cascade' },
-      en: { 'chateau-bouffemont': 'chateau-bouffemont', 'chateau-de-bonnemare': 'chateau-de-bonnemare', 'la-grande-cascade': 'the-great-waterfall' },
-      ru: { 'chateau-bouffemont': 'chateau-bouffemont', 'chateau-de-bonnemare': 'chateau-de-bonnemare', 'la-grande-cascade': 'la-grande-cascade' },
+      fr: { 'chateau-bouffemont': 'chateau-de-bouffemont', 'chateau-de-bonnemare': 'chateau-de-bonnemare' },
+      en: { 'chateau-bouffemont': 'chateau-bouffemont', 'chateau-de-bonnemare': 'chateau-de-bonnemare' },
+      ru: { 'chateau-bouffemont': 'chateau-bouffemont', 'chateau-de-bonnemare': 'chateau-de-bonnemare' },
     };
     return VENUES[lang] + map[lang][m[1]] + '/';
   }],
+  // Venue removed from the site (Dec 2026): send its old and current URLs to the venues hub
+  [/^\/(?:(fr|en|ru)\/)?(?:lieux-de-mariage-en-france|wedding-venues-france)\/(?:la-grande-cascade|the-great-waterfall)[^/]*\/$/, (m) => VENUES[m[1] ?? 'ru']],
   // Post slugs that did not match the article topic
   [/^\/fr\/blog\/info\/en-route-pour-le-mariage\/$/, () => '/fr/blog/info/animateur-de-mariage-franco-russe/'],
   [/^\/en\/blog\/information\/wedding-host-2\/$/, () => '/en/blog/information/wedding-host-guide/'],

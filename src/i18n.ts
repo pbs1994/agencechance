@@ -37,11 +37,6 @@ export const ROUTES = {
     en: '/en/wedding-venues-france/chateau-d-aveny/',
     ru: '/ru/wedding-venues-france/chateau-d-aveny/',
   },
-  cascade: {
-    fr: '/fr/lieux-de-mariage-en-france/la-grande-cascade/',
-    en: '/en/wedding-venues-france/the-great-waterfall/',
-    ru: '/ru/wedding-venues-france/la-grande-cascade/',
-  },
   destination: { fr: '/fr/destination-wedding-france/', en: '/en/destination-wedding-france/', ru: '/ru/destination-wedding-france/' },
   francoRussian: { fr: '/fr/mariage-franco-russe/', en: '/en/franco-russian-wedding/', ru: '/ru/franco-russian-wedding/' },
   portfolio: { fr: '/fr/portfolio/', en: '/en/portfolio/', ru: '/ru/portfolio/' },

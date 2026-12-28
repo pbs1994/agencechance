@@ -269,7 +269,12 @@
     },
     {
       "source": "/en/wedding-venues-france/la-grande-cascade-paris-wedding-diner",
-      "destination": "/en/wedding-venues-france/the-great-waterfall/",
+      "destination": "/en/wedding-venues-france/",
+      "permanent": true
+    },
+    {
+      "source": "/en/wedding-venues-france/the-great-waterfall",
+      "destination": "/en/wedding-venues-france/",
       "permanent": true
     },
     {
@@ -449,7 +454,12 @@
     },
     {
       "source": "/fr/lieux-de-mariage-en-france/la-grande-cascade-paris-wedding-diner",
-      "destination": "/fr/lieux-de-mariage-en-france/la-grande-cascade/",
+      "destination": "/fr/lieux-de-mariage-en-france/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/lieux-de-mariage-en-france/la-grande-cascade",
+      "destination": "/fr/lieux-de-mariage-en-france/",
       "permanent": true
     },
     {
@@ -633,6 +643,11 @@
       "permanent": true
     },
     {
+      "source": "/ru/wedding-venues-france/la-grande-cascade",
+      "destination": "/ru/wedding-venues-france/",
+      "permanent": true
+    },
+    {
       "source": "/services",
       "destination": "/ru/services/",
       "permanent": true
@@ -664,7 +679,7 @@
     },
     {
       "source": "/wedding-venues-france/la-grande-cascade-paris-wedding-diner",
-      "destination": "/ru/wedding-venues-france/la-grande-cascade/",
+      "destination": "/ru/wedding-venues-france/",
       "permanent": true
     },
     {

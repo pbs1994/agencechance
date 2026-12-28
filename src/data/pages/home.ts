@@ -164,7 +164,7 @@ export const home = {
         venues: [
           ['Château de Bonnemare', 'Normandie · XVIe siècle', r('bonnemare', l), '202605-0016-resized'],
           ['Château Bouffémont', 'Aux portes de Paris', r('bouffemont', l), '202605-chateau-bouffemont-france-demi-s-design-333'],
-          ['La Grande Cascade', 'Paris · Bois de Boulogne', r('cascade', l), '202605-001151'],
+          ['Château d’Aveny', 'Normandie · XVIIIe siècle', r('aveny', l), 'chateau-aveny-cover'],
         ],
         allVenues: 'Tous les lieux',
         weddingsEyebrow: 'Portfolio',
@@ -224,7 +224,7 @@ export const home = {
         venues: [
           ['Château de Bonnemare', 'Normandy · 16th century', r('bonnemare', l), '202605-0016-resized'],
           ['Château Bouffémont', 'At the gates of Paris', r('bouffemont', l), '202605-chateau-bouffemont-france-demi-s-design-333'],
-          ['La Grande Cascade', 'Paris · Bois de Boulogne', r('cascade', l), '202605-001151'],
+          ['Château d’Aveny', 'Normandy · 18th century', r('aveny', l), 'chateau-aveny-cover'],
         ],
         allVenues: 'All venues',
         weddingsEyebrow: 'Portfolio',
@@ -284,7 +284,7 @@ export const home = {
         venues: [
           ['Château de Bonnemare', 'Нормандия · XVI век', r('bonnemare', l), '202605-0016-resized'],
           ['Château Bouffémont', 'В 30 минутах от Парижа', r('bouffemont', l), '202605-chateau-bouffemont-france-demi-s-design-333'],
-          ['La Grande Cascade', 'Париж · Булонский лес', r('cascade', l), '202605-001151'],
+          ['Château d’Aveny', 'Нормандия · XVIII век', r('aveny', l), 'chateau-aveny-cover'],
         ],
         allVenues: 'Все площадки',
         weddingsEyebrow: 'Портфолио',

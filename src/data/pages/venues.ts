@@ -5,7 +5,7 @@ import galleries from '../galleries.json';
 const r = (k: keyof typeof ROUTES, l: Lang) => ROUTES[k][l];
 
 type Venue = {
-  key: 'bonnemare' | 'bouffemont' | 'aveny' | 'cascade';
+  key: 'bonnemare' | 'bouffemont' | 'aveny';
   cover: string;
   /** hero photo on the venue's own page, when it differs from the cover */
   hero?: string;
@@ -152,47 +152,6 @@ const venues: Venue[] = [
       en: { title: 'Wedding venue Château d’Aveny | Agence Chance', description: 'Wedding venue Château d’Aveny: a historic château estate with hotel accommodation for all your guests, ideal for a wedding weekend in France.' },
       ru: { title: 'Свадебная площадка Château d’Aveny | Agence Chance', description: 'Свадебная площадка Château d’Aveny: историческое поместье с гостиничным размещением для всех гостей — идеально для свадебного уикенда во Франции.' },
     },
-  },
-  {
-    key: 'cascade',
-    cover: '202605-001151',
-    name: 'La Grande Cascade',
-    tagline: { fr: 'Paris · Bois de Boulogne', en: 'Paris · Bois de Boulogne', ru: 'Париж · Булонский лес' },
-    hub: {
-      fr: 'Restaurant étoilé au Guide Michelin, pour une expérience gastronomique d’exception dans un lieu emblématique de Paris.',
-      en: 'Michelin-starred restaurant offering an exceptional gastronomic experience in an iconic Parisian setting.',
-      ru: 'Ресторан со звездой Michelin — исключительный гастрономический опыт в легендарном парижском месте.',
-    },
-    short: {
-      fr: 'Restaurant Belle Époque étoilé au Guide Michelin, pour un dîner de mariage intimiste jusqu’à 30 invités.',
-      en: 'A Michelin-starred Belle Époque restaurant for an intimate wedding dinner of up to 30 guests.',
-      ru: 'Ресторан Belle Époque со звездой Michelin — камерный свадебный ужин до 30 гостей.',
-    },
-    intro: {
-      fr: 'Au cœur du Bois de Boulogne, la haute gastronomie parisienne dans un décor Belle Époque : l’adresse d’un <em>dîner de mariage</em> d’exception.',
-      en: 'In the heart of the Bois de Boulogne, Parisian haute cuisine in a Belle Époque setting: the address for an exceptional <em>wedding dinner</em>.',
-      ru: 'В сердце Булонского леса — высокая парижская кухня в интерьерах Belle Époque: адрес для исключительного <em>свадебного ужина</em>.',
-    },
-    facts: {
-      fr: ['Restaurant étoilé au Guide Michelin', 'Architecture Belle Époque', 'Dîner de mariage gastronomique', 'Mariages intimistes jusqu’à 30 invités', 'Parking privé pour les invités'],
-      en: ['Michelin-starred restaurant', 'Belle Époque architecture', 'Gastronomic wedding dinner', 'Intimate weddings up to 30 guests', 'Private parking for guests'],
-      ru: ['Ресторан со звездой Michelin', 'Архитектура Belle Époque', 'Гастрономический свадебный ужин', 'Камерные свадьбы до 30 гостей', 'Частная парковка для гостей'],
-    },
-    features: {
-      fr: [['Gastronomie Michelin', 'Une cuisine française d’exception, un service à la française.'], ['Élégance parisienne', 'Verrière, dorures et lumière douce du Bois de Boulogne.'], ['Mariage intimiste', 'Le format idéal pour un dîner avec vos proches.']],
-      en: [['Michelin gastronomy', 'Exceptional French cuisine and classic French service.'], ['Parisian elegance', 'Glass canopy, gilding and the soft light of the Bois de Boulogne.'], ['Intimate wedding', 'The ideal format for a dinner with your closest.']],
-      ru: [['Кухня Michelin', 'Исключительная французская кухня и классический сервис.'], ['Парижская элегантность', 'Стеклянный купол, позолота и мягкий свет Булонского леса.'], ['Камерная свадьба', 'Идеальный формат для ужина с самыми близкими.']],
-    },
-    split: {
-      image: '202605-001370',
-      title: { fr: 'Pourquoi nous <em>la recommandons</em>', en: 'Why we <em>recommend it</em>', ru: 'Почему мы <em>её рекомендуем</em>' },
-      text: {
-        fr: ['Pour les couples qui placent la table au centre de la fête : une expérience parisienne authentique, à quelques minutes des grands hôtels.', 'Nous orchestrons l’accueil, le déroulé et la séance photo dans Paris.'],
-        en: ['For couples who put the table at the heart of the celebration: an authentic Parisian experience, minutes from the grand hotels.', 'We orchestrate the welcome, the timeline and the photo session in Paris.'],
-        ru: ['Для пар, у которых в центре праздника — стол: настоящий парижский опыт в нескольких минутах от лучших отелей.', 'Мы берём на себя встречу гостей, тайминг и фотосессию в Париже.'],
-      },
-    },
-    credit: { fr: 'Photos : Mila Shoot', en: 'Photos: Mila Shoot', ru: 'Фото: Mila Shoot' },
   },
 ];
 
