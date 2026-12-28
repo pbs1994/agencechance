@@ -4029,5 +4029,16 @@
    1280,
    1707
   ]
+ },
+ "local:portfolio-hero-clara-kevin": {
+  "base": "portfolio-hero-clara-kevin",
+  "w": 2560,
+  "h": 1708,
+  "widths": [
+   640,
+   1280,
+   1920,
+   2560
+  ]
  }
 }

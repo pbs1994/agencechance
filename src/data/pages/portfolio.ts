@@ -10,8 +10,9 @@ type Couple = {
   cover: string;
   position?: string;
   name: T;
+  /** location: shown on the portfolio hub and the 'next wedding' card */
   place: T;
-  /** small line above the names on the wedding's own page, instead of "Agence Chance" */
+  /** small line above the names on the wedding's own page (usually the couple's cultures), instead of "Agence Chance" */
   heroLine?: T;
   story: T<string[]>;
   credit?: T;
@@ -25,7 +26,7 @@ const couples: Couple[] = [
     cover: 'galina-leo-cover',
     position: '70% 60%',
     name: { fr: 'Galina & Léo', en: 'Galina & Léo', ru: 'Галина и Лео' },
-    place: { fr: 'Mariage franco-russe', en: 'Franco-Russian wedding', ru: 'Франко-русская свадьба' },
+    place: { fr: 'Strasbourg – Château d’Osthoffen', en: 'Strasbourg – Château d’Osthoffen', ru: 'Страсбург – Château d’Osthoffen' },
     heroLine: { fr: 'Mariage franco-russe', en: 'Franco-Russian wedding', ru: 'Франко-русская свадьба' },
     story: {
       fr: [
@@ -53,7 +54,7 @@ const couples: Couple[] = [
     cover: 'boryslava-benjamin-cover',
     position: '52% 40%',
     name: { fr: 'Boryslava & Benjamin', en: 'Boryslava & Benjamin', ru: 'Борислава и Бенджамин' },
-    place: { fr: 'Mariage germano-ukrainien', en: 'German-Ukrainian wedding', ru: 'Немецко-украинская свадьба' },
+    place: { fr: 'Paris – Yacht', en: 'Paris – Yacht', ru: 'Париж – Яхта' },
     heroLine: { fr: 'Mariage germano-ukrainien', en: 'German-Ukrainian wedding', ru: 'Немецко-украинская свадьба' },
     story: {
       fr: [
@@ -77,30 +78,11 @@ const couples: Couple[] = [
     },
   },
   {
-    key: 'alla',
-    cover: 'alla-kirill-cover',
-    position: '54% 40%',
-    name: { fr: 'Alla & Kirill', en: 'Alla & Kirill', ru: 'Алла и Кирилл' },
-    place: { fr: 'Destination wedding russe', en: 'Russian destination wedding', ru: 'Русская destination wedding' },
-    heroLine: { fr: 'Destination wedding russe', en: 'Russian destination wedding', ru: 'Русская destination wedding' },
-    story: {
-      fr: ['Un mariage intimiste au château, qui a réuni amis et famille venus d’Amsterdam et de toute l’Europe pour trois jours de célébration chaleureuse, au cœur de l’élégance et des traditions du mariage à la française.'],
-      en: ['An intimate château wedding bringing together friends and family travelling from Amsterdam and across Europe for three days of warm celebration, immersed in the elegance and traditions of French weddings.'],
-      ru: ['Камерная свадьба в замке собрала друзей и близких из Амстердама и со всей Европы на три дня тёплого праздника в атмосфере элегантности и традиций французской свадьбы.'],
-    },
-    credit: { fr: 'Photos : Fox Slav', en: 'Photos: Fox Slav', ru: 'Фото: Fox Slav' },
-    meta: {
-      fr: { title: 'Mariage d’Alla et Kirill | Agence Chance', description: 'Le mariage d’Alla et Kirill : trois jours de célébration intimiste dans un château en France, avec des proches venus d’Amsterdam et de toute l’Europe.' },
-      en: { title: 'Alla and Kirill’s wedding | Agence Chance', description: 'Alla and Kirill’s Russian destination wedding: three days of intimate château celebration in France with guests from Amsterdam and across Europe.' },
-      ru: { title: 'Свадьба Аллы и Кирилла | Agence Chance', description: 'Свадьба Аллы и Кирилла: три дня камерного праздника во французском замке с друзьями и близкими из Амстердама и со всей Европы.' },
-    },
-  },
-  {
     key: 'clara',
     cover: 'clara-kevin-cover',
     position: '57% 25%',
     name: { fr: 'Clara & Kevin', en: 'Clara & Kevin', ru: 'Клара и Кевин' },
-    place: { fr: 'Elopement en France', en: 'French elopement', ru: 'Elopement во Франции' },
+    place: { fr: 'Paris – Château Bouffémont', en: 'Paris – Château Bouffémont', ru: 'Париж – Château Bouffémont' },
     heroLine: { fr: 'Elopement en France', en: 'French elopement', ru: 'Elopement во Франции' },
     story: {
       fr: ['Un mariage intimiste au château, inspiré par l’élégance et les traditions des célébrations à la française.'],
@@ -115,12 +97,31 @@ const couples: Couple[] = [
     },
   },
   {
+    key: 'alla',
+    cover: 'alla-kirill-cover',
+    position: '54% 40%',
+    name: { fr: 'Alla & Kirill', en: 'Alla & Kirill', ru: 'Алла и Кирилл' },
+    place: { fr: 'Normandie – Château de Bonnemare', en: 'Normandy – Château de Bonnemare', ru: 'Нормандия – Château de Bonnemare' },
+    heroLine: { fr: 'Destination wedding russe', en: 'Russian destination wedding', ru: 'Русская destination wedding' },
+    story: {
+      fr: ['Un mariage intimiste au château, qui a réuni amis et famille venus d’Amsterdam et de toute l’Europe pour trois jours de célébration chaleureuse, au cœur de l’élégance et des traditions du mariage à la française.'],
+      en: ['An intimate château wedding bringing together friends and family travelling from Amsterdam and across Europe for three days of warm celebration, immersed in the elegance and traditions of French weddings.'],
+      ru: ['Камерная свадьба в замке собрала друзей и близких из Амстердама и со всей Европы на три дня тёплого праздника в атмосфере элегантности и традиций французской свадьбы.'],
+    },
+    credit: { fr: 'Photos : Fox Slav', en: 'Photos: Fox Slav', ru: 'Фото: Fox Slav' },
+    meta: {
+      fr: { title: 'Mariage d’Alla et Kirill | Agence Chance', description: 'Le mariage d’Alla et Kirill : trois jours de célébration intimiste dans un château en France, avec des proches venus d’Amsterdam et de toute l’Europe.' },
+      en: { title: 'Alla and Kirill’s wedding | Agence Chance', description: 'Alla and Kirill’s Russian destination wedding: three days of intimate château celebration in France with guests from Amsterdam and across Europe.' },
+      ru: { title: 'Свадьба Аллы и Кирилла | Agence Chance', description: 'Свадьба Аллы и Кирилла: три дня камерного праздника во французском замке с друзьями и близкими из Амстердама и со всей Европы.' },
+    },
+  },
+  {
     key: 'ekaterina',
     cover: 'ekaterina-christoph-cover',
     // the couple sits right of centre: keep them in frame on phones
     position: '70% 35%',
     name: { fr: 'Ekaterina & Christoph', en: 'Ekaterina & Christoph', ru: 'Екатерина и Кристоф' },
-    place: { fr: 'Château aux portes de Paris · 8 pays', en: 'Château near Paris · 8 countries', ru: 'Шато под Парижем · 8 стран' },
+    place: { fr: 'Paris – Château de la Tour', en: 'Paris – Château de la Tour', ru: 'Париж – Château de la Tour' },
     story: {
       fr: [
         'Un mariage multiculturel dans l’intimité d’un château aux portes de Paris, avec des invités venus de huit pays.',
@@ -141,7 +142,7 @@ const couples: Couple[] = [
     key: 'maria',
     cover: '202601-9p4a9802-resized',
     name: { fr: 'Maria & André', en: 'Maria & André', ru: 'Мария и Андрэ' },
-    place: { fr: 'Château de Bonnemare · Normandie', en: 'Château de Bonnemare · Normandy', ru: 'Château de Bonnemare · Нормандия' },
+    place: { fr: 'Normandie – Château de Bonnemare', en: 'Normandy – Château de Bonnemare', ru: 'Нормандия – Château de Bonnemare' },
     story: {
       fr: [
         'Un projet d’image qui résume notre approche du mariage clé en main dans un château : une journée pensée en détail, les traditions françaises et russophones, le confort des invités internationaux.',
@@ -162,7 +163,7 @@ const couples: Couple[] = [
     key: 'jasmine',
     cover: '202510-1h2a5475',
     name: { fr: 'Jasmine & Ramil', en: 'Jasmine & Ramil', ru: 'Жасмин и Рамиль' },
-    place: { fr: 'Paris · Années folles', en: 'Paris · Roaring Twenties', ru: 'Париж · «Безумные двадцатые»' },
+    place: { fr: 'Paris – Plaza Athénée', en: 'Paris – Plaza Athénée', ru: 'Париж – Plaza Athénée' },
     story: {
       fr: [
         'Jasmine et Ramil rêvaient d’un mariage à thème à Paris, dans le luxe et l’art des Années folles.',
@@ -186,21 +187,14 @@ const couples: Couple[] = [
   {
     key: 'veronica',
     cover: '202510-verhnyaya-2-1',
-    name: { fr: 'Veronika & Mohamed', en: 'Veronika & Mohamed', ru: 'Вероника и Мухамед' },
-    place: { fr: 'Normandie · Ukraine & Maroc', en: 'Normandy · Ukraine & Morocco', ru: 'Нормандия · Украина и Марокко' },
+    position: '33% 50%',
+    name: { fr: 'Veronika & Mohammed', en: 'Veronika & Mohammed', ru: 'Вероника и Мухаммед' },
+    place: { fr: 'Paris – Normandie', en: 'Paris – Normandy', ru: 'Париж – Нормандия' },
+    heroLine: { fr: 'Mariage ukraino-marocain', en: 'Ukrainian–Moroccan wedding', ru: 'Украинско-марокканская свадьба' },
     story: {
-      fr: [
-        'Un mariage étudiant : maîtriser le budget sans renoncer à l’émotion ni au style.',
-        'L’accent sur l’image — un château pour la séance photo — et une salle de réception en formule complète : repas, décor, animation.',
-      ],
-      en: [
-        'A student wedding: keeping to budget without giving up emotion or style.',
-        'The focus on imagery — a château for the photo session — and a reception venue with an all-inclusive package: food, décor, entertainment.',
-      ],
-      ru: [
-        'Студенческая свадьба: уложиться в бюджет, не отказываясь от эмоций и стиля.',
-        'Акцент на визуале — шато для фотосессии — и банкетный зал с полным пакетом: питание, декор, анимация.',
-      ],
+      fr: ['Une célébration multiculturelle qui réunit les traditions françaises, marocaines et ukrainiennes en un seul mariage harmonieux.'],
+      en: ['A multicultural celebration blending French, Moroccan and Ukrainian traditions into one harmonious wedding.'],
+      ru: ['Мультикультурный праздник, в котором французские, марокканские и украинские традиции соединились в одну гармоничную свадьбу.'],
     },
     credit: { fr: 'Vidéo : Julien Frame · Photos : Mila Shoot', en: 'Video: Julien Frame · Photos: Mila Shoot', ru: 'Видео: Julien Frame · Фото: Mila Shoot' },
   },
@@ -212,12 +206,17 @@ const common = {
   ru: { film: 'Фильм', gallery: 'Галерея', next: 'Следующая свадьба', plan: 'Представим <em>вашу</em>', planBtn: 'Записаться на консультацию', all: 'Все наши свадьбы' },
 };
 
+// Same hero as the home, About and venue pages: small brand line, couple's names centred
+const heroTitle = (name: string, line = 'Agence Chance') => `<span class="hero__brand">${line}</span> <span class="hero__line">${name}</span>`;
+
 export const portfolio = {
   hero: {
-    image: '202510-portfolio-hab-verhnee-foto',
-    fr: { eyebrow: 'Portfolio', title: 'Les mariages <em>d’Agence Chance</em>', lead: 'Des histoires vraies, des cultures qui se rencontrent.' },
-    en: { eyebrow: 'Portfolio', title: 'Weddings by <em>Agence Chance</em>', lead: 'Real stories, cultures coming together.' },
-    ru: { eyebrow: 'Портфолио', title: 'Свадьбы <em>Agence Chance</em>', lead: 'Настоящие истории, где встречаются культуры.' },
+    image: 'portfolio-hero-clara-kevin',
+    position: '57% 35%',
+    align: 'center',
+    fr: { title: heroTitle('Les mariages d’Agence Chance', 'Portfolio') },
+    en: { title: heroTitle('Weddings by Agence Chance', 'Portfolio') },
+    ru: { title: heroTitle('Свадьбы Agence Chance', 'Портфолио') },
   },
   blocks: (l: Lang): Block[] => [
     ...couples.map((c, i): Block => ({
@@ -226,7 +225,8 @@ export const portfolio = {
       alt: c.name[l],
       eyebrow: c.place[l],
       title: c.name[l],
-      text: c.story[l],
+      // the story stays on the wedding's own page
+      text: [],
       reverse: i % 2 === 1,
       tone: i % 2 === 1 ? 'ivory' : undefined,
       cta: { label: { fr: 'Voir le mariage', en: 'View the wedding', ru: 'Смотреть свадьбу' }[l], href: r(c.key, l) },
@@ -234,9 +234,6 @@ export const portfolio = {
     { t: 'cta', image: '202510-1h2a1901-retouched', title: common[l].plan, button: { label: common[l].planBtn, href: '#contact' } },
   ],
 } satisfies Omit<PageData, 'meta'> as unknown as PageData;
-
-// Same hero as the home, About and venue pages: small brand line, couple's names centred
-const heroTitle = (name: string, line = 'Agence Chance') => `<span class="hero__brand">${line}</span> <span class="hero__line">${name}</span>`;
 
 export const couplePages = Object.fromEntries(
   couples.map((c, i) => {
