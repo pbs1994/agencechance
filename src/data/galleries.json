@@ -222,5 +222,30 @@
   "credit": [
    "Vidéo : Keeley Wedding Films. Photos : Demi’s Design"
   ]
+ },
+ "galina": {
+  "gallery": [
+   "galina-leo-01",
+   "galina-leo-02",
+   "galina-leo-03",
+   "galina-leo-04",
+   "galina-leo-05",
+   "galina-leo-06",
+   "galina-leo-07",
+   "galina-leo-08",
+   "galina-leo-09",
+   "galina-leo-10",
+   "galina-leo-11",
+   "galina-leo-12",
+   "galina-leo-14",
+   "galina-leo-15",
+   "galina-leo-16",
+   "galina-leo-17"
+  ],
+  "images": [
+   "galina-leo-cover"
+  ],
+  "videos": [],
+  "credit": []
  }
 }

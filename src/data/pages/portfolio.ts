@@ -5,7 +5,48 @@ import galleries from '../galleries.json';
 const r = (k: keyof typeof ROUTES, l: Lang) => ROUTES[k][l];
 type G = keyof typeof galleries;
 
-const couples: { key: 'ekaterina' | 'maria' | 'jasmine' | 'veronica'; cover: string; position?: string; name: T; place: T; story: T<string[]>; credit: T }[] = [
+type Couple = {
+  key: 'galina' | 'ekaterina' | 'maria' | 'jasmine' | 'veronica';
+  cover: string;
+  position?: string;
+  name: T;
+  place: T;
+  /** small line above the names on the wedding's own page, instead of "Agence Chance" */
+  heroLine?: T;
+  story: T<string[]>;
+  credit?: T;
+  /** title and description for search engines, when not in legacy-meta.json */
+  meta?: T<{ title: string; description: string }>;
+};
+
+const couples: Couple[] = [
+  {
+    key: 'galina',
+    cover: 'galina-leo-cover',
+    position: '70% 60%',
+    name: { fr: 'Galina & Léo', en: 'Galina & Léo', ru: 'Галина и Лео' },
+    place: { fr: 'Mariage franco-russe', en: 'Franco-Russian wedding', ru: 'Франко-русская свадьба' },
+    heroLine: { fr: 'Mariage franco-russe', en: 'Franco-Russian wedding', ru: 'Франко-русская свадьба' },
+    story: {
+      fr: [
+        'Un mariage traditionnel au château, où les légendaires motifs russes bleu et blanc de Gjel ont rencontré le charme du patrimoine alsacien.',
+        'Un concept de décoration singulier, qui réunit deux cultures dans une célébration harmonieuse.',
+      ],
+      en: [
+        'A traditional château wedding where legendary Russian blue-and-white Gzhel motifs met the charm of French Alsatian heritage.',
+        'A distinctive decorative concept bringing two cultures together in a harmonious celebration.',
+      ],
+      ru: [
+        'Традиционная свадьба в замке, где легендарные сине-белые узоры русской гжели встретились с очарованием французского Эльзаса.',
+        'Особая концепция декора, объединившая две культуры в одном гармоничном празднике.',
+      ],
+    },
+    meta: {
+      fr: { title: 'Mariage de Galina et Léo | Agence Chance', description: 'Le mariage franco-russe de Galina et Léo : une célébration au château où les motifs bleu et blanc de Gjel rencontrent le patrimoine alsacien.' },
+      en: { title: 'Galina and Léo’s wedding | Agence Chance', description: 'Galina and Léo’s Franco-Russian wedding: a château celebration where blue-and-white Gzhel motifs meet French Alsatian heritage.' },
+      ru: { title: 'Свадьба Галины и Лео | Agence Chance', description: 'Франко-русская свадьба Галины и Лео: праздник в замке, где сине-белые узоры гжели встретились с наследием Эльзаса.' },
+    },
+  },
   {
     key: 'ekaterina',
     cover: 'ekaterina-christoph-cover',
@@ -128,7 +169,7 @@ export const portfolio = {
 } satisfies Omit<PageData, 'meta'> as unknown as PageData;
 
 // Same hero as the home, About and venue pages: small brand line, couple's names centred
-const heroTitle = (name: string) => `<span class="hero__brand">Agence Chance</span> <span class="hero__line">${name}</span>`;
+const heroTitle = (name: string, line = 'Agence Chance') => `<span class="hero__brand">${line}</span> <span class="hero__line">${name}</span>`;
 
 export const couplePages = Object.fromEntries(
   couples.map((c, i) => {
@@ -139,14 +180,16 @@ export const couplePages = Object.fromEntries(
         image: c.cover,
         position: c.position,
         align: 'center',
-        fr: { title: heroTitle(c.name.fr) },
-        en: { title: heroTitle(c.name.en) },
-        ru: { title: heroTitle(c.name.ru) },
+        fr: { title: heroTitle(c.name.fr, c.heroLine?.fr) },
+        en: { title: heroTitle(c.name.en, c.heroLine?.en) },
+        ru: { title: heroTitle(c.name.ru, c.heroLine?.ru) },
       },
+      meta: c.meta,
       blocks: (l: Lang): Block[] => [
-        { t: 'intro', eyebrow: c.place[l], text: c.story[l].join(' ') },
-        ...(g.videos.length ? [{ t: 'video', youtube: g.videos[0], title: common[l].film, credit: c.credit[l] } as Block] : []),
-        { t: 'gallery', eyebrow: common[l].gallery, images: g.gallery, alt: c.name[l], credit: g.videos.length ? undefined : c.credit[l] },
+        // the hero already shows this line when heroLine is set
+        { t: 'intro', eyebrow: c.heroLine ? undefined : c.place[l], text: c.story[l].join(' ') },
+        ...(g.videos.length ? [{ t: 'video', youtube: g.videos[0], title: common[l].film, credit: c.credit?.[l] } as Block] : []),
+        { t: 'gallery', eyebrow: common[l].gallery, images: g.gallery, alt: c.name[l], credit: g.videos.length ? undefined : c.credit?.[l] },
         {
           t: 'cards', eyebrow: common[l].next, layout: 'two',
           items: [
@@ -160,6 +203,6 @@ export const couplePages = Object.fromEntries(
     } as unknown as PageData;
     return [c.key, page];
   }),
-) as Record<'ekaterina' | 'maria' | 'jasmine' | 'veronica', PageData>;
+) as Record<Couple['key'], PageData>;
 
 export { couples };

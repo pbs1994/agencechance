@@ -3002,5 +3002,193 @@
    1920,
    2560
   ]
+ },
+ "local:galina-leo-cover": {
+  "base": "galina-leo-cover",
+  "focus": "78% 50%",
+  "w": 2560,
+  "h": 1920,
+  "widths": [
+   640,
+   1280,
+   1920,
+   2560
+  ]
+ },
+ "local:galina-leo-01": {
+  "base": "galina-leo-01",
+  "w": 2560,
+  "h": 3840,
+  "widths": [
+   640,
+   1280,
+   1920,
+   2560
+  ]
+ },
+ "local:galina-leo-02": {
+  "base": "galina-leo-02",
+  "w": 2560,
+  "h": 1707,
+  "widths": [
+   640,
+   1280,
+   1920,
+   2560
+  ]
+ },
+ "local:galina-leo-03": {
+  "base": "galina-leo-03",
+  "w": 2560,
+  "h": 1707,
+  "widths": [
+   640,
+   1280,
+   1920,
+   2560
+  ]
+ },
+ "local:galina-leo-04": {
+  "base": "galina-leo-04",
+  "w": 2560,
+  "h": 3840,
+  "widths": [
+   640,
+   1280,
+   1920,
+   2560
+  ]
+ },
+ "local:galina-leo-05": {
+  "base": "galina-leo-05",
+  "w": 2560,
+  "h": 1920,
+  "widths": [
+   640,
+   1280,
+   1920,
+   2560
+  ]
+ },
+ "local:galina-leo-06": {
+  "base": "galina-leo-06",
+  "w": 2560,
+  "h": 1707,
+  "widths": [
+   640,
+   1280,
+   1920,
+   2560
+  ]
+ },
+ "local:galina-leo-07": {
+  "base": "galina-leo-07",
+  "w": 2560,
+  "h": 3840,
+  "widths": [
+   640,
+   1280,
+   1920,
+   2560
+  ]
+ },
+ "local:galina-leo-08": {
+  "base": "galina-leo-08",
+  "w": 2560,
+  "h": 1707,
+  "widths": [
+   640,
+   1280,
+   1920,
+   2560
+  ]
+ },
+ "local:galina-leo-09": {
+  "base": "galina-leo-09",
+  "w": 2560,
+  "h": 1707,
+  "widths": [
+   640,
+   1280,
+   1920,
+   2560
+  ]
+ },
+ "local:galina-leo-10": {
+  "base": "galina-leo-10",
+  "w": 2560,
+  "h": 1707,
+  "widths": [
+   640,
+   1280,
+   1920,
+   2560
+  ]
+ },
+ "local:galina-leo-11": {
+  "base": "galina-leo-11",
+  "w": 2560,
+  "h": 1707,
+  "widths": [
+   640,
+   1280,
+   1920,
+   2560
+  ]
+ },
+ "local:galina-leo-12": {
+  "base": "galina-leo-12",
+  "w": 2560,
+  "h": 3413,
+  "widths": [
+   640,
+   1280,
+   1920,
+   2560
+  ]
+ },
+ "local:galina-leo-14": {
+  "base": "galina-leo-14",
+  "w": 2560,
+  "h": 1707,
+  "widths": [
+   640,
+   1280,
+   1920,
+   2560
+  ]
+ },
+ "local:galina-leo-15": {
+  "base": "galina-leo-15",
+  "w": 2560,
+  "h": 1707,
+  "widths": [
+   640,
+   1280,
+   1920,
+   2560
+  ]
+ },
+ "local:galina-leo-16": {
+  "base": "galina-leo-16",
+  "w": 2560,
+  "h": 1707,
+  "widths": [
+   640,
+   1280,
+   1920,
+   2560
+  ]
+ },
+ "local:galina-leo-17": {
+  "base": "galina-leo-17",
+  "w": 2560,
+  "h": 1707,
+  "widths": [
+   640,
+   1280,
+   1920,
+   2560
+  ]
  }
 }
