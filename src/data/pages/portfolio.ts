@@ -6,7 +6,7 @@ const r = (k: keyof typeof ROUTES, l: Lang) => ROUTES[k][l];
 type G = keyof typeof galleries;
 
 type Couple = {
-  key: 'galina' | 'boryslava' | 'alla' | 'clara' | 'ekaterina' | 'maria' | 'jasmine' | 'veronica';
+  key: 'galina' | 'boryslava' | 'alla' | 'clara' | 'valeriia' | 'ekaterina' | 'maria' | 'jasmine' | 'veronica';
   cover: string;
   position?: string;
   name: T;
@@ -113,6 +113,25 @@ const couples: Couple[] = [
       fr: { title: 'Mariage d’Alla et Kirill | Agence Chance', description: 'Le mariage d’Alla et Kirill : trois jours de célébration intimiste dans un château en France, avec des proches venus d’Amsterdam et de toute l’Europe.' },
       en: { title: 'Alla and Kirill’s wedding | Agence Chance', description: 'Alla and Kirill’s Russian destination wedding: three days of intimate château celebration in France with guests from Amsterdam and across Europe.' },
       ru: { title: 'Свадьба Аллы и Кирилла | Agence Chance', description: 'Свадьба Аллы и Кирилла: три дня камерного праздника во французском замке с друзьями и близкими из Амстердама и со всей Европы.' },
+    },
+  },
+  {
+    key: 'valeriia',
+    cover: 'valeriia-david-cover',
+    position: '60% 40%',
+    name: { fr: 'Valeriia & David', en: 'Valeriia & David', ru: 'Валерия и Давид' },
+    place: { fr: 'Près de Paris', en: 'Near Paris', ru: 'Под Парижем' },
+    heroLine: { fr: 'Mariage juif-ukrainien', en: 'Jewish-Ukrainian wedding', ru: 'Еврейско-украинская свадьба' },
+    story: {
+      fr: ['Une joyeuse célébration d’une journée près de Paris, qui marie l’élégance des traditions du mariage à la française à des éléments forts des cultures ukrainienne et juive.'],
+      en: ['A joyful one-day celebration near Paris, blending the elegance of French wedding traditions with meaningful Ukrainian and Jewish cultural elements.'],
+      ru: ['Радостный однодневный праздник под Парижем, в котором элегантность французских свадебных традиций соединилась со значимыми элементами украинской и еврейской культур.'],
+    },
+    credit: { fr: 'Vidéo : Volodymyr Gerashchenko · Photos : Mila Shoot', en: 'Video: Volodymyr Gerashchenko · Photos: Mila Shoot', ru: 'Видео: Volodymyr Gerashchenko · Фото: Mila Shoot' },
+    meta: {
+      fr: { title: 'Mariage de Valeriia et David | Agence Chance', description: 'Le mariage juif-ukrainien de Valeriia et David : une joyeuse journée près de Paris, entre traditions françaises, ukrainiennes et juives.' },
+      en: { title: 'Valeriia and David’s wedding | Agence Chance', description: 'Valeriia and David’s Jewish-Ukrainian wedding: a joyful one-day celebration near Paris blending French, Ukrainian and Jewish traditions.' },
+      ru: { title: 'Свадьба Валерии и Давида | Agence Chance', description: 'Еврейско-украинская свадьба Валерии и Давида: радостный праздник под Парижем, где встретились французские, украинские и еврейские традиции.' },
     },
   },
   {

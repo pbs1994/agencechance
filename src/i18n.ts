@@ -44,6 +44,7 @@ export const ROUTES = {
   boryslava: { fr: '/fr/portfolio/boryslava-et-benjamin/', en: '/en/portfolio/boryslava-and-benjamin/', ru: '/ru/portfolio/boryslava-and-benjamin/' },
   alla: { fr: '/fr/portfolio/alla-et-kirill/', en: '/en/portfolio/alla-and-kirill/', ru: '/ru/portfolio/alla-and-kirill/' },
   clara: { fr: '/fr/portfolio/clara-et-kevin/', en: '/en/portfolio/clara-and-kevin/', ru: '/ru/portfolio/clara-and-kevin/' },
+  valeriia: { fr: '/fr/portfolio/valeriia-et-david/', en: '/en/portfolio/valeriia-and-david/', ru: '/ru/portfolio/valeriia-and-david/' },
   ekaterina: { fr: '/fr/portfolio/ekaterina-et-christoph/', en: '/en/portfolio/ekaterina-and-christoph/', ru: '/ru/portfolio/ekaterina-and-christoph/' },
   maria: { fr: '/fr/maria-et-andre/', en: '/en/maria-and-andre/', ru: '/ru/maria-and-andre/' },
   jasmine: { fr: '/fr/jasmine-ramil/', en: '/en/jasmine-ramil/', ru: '/ru/jasmine-ramil/' },
