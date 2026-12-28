@@ -3706,5 +3706,328 @@
    1280,
    1707
   ]
+ },
+ "local:clara-kevin-cover": {
+  "base": "clara-kevin-cover",
+  "w": 2560,
+  "h": 1707,
+  "widths": [
+   640,
+   1280,
+   1920,
+   2560
+  ]
+ },
+ "local:clara-kevin-01": {
+  "base": "clara-kevin-01",
+  "w": 2560,
+  "h": 1708,
+  "widths": [
+   640,
+   1280,
+   1920,
+   2560
+  ]
+ },
+ "local:clara-kevin-02": {
+  "base": "clara-kevin-02",
+  "w": 1708,
+  "h": 2560,
+  "widths": [
+   640,
+   1280,
+   1708
+  ]
+ },
+ "local:clara-kevin-03": {
+  "base": "clara-kevin-03",
+  "w": 1708,
+  "h": 2560,
+  "widths": [
+   640,
+   1280,
+   1708
+  ]
+ },
+ "local:clara-kevin-04": {
+  "base": "clara-kevin-04",
+  "w": 2560,
+  "h": 1708,
+  "widths": [
+   640,
+   1280,
+   1920,
+   2560
+  ]
+ },
+ "local:clara-kevin-05": {
+  "base": "clara-kevin-05",
+  "w": 1708,
+  "h": 2560,
+  "widths": [
+   640,
+   1280,
+   1708
+  ]
+ },
+ "local:clara-kevin-06": {
+  "base": "clara-kevin-06",
+  "w": 2560,
+  "h": 1708,
+  "widths": [
+   640,
+   1280,
+   1920,
+   2560
+  ]
+ },
+ "local:clara-kevin-07": {
+  "base": "clara-kevin-07",
+  "w": 1707,
+  "h": 2560,
+  "widths": [
+   640,
+   1280,
+   1707
+  ]
+ },
+ "local:clara-kevin-08": {
+  "base": "clara-kevin-08",
+  "w": 1708,
+  "h": 2560,
+  "widths": [
+   640,
+   1280,
+   1708
+  ]
+ },
+ "local:clara-kevin-09": {
+  "base": "clara-kevin-09",
+  "w": 1708,
+  "h": 2560,
+  "widths": [
+   640,
+   1280,
+   1708
+  ]
+ },
+ "local:clara-kevin-10": {
+  "base": "clara-kevin-10",
+  "w": 2560,
+  "h": 1708,
+  "widths": [
+   640,
+   1280,
+   1920,
+   2560
+  ]
+ },
+ "local:clara-kevin-11": {
+  "base": "clara-kevin-11",
+  "w": 1708,
+  "h": 2560,
+  "widths": [
+   640,
+   1280,
+   1708
+  ]
+ },
+ "local:clara-kevin-12": {
+  "base": "clara-kevin-12",
+  "w": 1707,
+  "h": 2560,
+  "widths": [
+   640,
+   1280,
+   1707
+  ]
+ },
+ "local:clara-kevin-13": {
+  "base": "clara-kevin-13",
+  "w": 2560,
+  "h": 1708,
+  "widths": [
+   640,
+   1280,
+   1920,
+   2560
+  ]
+ },
+ "local:clara-kevin-14": {
+  "base": "clara-kevin-14",
+  "w": 2560,
+  "h": 1708,
+  "widths": [
+   640,
+   1280,
+   1920,
+   2560
+  ]
+ },
+ "local:clara-kevin-15": {
+  "base": "clara-kevin-15",
+  "w": 2560,
+  "h": 1708,
+  "widths": [
+   640,
+   1280,
+   1920,
+   2560
+  ]
+ },
+ "local:clara-kevin-16": {
+  "base": "clara-kevin-16",
+  "w": 2560,
+  "h": 1708,
+  "widths": [
+   640,
+   1280,
+   1920,
+   2560
+  ]
+ },
+ "local:clara-kevin-17": {
+  "base": "clara-kevin-17",
+  "w": 1707,
+  "h": 2560,
+  "widths": [
+   640,
+   1280,
+   1707
+  ]
+ },
+ "local:clara-kevin-18": {
+  "base": "clara-kevin-18",
+  "w": 1708,
+  "h": 2560,
+  "widths": [
+   640,
+   1280,
+   1708
+  ]
+ },
+ "local:clara-kevin-19": {
+  "base": "clara-kevin-19",
+  "w": 1708,
+  "h": 2560,
+  "widths": [
+   640,
+   1280,
+   1708
+  ]
+ },
+ "local:clara-kevin-20": {
+  "base": "clara-kevin-20",
+  "w": 1708,
+  "h": 2560,
+  "widths": [
+   640,
+   1280,
+   1708
+  ]
+ },
+ "local:clara-kevin-21": {
+  "base": "clara-kevin-21",
+  "w": 2560,
+  "h": 1708,
+  "widths": [
+   640,
+   1280,
+   1920,
+   2560
+  ]
+ },
+ "local:clara-kevin-22": {
+  "base": "clara-kevin-22",
+  "w": 1708,
+  "h": 2560,
+  "widths": [
+   640,
+   1280,
+   1708
+  ]
+ },
+ "local:clara-kevin-23": {
+  "base": "clara-kevin-23",
+  "w": 1708,
+  "h": 2560,
+  "widths": [
+   640,
+   1280,
+   1708
+  ]
+ },
+ "local:clara-kevin-24": {
+  "base": "clara-kevin-24",
+  "w": 2560,
+  "h": 1708,
+  "widths": [
+   640,
+   1280,
+   1920,
+   2560
+  ]
+ },
+ "local:clara-kevin-25": {
+  "base": "clara-kevin-25",
+  "w": 2560,
+  "h": 1707,
+  "widths": [
+   640,
+   1280,
+   1920,
+   2560
+  ]
+ },
+ "local:clara-kevin-26": {
+  "base": "clara-kevin-26",
+  "w": 1708,
+  "h": 2560,
+  "widths": [
+   640,
+   1280,
+   1708
+  ]
+ },
+ "local:clara-kevin-27": {
+  "base": "clara-kevin-27",
+  "w": 2560,
+  "h": 1707,
+  "widths": [
+   640,
+   1280,
+   1920,
+   2560
+  ]
+ },
+ "local:clara-kevin-28": {
+  "base": "clara-kevin-28",
+  "w": 1708,
+  "h": 2560,
+  "widths": [
+   640,
+   1280,
+   1708
+  ]
+ },
+ "local:clara-kevin-29": {
+  "base": "clara-kevin-29",
+  "w": 1708,
+  "h": 2560,
+  "widths": [
+   640,
+   1280,
+   1708
+  ]
+ },
+ "local:clara-kevin-30": {
+  "base": "clara-kevin-30",
+  "w": 1707,
+  "h": 2560,
+  "widths": [
+   640,
+   1280,
+   1707
+  ]
  }
 }

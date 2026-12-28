@@ -6,7 +6,7 @@ const r = (k: keyof typeof ROUTES, l: Lang) => ROUTES[k][l];
 type G = keyof typeof galleries;
 
 type Couple = {
-  key: 'galina' | 'boryslava' | 'alla' | 'ekaterina' | 'maria' | 'jasmine' | 'veronica';
+  key: 'galina' | 'boryslava' | 'alla' | 'clara' | 'ekaterina' | 'maria' | 'jasmine' | 'veronica';
   cover: string;
   position?: string;
   name: T;
@@ -93,6 +93,25 @@ const couples: Couple[] = [
       fr: { title: 'Mariage d’Alla et Kirill | Agence Chance', description: 'Le mariage d’Alla et Kirill : trois jours de célébration intimiste dans un château en France, avec des proches venus d’Amsterdam et de toute l’Europe.' },
       en: { title: 'Alla and Kirill’s wedding | Agence Chance', description: 'Alla and Kirill’s Russian destination wedding: three days of intimate château celebration in France with guests from Amsterdam and across Europe.' },
       ru: { title: 'Свадьба Аллы и Кирилла | Agence Chance', description: 'Свадьба Аллы и Кирилла: три дня камерного праздника во французском замке с друзьями и близкими из Амстердама и со всей Европы.' },
+    },
+  },
+  {
+    key: 'clara',
+    cover: 'clara-kevin-cover',
+    position: '57% 25%',
+    name: { fr: 'Clara & Kevin', en: 'Clara & Kevin', ru: 'Клара и Кевин' },
+    place: { fr: 'Elopement en France', en: 'French elopement', ru: 'Elopement во Франции' },
+    heroLine: { fr: 'Elopement en France', en: 'French elopement', ru: 'Elopement во Франции' },
+    story: {
+      fr: ['Un mariage intimiste au château, inspiré par l’élégance et les traditions des célébrations à la française.'],
+      en: ['An intimate château wedding, inspired by the elegance and traditions of French celebrations.'],
+      ru: ['Камерная свадьба в замке, вдохновлённая элегантностью и традициями французских торжеств.'],
+    },
+    credit: { fr: 'Photos : Xenchik Wed', en: 'Photos: Xenchik Wed', ru: 'Фото: Xenchik Wed' },
+    meta: {
+      fr: { title: 'Mariage de Clara et Kevin | Agence Chance', description: 'L’elopement de Clara et Kevin : un mariage intimiste dans un château en France, inspiré par l’élégance et les traditions des célébrations à la française.' },
+      en: { title: 'Clara and Kevin’s wedding | Agence Chance', description: 'Clara and Kevin’s French elopement: an intimate château wedding inspired by the elegance and traditions of French celebrations.' },
+      ru: { title: 'Свадьба Клары и Кевина | Agence Chance', description: 'Elopement Клары и Кевина: камерная свадьба во французском замке, вдохновлённая элегантностью и традициями французских торжеств.' },
     },
   },
   {
