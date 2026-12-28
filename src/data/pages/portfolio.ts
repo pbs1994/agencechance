@@ -41,6 +41,7 @@ const couples: Couple[] = [
         'Особая концепция декора, объединившая две культуры в одном гармоничном празднике.',
       ],
     },
+    credit: { fr: 'Photos : Thomas Kuchel', en: 'Photos: Thomas Kuchel', ru: 'Фото: Thomas Kuchel' },
     meta: {
       fr: { title: 'Mariage de Galina et Léo | Agence Chance', description: 'Le mariage franco-russe de Galina et Léo : une célébration au château où les motifs bleu et blanc de Gjel rencontrent le patrimoine alsacien.' },
       en: { title: 'Galina and Léo’s wedding | Agence Chance', description: 'Galina and Léo’s Franco-Russian wedding: a château celebration where blue-and-white Gzhel motifs meet French Alsatian heritage.' },
