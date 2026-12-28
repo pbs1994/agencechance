@@ -3190,5 +3190,191 @@
    1920,
    2560
   ]
+ },
+ "local:boryslava-benjamin-cover": {
+  "base": "boryslava-benjamin-cover",
+  "w": 1536,
+  "h": 1024,
+  "widths": [
+   640,
+   1280,
+   1536
+  ]
+ },
+ "local:boryslava-benjamin-01": {
+  "base": "boryslava-benjamin-01",
+  "w": 2560,
+  "h": 4409,
+  "widths": [
+   640,
+   1280,
+   1920,
+   2560
+  ]
+ },
+ "local:boryslava-benjamin-02": {
+  "base": "boryslava-benjamin-02",
+  "w": 2560,
+  "h": 3356,
+  "widths": [
+   640,
+   1280,
+   1920,
+   2560
+  ]
+ },
+ "local:boryslava-benjamin-03": {
+  "base": "boryslava-benjamin-03",
+  "w": 2560,
+  "h": 3840,
+  "widths": [
+   640,
+   1280,
+   1920,
+   2560
+  ]
+ },
+ "local:boryslava-benjamin-04": {
+  "base": "boryslava-benjamin-04",
+  "w": 2560,
+  "h": 2057,
+  "widths": [
+   640,
+   1280,
+   1920,
+   2560
+  ]
+ },
+ "local:boryslava-benjamin-05": {
+  "base": "boryslava-benjamin-05",
+  "w": 2560,
+  "h": 3838,
+  "widths": [
+   640,
+   1280,
+   1920,
+   2560
+  ]
+ },
+ "local:boryslava-benjamin-06": {
+  "base": "boryslava-benjamin-06",
+  "w": 2560,
+  "h": 3840,
+  "widths": [
+   640,
+   1280,
+   1920,
+   2560
+  ]
+ },
+ "local:boryslava-benjamin-07": {
+  "base": "boryslava-benjamin-07",
+  "w": 2560,
+  "h": 3838,
+  "widths": [
+   640,
+   1280,
+   1920,
+   2560
+  ]
+ },
+ "local:boryslava-benjamin-08": {
+  "base": "boryslava-benjamin-08",
+  "w": 2560,
+  "h": 3838,
+  "widths": [
+   640,
+   1280,
+   1920,
+   2560
+  ]
+ },
+ "local:boryslava-benjamin-09": {
+  "base": "boryslava-benjamin-09",
+  "w": 2560,
+  "h": 3838,
+  "widths": [
+   640,
+   1280,
+   1920,
+   2560
+  ]
+ },
+ "local:boryslava-benjamin-10": {
+  "base": "boryslava-benjamin-10",
+  "w": 2560,
+  "h": 3838,
+  "widths": [
+   640,
+   1280,
+   1920,
+   2560
+  ]
+ },
+ "local:boryslava-benjamin-11": {
+  "base": "boryslava-benjamin-11",
+  "w": 2560,
+  "h": 3838,
+  "widths": [
+   640,
+   1280,
+   1920,
+   2560
+  ]
+ },
+ "local:boryslava-benjamin-12": {
+  "base": "boryslava-benjamin-12",
+  "w": 2560,
+  "h": 3838,
+  "widths": [
+   640,
+   1280,
+   1920,
+   2560
+  ]
+ },
+ "local:boryslava-benjamin-13": {
+  "base": "boryslava-benjamin-13",
+  "w": 2560,
+  "h": 3838,
+  "widths": [
+   640,
+   1280,
+   1920,
+   2560
+  ]
+ },
+ "local:boryslava-benjamin-14": {
+  "base": "boryslava-benjamin-14",
+  "w": 2560,
+  "h": 3838,
+  "widths": [
+   640,
+   1280,
+   1920,
+   2560
+  ]
+ },
+ "local:boryslava-benjamin-15": {
+  "base": "boryslava-benjamin-15",
+  "w": 2560,
+  "h": 3838,
+  "widths": [
+   640,
+   1280,
+   1920,
+   2560
+  ]
+ },
+ "local:boryslava-benjamin-16": {
+  "base": "boryslava-benjamin-16",
+  "w": 2560,
+  "h": 2439,
+  "widths": [
+   640,
+   1280,
+   1920,
+   2560
+  ]
  }
 }

@@ -171,6 +171,7 @@ export const home = {
         weddingsTitle: 'Nos <em>mariages</em>',
         weddings: [
           ['Galina & Léo', 'Mariage franco-russe', r('galina', l), 'galina-leo-cover'],
+          ['Boryslava & Benjamin', 'Mariage germano-ukrainien', r('boryslava', l), 'boryslava-benjamin-cover'],
           ['Ekaterina & Christoph', 'Château · 8 pays', r('ekaterina', l), 'ekaterina-christoph-cover'],
           ['Maria & André', 'Château de Bonnemare', r('maria', l), '202601-9p4a9802-resized'],
           ['Jasmine & Ramil', 'Paris · Années folles', r('jasmine', l), '202510-1h2a5475'],
@@ -232,6 +233,7 @@ export const home = {
         weddingsTitle: 'Our <em>weddings</em>',
         weddings: [
           ['Galina & Léo', 'Franco-Russian wedding', r('galina', l), 'galina-leo-cover'],
+          ['Boryslava & Benjamin', 'German-Ukrainian wedding', r('boryslava', l), 'boryslava-benjamin-cover'],
           ['Ekaterina & Christoph', 'Château · 8 countries', r('ekaterina', l), 'ekaterina-christoph-cover'],
           ['Maria & André', 'Château de Bonnemare', r('maria', l), '202601-9p4a9802-resized'],
           ['Jasmine & Ramil', 'Paris · Roaring Twenties', r('jasmine', l), '202510-1h2a5475'],
@@ -293,6 +295,7 @@ export const home = {
         weddingsTitle: 'Наши <em>свадьбы</em>',
         weddings: [
           ['Галина и Лео', 'Франко-русская свадьба', r('galina', l), 'galina-leo-cover'],
+          ['Борислава и Бенджамин', 'Немецко-украинская свадьба', r('boryslava', l), 'boryslava-benjamin-cover'],
           ['Екатерина и Кристоф', 'Замок · 8 стран', r('ekaterina', l), 'ekaterina-christoph-cover'],
           ['Мария и Андрэ', 'Château de Bonnemare', r('maria', l), '202601-9p4a9802-resized'],
           ['Жасмин и Рамиль', 'Париж · «Ревущие двадцатые»', r('jasmine', l), '202510-1h2a5475'],

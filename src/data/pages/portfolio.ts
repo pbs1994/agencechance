@@ -6,7 +6,7 @@ const r = (k: keyof typeof ROUTES, l: Lang) => ROUTES[k][l];
 type G = keyof typeof galleries;
 
 type Couple = {
-  key: 'galina' | 'ekaterina' | 'maria' | 'jasmine' | 'veronica';
+  key: 'galina' | 'boryslava' | 'ekaterina' | 'maria' | 'jasmine' | 'veronica';
   cover: string;
   position?: string;
   name: T;
@@ -46,6 +46,34 @@ const couples: Couple[] = [
       fr: { title: 'Mariage de Galina et Léo | Agence Chance', description: 'Le mariage franco-russe de Galina et Léo : une célébration au château où les motifs bleu et blanc de Gjel rencontrent le patrimoine alsacien.' },
       en: { title: 'Galina and Léo’s wedding | Agence Chance', description: 'Galina and Léo’s Franco-Russian wedding: a château celebration where blue-and-white Gzhel motifs meet French Alsatian heritage.' },
       ru: { title: 'Свадьба Галины и Лео | Agence Chance', description: 'Франко-русская свадьба Галины и Лео: праздник в замке, где сине-белые узоры гжели встретились с наследием Эльзаса.' },
+    },
+  },
+  {
+    key: 'boryslava',
+    cover: 'boryslava-benjamin-cover',
+    position: '52% 40%',
+    name: { fr: 'Boryslava & Benjamin', en: 'Boryslava & Benjamin', ru: 'Борислава и Бенджамин' },
+    place: { fr: 'Mariage germano-ukrainien', en: 'German-Ukrainian wedding', ru: 'Немецко-украинская свадьба' },
+    heroLine: { fr: 'Mariage germano-ukrainien', en: 'German-Ukrainian wedding', ru: 'Немецко-украинская свадьба' },
+    story: {
+      fr: [
+        'Un destination wedding intimiste à Paris, à bord d’un yacht privé.',
+        'Organisée en un mois seulement, la célébration a été portée par une seule et même équipe : Agence Chance a assuré l’organisation complète, la direction artistique et la production de l’événement.',
+      ],
+      en: [
+        'An intimate destination wedding in Paris aboard a private yacht.',
+        'Organised in just one month, the celebration was delivered through a seamless, one-team approach, with Agence Chance overseeing the full planning, art direction and event production.',
+      ],
+      ru: [
+        'Камерная destination wedding в Париже на борту частной яхты.',
+        'Праздник подготовили всего за месяц силами одной слаженной команды: Agence Chance взяла на себя всю организацию, арт-дирекшн и продакшн события.',
+      ],
+    },
+    credit: { fr: 'Photos : Natalia Bogdanovska', en: 'Photos: Natalia Bogdanovska', ru: 'Фото: Natalia Bogdanovska' },
+    meta: {
+      fr: { title: 'Mariage de Boryslava et Benjamin | Agence Chance', description: 'Le mariage germano-ukrainien de Boryslava et Benjamin : un destination wedding intimiste à Paris, sur un yacht privé, organisé en un mois.' },
+      en: { title: 'Boryslava and Benjamin’s wedding | Agence Chance', description: 'Boryslava and Benjamin’s German-Ukrainian wedding: an intimate destination wedding in Paris aboard a private yacht, organised in just one month.' },
+      ru: { title: 'Свадьба Бориславы и Бенджамина | Agence Chance', description: 'Немецко-украинская свадьба Бориславы и Бенджамина: камерный праздник в Париже на борту частной яхты, организованный всего за месяц.' },
     },
   },
   {

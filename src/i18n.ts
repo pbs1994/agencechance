@@ -41,6 +41,7 @@ export const ROUTES = {
   francoRussian: { fr: '/fr/mariage-franco-russe/', en: '/en/franco-russian-wedding/', ru: '/ru/franco-russian-wedding/' },
   portfolio: { fr: '/fr/portfolio/', en: '/en/portfolio/', ru: '/ru/portfolio/' },
   galina: { fr: '/fr/portfolio/galina-et-leo/', en: '/en/portfolio/galina-and-leo/', ru: '/ru/portfolio/galina-and-leo/' },
+  boryslava: { fr: '/fr/portfolio/boryslava-et-benjamin/', en: '/en/portfolio/boryslava-and-benjamin/', ru: '/ru/portfolio/boryslava-and-benjamin/' },
   ekaterina: { fr: '/fr/portfolio/ekaterina-et-christoph/', en: '/en/portfolio/ekaterina-and-christoph/', ru: '/ru/portfolio/ekaterina-and-christoph/' },
   maria: { fr: '/fr/maria-et-andre/', en: '/en/maria-and-andre/', ru: '/ru/maria-and-andre/' },
   jasmine: { fr: '/fr/jasmine-ramil/', en: '/en/jasmine-ramil/', ru: '/ru/jasmine-ramil/' },
