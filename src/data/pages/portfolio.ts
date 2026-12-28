@@ -127,6 +127,9 @@ export const portfolio = {
   ],
 } satisfies Omit<PageData, 'meta'> as unknown as PageData;
 
+// Same hero as the home, About and venue pages: small brand line, couple's names centred
+const heroTitle = (name: string) => `<span class="hero__brand">Agence Chance</span> <span class="hero__line">${name}</span>`;
+
 export const couplePages = Object.fromEntries(
   couples.map((c, i) => {
     const g = galleries[c.key as G];
@@ -135,12 +138,13 @@ export const couplePages = Object.fromEntries(
       hero: {
         image: c.cover,
         position: c.position,
-        fr: { eyebrow: c.place.fr, title: c.name.fr },
-        en: { eyebrow: c.place.en, title: c.name.en },
-        ru: { eyebrow: c.place.ru, title: c.name.ru },
+        align: 'center',
+        fr: { title: heroTitle(c.name.fr) },
+        en: { title: heroTitle(c.name.en) },
+        ru: { title: heroTitle(c.name.ru) },
       },
       blocks: (l: Lang): Block[] => [
-        { t: 'intro', text: c.story[l].join(' ') },
+        { t: 'intro', eyebrow: c.place[l], text: c.story[l].join(' ') },
         ...(g.videos.length ? [{ t: 'video', youtube: g.videos[0], title: common[l].film, credit: c.credit[l] } as Block] : []),
         { t: 'gallery', eyebrow: common[l].gallery, images: g.gallery, alt: c.name[l], credit: g.videos.length ? undefined : c.credit[l] },
         {
