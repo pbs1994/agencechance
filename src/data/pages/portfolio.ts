@@ -5,10 +5,12 @@ import galleries from '../galleries.json';
 const r = (k: keyof typeof ROUTES, l: Lang) => ROUTES[k][l];
 type G = keyof typeof galleries;
 
-const couples: { key: 'ekaterina' | 'maria' | 'jasmine' | 'veronica'; cover: string; name: T; place: T; story: T<string[]>; credit: T }[] = [
+const couples: { key: 'ekaterina' | 'maria' | 'jasmine' | 'veronica'; cover: string; position?: string; name: T; place: T; story: T<string[]>; credit: T }[] = [
   {
     key: 'ekaterina',
-    cover: '202605-1h2a5344-resized',
+    cover: 'ekaterina-christoph-cover',
+    // the couple sits right of centre: keep them in frame on phones
+    position: '70% 35%',
     name: { fr: 'Ekaterina & Christoph', en: 'Ekaterina & Christoph', ru: 'Екатерина и Кристоф' },
     place: { fr: 'Château aux portes de Paris · 8 pays', en: 'Château near Paris · 8 countries', ru: 'Шато под Парижем · 8 стран' },
     story: {
@@ -132,6 +134,7 @@ export const couplePages = Object.fromEntries(
     const page = {
       hero: {
         image: c.cover,
+        position: c.position,
         fr: { eyebrow: c.place.fr, title: c.name.fr },
         en: { eyebrow: c.place.en, title: c.name.en },
         ru: { eyebrow: c.place.ru, title: c.name.ru },

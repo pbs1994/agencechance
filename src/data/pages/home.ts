@@ -170,7 +170,7 @@ export const home = {
         weddingsEyebrow: 'Portfolio',
         weddingsTitle: 'Nos <em>mariages</em>',
         weddings: [
-          ['Ekaterina & Christoph', 'Château · 8 pays', r('ekaterina', l), '202605-1h2a5344-resized'],
+          ['Ekaterina & Christoph', 'Château · 8 pays', r('ekaterina', l), 'ekaterina-christoph-cover'],
           ['Maria & André', 'Château de Bonnemare', r('maria', l), '202601-9p4a9802-resized'],
           ['Jasmine & Ramil', 'Paris · Années folles', r('jasmine', l), '202510-1h2a5475'],
           ['Veronika & Mohamed', 'Normandie', r('veronica', l), '202510-verhnyaya-2-1'],
@@ -230,7 +230,7 @@ export const home = {
         weddingsEyebrow: 'Portfolio',
         weddingsTitle: 'Our <em>weddings</em>',
         weddings: [
-          ['Ekaterina & Christoph', 'Château · 8 countries', r('ekaterina', l), '202605-1h2a5344-resized'],
+          ['Ekaterina & Christoph', 'Château · 8 countries', r('ekaterina', l), 'ekaterina-christoph-cover'],
           ['Maria & André', 'Château de Bonnemare', r('maria', l), '202601-9p4a9802-resized'],
           ['Jasmine & Ramil', 'Paris · Roaring Twenties', r('jasmine', l), '202510-1h2a5475'],
           ['Veronika & Mohamed', 'Normandy', r('veronica', l), '202510-verhnyaya-2-1'],
@@ -290,7 +290,7 @@ export const home = {
         weddingsEyebrow: 'Портфолио',
         weddingsTitle: 'Наши <em>свадьбы</em>',
         weddings: [
-          ['Екатерина и Кристоф', 'Замок · 8 стран', r('ekaterina', l), '202605-1h2a5344-resized'],
+          ['Екатерина и Кристоф', 'Замок · 8 стран', r('ekaterina', l), 'ekaterina-christoph-cover'],
           ['Мария и Андрэ', 'Château de Bonnemare', r('maria', l), '202601-9p4a9802-resized'],
           ['Жасмин и Рамиль', 'Париж · «Ревущие двадцатые»', r('jasmine', l), '202510-1h2a5475'],
           ['Вероника и Мухамед', 'Нормандия', r('veronica', l), '202510-verhnyaya-2-1'],

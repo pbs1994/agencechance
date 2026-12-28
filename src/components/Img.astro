@@ -8,8 +8,9 @@ interface Props {
   class?: string;
   position?: string;
 }
-const { base, alt = '', sizes = '100vw', eager = false, class: cls, position } = Astro.props;
+const { base, alt = '', sizes = '100vw', eager = false, class: cls } = Astro.props;
 const m = getMedia(base);
+const position = Astro.props.position ?? m.focus;
 const h = Math.round((m.h / m.w) * Math.min(m.w, 1920));
 ---
 <img

@@ -1,6 +1,6 @@
 import media from '../data/media.json';
 
-type Entry = { base: string; w: number; h: number; widths: number[] };
+type Entry = { base: string; w: number; h: number; widths: number[]; /** default object-position when the photo is cropped */ focus?: string };
 const byBase = new Map<string, Entry>();
 for (const e of Object.values(media as Record<string, Entry>)) byBase.set(e.base, e);
 

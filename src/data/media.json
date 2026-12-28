@@ -2990,5 +2990,17 @@
    640,
    800
   ]
+ },
+ "local:ekaterina-christoph-cover": {
+  "base": "ekaterina-christoph-cover",
+  "focus": "85% 50%",
+  "w": 2560,
+  "h": 1707,
+  "widths": [
+   640,
+   1280,
+   1920,
+   2560
+  ]
  }
 }
