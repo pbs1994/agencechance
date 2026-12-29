@@ -153,12 +153,13 @@ const schema =
         {post.data.cover && <div class="post-hero__media"><Img base={post.data.cover} eager alt="" /></div>}
         <div class="post-hero__veil"></div>
         <div class="wrap wrap--text post-hero__text">
-          <p class="eyebrow eyebrow--rule"><a href={ROUTES.blog[lang]}>{t.title}</a> · {fmtDate(post.data.date)} · {minutes} {t.minutes}</p>
+          <p class="eyebrow eyebrow--rule"><a href={ROUTES.blog[lang]}>{t.title}</a></p>
           <h1 class="h1">{post.data.title}</h1>
         </div>
       </header>
       <div class="section">
         <div class="wrap wrap--text">
+          <p class="post-date">{fmtDate(post.data.date)} · {minutes} {t.minutes}</p>
           <p class="lede post-lede">{post.data.description}</p>
           <div class="prose"><Content /></div>
           {post.data.updated && post.data.updated !== post.data.date && <p class="muted small post-updated">{t.updated} {fmtDate(post.data.updated)}</p>}
@@ -213,6 +214,7 @@ const schema =
   .post-hero .eyebrow { color: rgba(255,255,255,.85); }
   .post-hero .h1 { font-size: clamp(2.2rem, 4.6vw, 4rem); }
   .post-lede { margin-bottom: 3rem; padding-bottom: 3rem; border-bottom: 1px solid var(--hairline); }
+  .post-date { margin-bottom: 1.6rem; font-size: 0.7rem; letter-spacing: 0.22em; text-transform: uppercase; color: var(--stone); }
   .post-updated { margin-top: 3rem; }
   .post-author { display: flex; gap: 1.6rem; align-items: flex-start; margin-top: 4rem; padding: 2.4rem; background: var(--ivory); }
   .post-author img { width: 80px; height: 80px; object-fit: cover; border-radius: 50%; flex: none; }
