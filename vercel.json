@@ -253,6 +253,11 @@
       "permanent": true
     },
     {
+      "source": "/en/services",
+      "destination": "/en/full-wedding-planning/",
+      "permanent": true
+    },
+    {
       "source": "/en/webinar",
       "destination": "/en/",
       "permanent": true
@@ -463,6 +468,11 @@
       "permanent": true
     },
     {
+      "source": "/fr/services",
+      "destination": "/fr/organisation-complete-dun-mariage/",
+      "permanent": true
+    },
+    {
       "source": "/fr/webinaire",
       "destination": "/fr/",
       "permanent": true
@@ -638,6 +648,11 @@
       "permanent": true
     },
     {
+      "source": "/ru/services",
+      "destination": "/ru/full-wedding-planning/",
+      "permanent": true
+    },
+    {
       "source": "/ru/webinar",
       "destination": "/ru/",
       "permanent": true
@@ -649,7 +664,7 @@
     },
     {
       "source": "/services",
-      "destination": "/ru/services/",
+      "destination": "/ru/full-wedding-planning/",
       "permanent": true
     },
     {

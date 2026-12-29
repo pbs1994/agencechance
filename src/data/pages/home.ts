@@ -142,7 +142,7 @@ export const home = {
         services: [
           ['Organisation clé en main', 'Vous nous confiez votre histoire, nous orchestrons tout : concept, lieu, prestataires, jour J.', r('planning', l), '202510-polnoe-soprovozhdenie-1'],
           ['Maître de cérémonie & coordination', 'Vous organisez, nous conduisons la soirée en trois langues et tenons le timing du jour J.', r('host', l), '202601-cmi-7241'],
-          ['Moments parisiens', 'Demande en mariage, mariage à deux, anniversaire : des formats intimes au cœur de Paris.', r('services', l) + '#paris', '202510-dm9a6853'],
+          ['Moments parisiens', 'Demande en mariage, mariage à deux, anniversaire : des formats intimes au cœur de Paris.', r('forTwo', l), '202510-dm9a6853'],
         ],
         more: 'En savoir plus',
         quote: 'Les différences culturelles ne sont pas une contrainte, mais une <em>véritable richesse</em>.',
@@ -207,7 +207,7 @@ export const home = {
         services: [
           ['Full wedding planning', 'You tell us your story, we orchestrate everything: concept, venue, vendors, the day itself.', r('planning', l), '202510-polnoe-soprovozhdenie-1'],
           ['Wedding host & coordination', 'You plan, we lead the evening in three languages and keep the day on time.', r('host', l), '202601-cmi-7241'],
-          ['Parisian moments', 'Proposal, wedding for two, anniversary: intimate formats in the heart of Paris.', r('services', l) + '#paris', '202510-dm9a6853'],
+          ['Parisian moments', 'Proposal, wedding for two, anniversary: intimate formats in the heart of Paris.', r('forTwo', l), '202510-dm9a6853'],
         ],
         more: 'Learn more',
         quote: 'Cultural differences are not a constraint, but a <em>true richness</em>.',
@@ -272,7 +272,7 @@ export const home = {
         services: [
           ['Свадьба под ключ', 'Вы рассказываете свою историю — мы берём на себя всё: концепцию, площадку, подрядчиков, день свадьбы.', r('planning', l), '202510-polnoe-soprovozhdenie-1'],
           ['Ведущий и координация', 'Вы готовите свадьбу сами, а мы ведём вечер на трёх языках и держим тайминг дня.', r('host', l), '202601-cmi-7241'],
-          ['Парижские моменты', 'Предложение руки и сердца, свадьба для двоих, годовщина — камерные форматы в сердце Парижа.', r('services', l) + '#paris', '202510-dm9a6853'],
+          ['Парижские моменты', 'Предложение руки и сердца, свадьба для двоих, годовщина — камерные форматы в сердце Парижа.', r('forTwo', l), '202510-dm9a6853'],
         ],
         more: 'Подробнее',
         quote: 'Культурные различия — не препятствие, а <em>настоящее богатство</em>.',

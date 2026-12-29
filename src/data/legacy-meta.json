@@ -27,20 +27,6 @@
    "description": "Татьяна Шанс, основательница Agence Chance: 23 года во Франции, 14 лет в организации мероприятий. Свадьбы для международных и франко-русских пар."
   }
  },
- "services": {
-  "fr": {
-   "title": "Tarifs et services | Agence Chance",
-   "description": "Organisation complète de mariage, coordination du jour J, maître de cérémonie trilingue et moments à deux à Paris : découvrez nos services et nos tarifs."
-  },
-  "en": {
-   "title": "Wedding services and prices | Agence Chance",
-   "description": "Full wedding planning, day-of coordination, a trilingual wedding host and romantic moments in Paris: discover our services and prices."
-  },
-  "ru": {
-   "title": "Тарифы и свадебные услуги во Франции | Agence Chance",
-   "description": "Свадьба под ключ, координация дня, ведущая на трёх языках и романтические форматы в Париже: наши услуги и цены."
-  }
- },
  "planning": {
   "fr": {
    "title": "Organisation de mariage clé en main | Agence Chance",

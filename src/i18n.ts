@@ -12,7 +12,6 @@ export const HTML_LANG: T = { fr: 'fr-FR', en: 'en-US', ru: 'ru-RU' };
 export const ROUTES = {
   home: { fr: '/fr/', en: '/en/', ru: '/ru/' },
   about: { fr: '/fr/a-propos-de-nous/', en: '/en/about-us/', ru: '/ru/about-us/' },
-  services: { fr: '/fr/services/', en: '/en/services/', ru: '/ru/services/' },
   planning: { fr: '/fr/organisation-complete-dun-mariage/', en: '/en/full-wedding-planning/', ru: '/ru/full-wedding-planning/' },
   coordination: { fr: '/fr/organisation-de-mariages/', en: '/en/wedding-coordination/', ru: '/ru/wedding-coordination/' },
   host: { fr: '/fr/animateur-de-mariage/', en: '/en/wedding-host/', ru: '/ru/wedding-host/' },

@@ -12,9 +12,9 @@ const cols = {
   ru: { agency: 'Агентство', services: 'Услуги', contact: 'Контакты' },
 }[lang];
 const svc = {
-  fr: [['planning', 'Organisation clé en main'], ['host', 'Maître de cérémonie'], ['coordination', 'Coordination du jour J'], ['vendors', 'Prestataires'], ['forTwo', 'Mariage à deux']],
-  en: [['planning', 'Full planning'], ['host', 'Wedding host'], ['coordination', 'Day-of coordination'], ['vendors', 'Vendors'], ['forTwo', 'Wedding for two']],
-  ru: [['planning', 'Свадьба под ключ'], ['host', 'Ведущий'], ['coordination', 'Координация'], ['vendors', 'Подрядчики'], ['forTwo', 'Свадьба для двоих']],
+  fr: [['planning', 'Organisation clé en main'], ['host', 'Maître de cérémonie'], ['coordination', 'Coordination du jour J'], ['vendors', 'Prestataires'], ['forTwo', 'Mariage à deux'], ['proposal', 'Demande en mariage'], ['weekend', 'Week-end à Paris'], ['anniversary', 'Anniversaire de mariage']],
+  en: [['planning', 'Full planning'], ['host', 'Wedding host'], ['coordination', 'Day-of coordination'], ['vendors', 'Vendors'], ['forTwo', 'Wedding for two'], ['proposal', 'Proposal in Paris'], ['weekend', 'Weekend in Paris'], ['anniversary', 'Wedding anniversary']],
+  ru: [['planning', 'Свадьба под ключ'], ['host', 'Ведущий'], ['coordination', 'Координация'], ['vendors', 'Подрядчики'], ['forTwo', 'Свадьба для двоих'], ['proposal', 'Предложение в Париже'], ['weekend', 'Уикенд в Париже'], ['anniversary', 'Годовщина свадьбы']],
 }[lang] as [keyof typeof ROUTES, string][];
 ---
 <footer class="ftr">
