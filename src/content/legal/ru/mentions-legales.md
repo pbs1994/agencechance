@@ -1,56 +1,55 @@
 ---
 key: "mentions-legales"
-title: "Mentions Légales"
-metaTitle: "Mentions Légales"
-description: "Conformément aux dispositions des articles 6-III et 19 de la Loi n° 2004-575 du 21 juin 2004 pour la Confiance dans l’économie numérique, dite L.C.E.N., nous"
+title: "Правовая информация"
+metaTitle: "Правовая информация"
+description: "Правовая информация о сайте agencechance.com."
 legacyUrl: "/ru/mentions-legales/"
 ---
 
-*Юридический текст приводится на языке оригинала — французском.*
+*Перевод приводится для удобства. Юридическую силу имеет французская версия.*
 
+В соответствии со статьями 6-III и 19 французского закона № 2004-575 от 21 июня 2004 года о доверии в цифровой экономике (L.C.E.N.) доводим до сведения пользователей и посетителей сайта agencechance.com следующую информацию:
 
-Conformément aux dispositions des articles 6-III et 19 de la Loi n° 2004-575 du 21 juin 2004 pour la Confiance dans l’économie numérique, dite L.C.E.N., nous portons à la connaissance des utilisateurs et visiteurs du site agencechance.com les informations suivantes :
+## 1\. Юридическая информация
 
-## 1\. Informations légales :
+Организационно-правовая форма владельца: SAS (упрощённое акционерное общество)  
+Владелец: AGENCE CHANCE  
+Почтовый адрес владельца: 231 rue Saint Honoré, 75001 Paris, France  
+Создатель сайта: Denis Tulumbasov  
+Ответственный за публикацию: AGENCE CHANCE  
+Связаться с ответственным за публикацию: agence.chance.france@gmail.com  
+Ответственный за публикацию — физическое лицо  
+Веб-дизайнер: Denis Tulumbasov  
+Связаться с веб-дизайнером: tulumbasov.denis00@mail.ru  
+Хостинг сайта: OVH SAS, 2 rue Kellermann, 59100 Roubaix, France — www.ovhcloud.com
 
-Statut du propriétaire : SAS Société par actions simplifiée  
-Le Propriétaire est : AGENCE CHANCE  
-Adresse postale du propriétaire : 231 rue Saint Honoré 75001 Paris, France  
-Le Créateur du site est : Denis Tulumbasov.  
-Le Responsable de la publication est : AGENCE CHANCE  
-Contacter le responsable de la publication : agence.chance.france@gmail.com  
-Le responsable de la publication est une personne physique  
-Le Web Designer est : Denis Tulumbasov.  
-Contacter le Web Designer : tulumbasov.denis00@mail.ru.  
-L’hébergeur du site est : OVH SAS, 2 rue Kellermann, 59100 Roubaix, France — www.ovhcloud.com
+## 2\. Общие положения
 
-## 2\. Présentation et principe :
+Пользователем далее называется любой посетитель интернета, который заходит на сайт agencechance.com и пользуется им.  
+Сайт agencechance.com предоставляет пользователям ряд услуг в их текущем виде. Пользователи обязаны соблюдать вежливость и действовать добросовестно по отношению как к другим пользователям, так и к веб-дизайнеру сайта. Сайт agencechance.com регулярно обновляется AGENCE CHANCE.  
+AGENCE CHANCE стремится публиковать на сайте как можно более точную информацию (с оговоркой о возможных изменениях с момента публикации), но не может гарантировать её точность, полноту и актуальность, независимо от того, исходит ли она от самой компании или от партнёров. Поэтому пользователь признаёт, что использует эту информацию (ознакомительную, неисчерпывающую и подверженную изменениям) исключительно под свою ответственность.
 
-Est désigné ci-après : Utilisateur, tout internaute se connectant et utilisant le site susnommé : agencechance.com  
-Le site agencechance.com regroupe un ensemble de services, dans l’état, mis à la disposition des utilisateurs. Il est ici précisé que ces derniers doivent rester courtois et faire preuve de bonne foi tant envers les autres utilisateurs qu’envers le Web Designer du site agencechance.com. Le site agencechance.com est mis à jour régulièrement par AGENCE CHANCE.  
-AGENCE CHANCE s’efforce de fournir sur le site agencechance.com des informations les plus précises possibles (sous réserve de modifications apportées depuis leur mise en ligne), mais ne saurait garantir l’exactitude, la complétude et l’actualité des informations diffusées sur son site, qu’elles soient de son fait ou du fait des tiers partenaires qui lui fournissent ces informations. En conséquence, l’utilisateur reconnaît utiliser ces informations données (à titre indicatif, non exhaustives et susceptibles d’évoluer) sous sa responsabilité exclusive.
+## 3\. Доступность сайта
 
-## 3\. Accessibilité :
+Сайт agencechance.com, как правило, доступен пользователям круглосуточно и без выходных, за исключением плановых и внеплановых перерывов на обслуживание или форс-мажорных обстоятельств. Если сайт недоступен, AGENCE CHANCE обязуется сделать всё возможное, чтобы восстановить доступ, и постарается заранее сообщить пользователям дату и время работ. Поскольку agencechance.com обязуется лишь прилагать необходимые усилия, сайт не несёт ответственности за какой-либо ущерб, вызванный его недоступностью.
 
-Le site agencechance.com est par principe accessible aux utilisateurs 24/24h, 7/7j, sauf interruption, programmée ou non, pour les besoins de sa maintenance ou en cas de force majeure. En cas d’impossibilité d’accès au service, AGENCE CHANCE s’engage à faire son maximum afin de rétablir l’accès au service et s’efforcera alors de communiquer préalablement aux utilisateurs les dates et heures de l’intervention. N’étant soumis qu’à une obligation de moyen, agencechance.com ne saurait être tenu pour responsable de tout dommage, quelle qu’en soit la nature, résultant d’une indisponibilité du service.
+## 4\. Интеллектуальная собственность
 
-## 4\. Propriété intellectuelle :
+AGENCE CHANCE является исключительным владельцем всех прав интеллектуальной собственности или обладает правами использования всех элементов сайта: структуры, текстов, изображений, графики, логотипа, иконок, звуков, программного обеспечения и т. д.  
+Авторы фотографий: AGENCE CHANCE, @xenchik.wed, @mila.shoot, @katyaskvortsova, @neiman\_wedding, @alina.photoshooting\_paris, @brv.yana, @bogda\_news\_france  
+Любое полное или частичное воспроизведение сайта agencechance.com, показ, изменение, публикация, полная или частичная адаптация любого из его элементов любым способом запрещены без предварительного письменного разрешения AGENCE CHANCE, владельца сайта (e-mail: agence.chance.france@gmail.com). В противном случае такие действия считаются нарушением прав и преследуются в соответствии со статьями L.335-2 и последующими Кодекса интеллектуальной собственности Франции.
 
-AGENCE CHANCE est propriétaire exclusif de tous les droits de propriété intellectuelle ou détient les droits d’usage sur tous les éléments accessibles sur le site, tant sur la structure que sur les textes, images, graphismes, logo, icônes, sons, logiciels…  
-Les crédits photos proviennent de : AGENCE CHANCE, @xenchik.wed, @mila.shoot, @katyaskvortsova, @neiman\_wedding, @alina.photoshooting\_paris, @brv.yana, @bogda\_news\_france  
-Toute reproduction totale ou partielle du site agencechance.com, représentation, modification, publication, adaptation totale ou partielle de l’un quelconque de ces éléments, quel que soit le moyen ou le procédé utilisé, est interdite, sauf autorisation écrite préalable de AGENCE CHANCE, propriétaire du site à l’email : agence.chance.france@gmail.com, à défaut elle sera considérée comme constitutive d’une contrefaçon et passible de poursuite conformément aux dispositions des articles L.335-2 et suivants du Code de Propriété Intellectuelle.
+## 5\. Гиперссылки и cookies
 
-## 5\. Liens hypertextes et cookies :
+Сайт agencechance.com содержит ряд гиперссылок на другие сайты (партнёры, информация и т. д.), размещённых с разрешения AGENCE CHANCE. Однако AGENCE CHANCE не имеет возможности проверить всё содержание этих сайтов и не несёт ответственности за возможный незаконный контент.  
+Пользователь проинформирован, что при посещении сайта agencechance.com на его компьютер через браузер могут автоматически установиться один или несколько файлов cookie. Cookie — это блок данных, который не позволяет установить личность пользователя, но записывает информацию о его перемещении по сайту.  
+Настройки браузера позволяют узнать о наличии cookies и при желании отказаться от них способом, описанным на сайте [www.cnil.fr](https://www.cnil.fr). Пользователь может настроить браузер так, чтобы запретить установку cookies, но в этом случае некоторые услуги могут оказаться недоступны. Чтобы заблокировать cookies, введите в поисковой системе «блокировка cookies в IE или Firefox» и следуйте инструкциям для вашей версии.
 
-Le site agencechance.com contient un certain nombre de liens hypertextes vers d’autres sites (partenaires, informations …) mis en place avec l’autorisation de AGENCE CHANCE. Cependant, AGENCE CHANCE n’a pas la possibilité de vérifier l’ensemble du contenu des sites ainsi visités et décline donc toute responsabilité de ce fait quant aux risques éventuels de contenus illicites.  
-L’utilisateur est informé que lors de ses visites sur le site agencechance.com, un ou des cookies sont susceptibles de s’installer automatiquement sur son ordinateur par l’intermédiaire de son logiciel de navigation. Un cookie est un bloc de données qui ne permet pas d’identifier l’utilisateur, mais qui enregistre des informations relatives à la navigation de celui-ci sur le site.  
-Le paramétrage du logiciel de navigation permet d’informer de la présence de cookie et éventuellement, de la refuser de la manière décrite à l’adresse suivante : [www.cnil.fr](https://www.cnil.fr). L’utilisateur peut toutefois configurer le navigateur de son ordinateur pour refuser l’installation des cookies, sachant que le refus d’installation d’un cookie peut entraîner l’impossibilité d’accéder à certains services. Pour tout blocage des cookies, tapez dans votre moteur de recherche : « blocage des cookies sous IE ou Firefox » et suivez les instructions en fonction de votre version.
+## 6\. Защита прав граждан и управление персональными данными
 
-## 6\. Protection des biens et des personnes – gestion des données personnelles :
-
-En France, les données personnelles sont notamment protégées par la loi n° 78-87 du 6 janvier 1978, la loi n° 2004-801 du 6 août 2004, l’article L. 226-13 du Code pénal et la Directive Européenne du 24 octobre 1995.  
-Sur le site agencechance.com, AGENCE CHANCE ne collecte des informations personnelles (suivant l’article 4 loi n°78-17 du 06 janvier 1978) relatives à l’utilisateur que pour le besoin de certains services proposés par le site agencechance.com. L’utilisateur fournit ces informations en toute connaissance de cause, notamment lorsqu’il procède par lui-même à leur saisie. Il est alors précisé à l’utilisateur du site agencechance.com l’obligation ou non de fournir ces informations.  
-Conformément aux dispositions des articles 38 et suivants de la loi 78-17 du 6 janvier 1978 relative à l’informatique, aux fichiers et aux libertés, tout utilisateur dispose d’un droit d’accès, de rectification, de suppression et d’opposition aux données personnelles le concernant. Pour l’exercer, adressez votre demande à agencechance.com par email : agence.chance.france@gmail.com ou par écrit dûment signée, accompagnée d’une copie du titre d’identité avec signature du titulaire de la pièce, en précisant l’adresse à laquelle la réponse doit être envoyée.  
-Aucune information personnelle de l’utilisateur du site agencechance.com n’est publiée à l’insu de l’utilisateur, échangée, transférée, cédée ou vendue sur un support quelconque à des tiers. Seule l’hypothèse du rachat du site agencechance.com et de ses droits autorise AGENCE CHANCE à transmettre les dites informations à l’éventuel acquéreur qui serait à son tour tenu à la même obligation de conservation et de modification des données vis à vis de l’utilisateur du site agencechance.com.  
-Le site agencechance.com est en conformité avec le RGPD, voir notre politique RGPD.  
-Les bases de données sont protégées par les dispositions de la loi du 1er juillet 1998 transposant la directive 96/9 du 11 mars 1996 relative à la protection juridique des bases de données.
+Во Франции персональные данные защищены, в частности, законом № 78-87 от 6 января 1978 года, законом № 2004-801 от 6 августа 2004 года, статьёй L. 226-13 Уголовного кодекса и Европейской директивой от 24 октября 1995 года.  
+На сайте agencechance.com AGENCE CHANCE собирает персональную информацию о пользователе (согласно статье 4 закона № 78-17 от 6 января 1978 года) только для некоторых услуг, предлагаемых на сайте. Пользователь предоставляет её осознанно, в частности когда сам вводит свои данные. При этом ему сообщается, обязательно ли предоставлять эту информацию.  
+В соответствии со статьями 38 и последующими закона № 78-17 от 6 января 1978 года об информатике, файлах и свободах каждый пользователь имеет право на доступ к своим персональным данным, их исправление и удаление, а также право возразить против их обработки. Для этого направьте запрос agencechance.com по электронной почте agence.chance.france@gmail.com или письмом с подписью, приложив копию документа, удостоверяющего личность, с подписью владельца и указав адрес для ответа.  
+Никакая персональная информация пользователя сайта agencechance.com не публикуется без его ведома, не обменивается, не передаётся, не уступается и не продаётся третьим лицам на каком-либо носителе. Только в случае приобретения сайта agencechance.com и прав на него AGENCE CHANCE вправе передать эту информацию возможному покупателю, который, в свою очередь, будет обязан соблюдать те же правила хранения и изменения данных в отношении пользователя сайта.  
+Сайт agencechance.com соответствует требованиям GDPR, см. нашу политику конфиденциальности.  
+Базы данных охраняются законом от 1 июля 1998 года, которым введена в действие директива 96/9 от 11 марта 1996 года о правовой охране баз данных.

@@ -1,143 +1,142 @@
 ---
 key: "rgpd"
-title: "RGPD"
-metaTitle: "RGPD"
-description: "Client : tout professionnel ou personne physique capable au sens des articles 1123 et suivants du Code civil, ou personne morale, qui visite le Site objet des"
+title: "Политика конфиденциальности"
+metaTitle: "Политика конфиденциальности"
+description: "Как Agence Chance обрабатывает и защищает персональные данные."
 legacyUrl: "/ru/rgpd/"
 ---
 
-*Юридический текст приводится на языке оригинала — французском.*
+*Перевод приводится для удобства. Юридическую силу имеет французская версия.*
 
+## Определения
 
-## Définitions
+Клиент: любой профессионал или дееспособное физическое лицо в значении статей 1123 и последующих Гражданского кодекса Франции либо юридическое лицо, посещающее Сайт, к которому относятся настоящие общие условия.  
+Услуги: AGENCE CHANCE предоставляет Клиентам:  
+Контент: все элементы, составляющие информацию на Сайте, в частности тексты, изображения и видео.  
+Информация о клиентах: далее «Информация» — все персональные данные, которые могут храниться у AGENCE CHANCE для управления вашим аккаунтом, работы с клиентами, а также в аналитических и статистических целях.  
+Пользователь: любой посетитель интернета, который заходит на указанный сайт и пользуется им.  
+Персональная информация: «информация, которая в любой форме, прямо или косвенно, позволяет установить личность физических лиц, к которым она относится» (статья 4 французского закона № 78-17 от 6 января 1978 года).  
+Термины «персональные данные», «субъект данных», «обработчик» и «чувствительные данные» используются в значении, установленном Общим регламентом по защите данных (GDPR, № 2016-679).
 
-Client : tout professionnel ou personne physique capable au sens des articles 1123 et suivants du Code civil, ou personne morale, qui visite le Site objet des présentes conditions générales.  
-Prestations et Services : AGENCE CHANCE met à disposition des Clients :  
-Contenu : Ensemble des éléments constituants l’information présente sur le Site, notamment textes – images – vidéos.  
-Informations clients : Ci après dénommé « Information (s) » qui correspondent à l’ensemble des données personnelles susceptibles d’être détenues par AGENCE CHANCE pour la gestion de votre compte, de la gestion de la relation client et à des fins d’analyses et de statistiques.  
-Utilisateur : Internaute se connectant, utilisant le site susnommé.  
-Informations personnelles : « Les informations qui permettent, sous quelque forme que ce soit, directement ou non, l’identification des personnes physiques auxquelles elles s’appliquent » (article 4 de la loi n° 78-17 du 6 janvier 1978).  
-Les termes « données à caractère personnel », « personne concernée », « sous traitant » et « données sensibles » ont le sens défini par le Règlement Général sur la Protection des Données (RGPD : n° 2016-679)
+## 1\. О сайте
 
-## 1\. Présentation du site internet
+В соответствии со статьёй 6 французского закона № 2004-575 от 21 июня 2004 года о доверии в цифровой экономике сообщаем пользователям сайта agencechance.com, кто участвует в его создании и поддержке:  
+Владелец: AGENCE CHANCE, 231 rue Saint Honoré, 75001 Paris  
+Ответственный за публикацию: AGENCE CHANCE, agence.chance.france@gmail.com  
+Ответственный за публикацию — физическое лицо.  
+Веб-дизайнер: Denis Tulumbasov – tulumbasov.denis00@mail.ru  
+Ответственный за защиту данных: AGENCE CHANCE – agence.chance.france@gmail.com
 
-En vertu de l’article 6 de la loi n° 2004-575 du 21 juin 2004 pour la confiance dans l’économie numérique, il est précisé aux utilisateurs du site internetagencechance.com l’identité des différents intervenants dans le cadre de sa réalisation et de son suivi:  
-Propriétaire : AGENCE CHANCE 231 rue Saint Honoré 75001 Paris  
-Responsable publication : AGENCE CHANCE agence.chance.france@gmail.com  
-Le responsable publication est une personne physique.  
-Web Designer : Denis Tulumbasov. – tulumbasov.denis00@mail.ru.  
-Délégué à la protection des données : AGENCE CHANCE – agence.chance.france@gmail.com
+## 2\. Общие условия использования сайта и услуг
 
-## 2\. Conditions générales d’utilisation du site et des services proposés
+Сайт является объектом интеллектуальной собственности и охраняется Кодексом интеллектуальной собственности Франции и применимыми международными нормами.  
+Клиент не вправе каким-либо образом повторно использовать, передавать или использовать в своих интересах элементы или материалы Сайта, полностью или частично.  
+Пользуясь сайтом agencechance.com, вы полностью принимаете изложенные ниже условия. Они могут быть изменены или дополнены в любое время, поэтому рекомендуем регулярно с ними знакомиться.  
+Сайт, как правило, доступен пользователям в любое время. AGENCE CHANCE может приостановить его работу для технического обслуживания и в этом случае постарается заранее сообщить пользователям дату и время.  
+Сайт agencechance.com регулярно обновляется AGENCE CHANCE. Правовая информация также может быть изменена в любой момент. Она обязательна для пользователя, поэтому рекомендуем обращаться к ней как можно чаще.
 
-Le Site constitue une œuvre de l’esprit protégée par les dispositions du Code de la Propriété Intellectuelle et des Réglementations Internationales applicables.  
-Le Client ne peut en aucune manière réutiliser, céder ou exploiter pour son propre compte tout ou partie des éléments ou travaux du Site.  
-L’utilisation du site agencechance.com implique l’acceptation pleine et entière des conditions générales d’utilisation ci-après décrites. Ces conditions d’utilisation sont susceptibles d’être modifiées ou complétées à tout moment, les utilisateurs du site agencechance.com sont donc invités à les consulter de manière régulière.  
-Ce site internet est normalement accessible à tout moment aux utilisateurs. Une interruption pour raison de maintenance technique peut être toutefois décidée par AGENCE CHANCE, qui s’efforcera alors de communiquer préalablement aux utilisateurs les dates et heures de l’intervention.  
-Le site webagencechance.com est mis à jour régulièrement par AGENCE CHANCE responsable. De la même façon, les mentions légales peuvent être modifiées à tout moment : elles s’imposent néanmoins à l’utilisateur qui est invité à s’y référer le plus souvent possible afin d’en prendre connaissance.
+## 3\. Описание услуг
 
-## 3\. Description des services fournis
+Цель сайта agencechance.com — предоставлять информацию обо всех направлениях деятельности компании.  
+AGENCE CHANCE стремится публиковать на сайте как можно более точную информацию. Однако компания не несёт ответственности за упущения, неточности и несвоевременное обновление, произошедшие как по её вине, так и по вине партнёров, предоставляющих эту информацию.  
+Вся информация на сайте agencechance.com носит ознакомительный характер и может меняться. Она не является исчерпывающей и приводится с оговоркой о возможных изменениях с момента публикации.
 
-Le site internetagencechance.com a pour objet de fournir une information concernant l’ensemble des activités de la société.  
-AGENCE CHANCE s’efforce de fournir sur le site agencechance.com des informations aussi précises que possible. Toutefois, il ne pourra être tenu responsable des oublis, des inexactitudes et des carences dans la mise à jour, qu’elles soient de son fait ou du fait des tiers partenaires qui lui fournissent ces informations.  
-Toutes les informations indiquées sur le site agencechance.com sont données à titre indicatif, et sont susceptibles d’évoluer. Par ailleurs, les renseignements figurant sur le site agencechance.com ne sont pas exhaustifs. Ils sont donnés sous réserve de modifications ayant été apportées depuis leur mise en ligne.
+## 4\. Интеллектуальная собственность и нарушение прав
 
-## 4\. Propriété intellectuelle et contrefaçons
+AGENCE CHANCE принадлежат права интеллектуальной собственности или права использования всех элементов сайта, в частности текстов, изображений, графики, логотипов, видео, иконок и звуков.  
+Любое воспроизведение, показ, изменение, публикация или адаптация элементов сайта, полностью или частично, любым способом запрещены без предварительного письменного разрешения agencechance.com.  
+Авторы фотографий: AGENCE CHANCE, @xenchik.wed, @mila.shoot, @katyaskvortsova, @neiman\_wedding, @alina.photoshooting\_paris, @brv.yana, @bogda\_news\_france  
+Любое несанкционированное использование сайта или его элементов считается нарушением прав и преследуется в соответствии со статьями L.335-2 и последующими Кодекса интеллектуальной собственности Франции.
 
-AGENCE CHANCE est propriétaire des droits de propriété intellectuelle et détient les droits d’usage sur tous les éléments accessibles sur le site internet, notamment les textes, images, graphismes, logos, vidéos, icônes et sons.  
-Toute reproduction, représentation, modification, publication, adaptation de tout ou partie des éléments du site, quel que soit le moyen ou le procédé utilisé, est interdite, sauf autorisation écrite préalable de :agencechance.com.  
-Les crédits photos proviennent de: AGENCE CHANCE, @xenchik.wed @mila.shoot, @katyaskvortsova, @neiman\_wedding @alina.photoshooting\_paris, @brv.yana, @bogda\_news\_france  
-Toute exploitation non autorisée du site ou de l’un quelconque des éléments qu’il contient sera considérée comme constitutive d’une contrefaçon et poursuivie conformément aux dispositions des articles L.335-2 et suivants du Code de Propriété Intellectuelle.
+## 5\. Ограничение ответственности
 
-## 5\. Limitations de responsabilité
+AGENCE CHANCE выступает издателем сайта. agencechance.com отвечает за качество и достоверность публикуемого контента.  
+AGENCE CHANCE не несёт ответственности за прямой или косвенный ущерб, причинённый оборудованию пользователя при посещении сайта agencechance.com, если он вызван использованием оборудования, не соответствующего требованиям пункта 4, либо программной ошибкой или несовместимостью.  
+AGENCE CHANCE также не несёт ответственности за косвенный ущерб (например, потерю рынка или упущенную возможность), возникший в результате использования сайта.  
+Пользователям доступны интерактивные разделы (возможность задать вопрос в разделе контактов).  
+AGENCE CHANCE вправе без предварительного уведомления удалить любой размещённый в них контент, нарушающий действующее во Франции законодательство, в частности положения о защите данных. При необходимости AGENCE CHANCE также вправе привлечь пользователя к гражданской и/или уголовной ответственности, в частности за сообщения расистского, оскорбительного, клеветнического или порнографического характера, независимо от формата (текст, фотография и т. д.).
 
-AGENCE CHANCE agit en tant qu’éditeur du site.agencechance.com est responsable de la qualité et de la véracité du contenu qu’il publie.  
-AGENCE CHANCE ne pourra être tenu responsable des dommages directs et indirects causés au matériel de l’utilisateur, lors de l’accès au site internetagencechance.com, et résultant soit de l’utilisation d’un matériel ne répondant pas aux spécifications indiquées au point 4, soit de l’apparition d’un bug ou d’une incompatibilité.  
-AGENCE CHANCE ne pourra également être tenu responsable des dommages indirects (tels par exemple qu’une perte de marché ou perte d’une chance) consécutifs à l’utilisation du site .  
-Des espaces interactifs (possibilité de poser des questions dans l’espace contact) sont à la disposition des utilisateurs.  
-AGENCE CHANCE se réserve le droit de supprimer, sans mise en demeure préalable, tout contenu déposé dans cet espace qui contreviendrait à la législation applicable en France, en particulier aux dispositions relatives à la protection des données. Le cas échéant,AGENCE CHANCE se réserve également la possibilité de mettre en cause la responsabilité civile et/ou pénale de l’utilisateur, notamment en cas de message à caractère raciste, injurieux, diffamant, ou pornographique, quel que soit le support utilisé (texte, photographie …).
+## 6\. Обработка персональных данных
 
-## 6\. Gestion des données personnelles
+Клиент проинформирован о нормах, касающихся маркетинговых коммуникаций, о законе от 21 июня 2014 года о доверии в цифровой экономике, о французском законе о защите данных от 6 августа 2004 года, а также об Общем регламенте по защите данных (GDPR, № 2016-679).
 
-Le Client est informé des réglementations concernant la communication marketing, la loi du 21 Juin 2014 pour la confiance dans l’Economie Numérique, la Loi Informatique et Liberté du 06 Août 2004 ainsi que du Règlement Général sur la Protection des Données (RGPD : n° 2016-679).
+### 7.1 Кто отвечает за сбор персональных данных
 
-### 7.1 Responsables de la collecte des donnees personnelles
+Оператором Персональных данных, собираемых при создании личного аккаунта Пользователя и при посещении Сайта, является AGENCE CHANCE. agencechance.com представляет г-жа Tatiana BALDUC, законный представитель.  
+Как оператор собираемых данных, AGENCE CHANCE обязуется соблюдать действующее законодательство. В частности, Клиент должен определить цели обработки данных, предоставить своим потенциальным и действующим клиентам при получении их согласия полную информацию об обработке их персональных данных и вести достоверный реестр операций по обработке.  
+При каждой обработке Персональных данных AGENCE CHANCE принимает все разумные меры, чтобы данные были точными и соответствовали целям обработки.
 
-Pour les Données Personnelles collectées dans le cadre de la création du compte personnel de l’Utilisateur et de sa navigation sur le Site, le responsable du traitement des Données Personnelles est : AGENCE CHANCE agencechance.com est représenté par Mme Tatiana BALDUC sa représentante légale.  
-En tant que responsable du traitement des données qu’il collecte, AGENCE CHANCE s’engage à respecter le cadre des dispositions légales en vigueur. Il lui appartient notamment au Client d’établir les finalités de ses traitements de données, de fournir à ses prospects et clients, à partir de la collecte de leurs consentements, une information complète sur le traitement de leurs données personnelles et de maintenir un registre des traitements conforme à la réalité.  
-Chaque fois que AGENCE CHANCE traite des Données Personnelles, AGENCE CHANCE prend toutes les mesures raisonnables pour s’assurer de l’exactitude et de la pertinence des Données Personnelles au regard des finalités pour lesquelles AGENCE CHANCE les traite.
+### 7.2 Цели сбора данных
 
-### 7.2 Finalite des donnees collectees
+AGENCE CHANCE может обрабатывать данные полностью или частично:
 
-AGENCE CHANCE est susceptible de traiter tout ou partie des données :
+-   для работы Сайта, управления заказанными услугами и их отслеживания: данные о подключении и использовании Сайта, счета, история заказов и т. д.
+-   для предотвращения компьютерного мошенничества и борьбы с ним (спам, взлом и т. д.): используемое оборудование, IP-адрес, пароль (в хешированном виде)
+-   для улучшения навигации по Сайту: данные о подключении и использовании
+-   для проведения добровольных опросов об удовлетворённости на agencechance.com: адрес электронной почты
+-   для проведения информационных кампаний (SMS, e-mail): номер телефона, адрес электронной почты
 
--   pour permettre la navigation sur le Site et la gestion et la traçabilité des prestations et services commandés par l’utilisateur : données de connexion et d’utilisation du Site, facturation, historique des commandes, etc.
--   pour prévenir et lutter contre la fraude informatique (spamming, hacking…) : matériel informatique utilisé pour la navigation, l’adresse IP, le mot de passe (hashé)
--   pour améliorer la navigation sur le Site : données de connexion et d’utilisation
--   pour mener des enquêtes de satisfaction facultatives suragencechance.com : adresse email
--   pour mener des campagnes de communication (sms, mail) : numéro de téléphone, adresse email
+AGENCE CHANCE не продаёт ваши персональные данные: они используются только по необходимости или в статистических и аналитических целях.
 
-AGENCE CHANCE ne commercialise pas vos données personnelles qui sont donc uniquement utilisées par nécessité ou à des fins statistiques et d’analyses.
+### 7.3 Право на доступ, исправление и возражение
 
-### 7.3 Droit d’acces, de rectification et d’opposition
+В соответствии с действующим европейским законодательством Пользователи agencechance.com имеют следующие права:
 
-Conformément à la réglementation européenne en vigueur, les Utilisateurs deagencechance.com disposent des droits suivants :
+-   право на доступ к своим данным (статья 15 GDPR), их исправление (статья 16 GDPR), обновление и дополнение, а также право на блокировку или удаление персональных данных (статья 17 GDPR), если они неточны, неполны, двусмысленны, устарели либо если их сбор, использование, передача или хранение запрещены
+-   право в любое время отозвать согласие (статья 13-2c GDPR)
+-   право на ограничение обработки данных (статья 18 GDPR)
+-   право на возражение против обработки данных (статья 21 GDPR)
+-   право на переносимость предоставленных данных, если они обрабатываются автоматически на основании согласия или договора (статья 20 GDPR)
+-   право определить судьбу своих данных после смерти и решить, должна ли AGENCE CHANCE передать их заранее названному третьему лицу
 
--   droit d’accès (article 15 RGPD) et de rectification (article 16 RGPD), de mise à jour, de complétude des données des Utilisateurs droit de verrouillage ou d’effacement des données des Utilisateurs à caractère personnel (article 17 du RGPD), lorsqu’elles sont inexactes, incomplètes, équivoques, périmées, ou dont la collecte, l’utilisation, la communication ou la conservation est interdite
--   droit de retirer à tout moment un consentement (article 13-2c RGPD)
--   droit à la limitation du traitement des données des Utilisateurs (article 18 RGPD)
--   droit d’opposition au traitement des données des Utilisateurs (article 21 RGPD)
--   droit à la portabilité des données que les Utilisateurs auront fournies, lorsque ces données font l’objet de traitements automatisés fondés sur leur consentement ou sur un contrat (article 20 RGPD)
--   droit de définir le sort des données des Utilisateurs après leur mort et de choisir à qui AGENCE CHANCE devra communiquer (ou non) ses données à un tiers qu’ils aura préalablement désigné
-
-Dès que AGENCE CHANCE a connaissance du décès d’un Utilisateur et à défaut d’instructions de sa part, AGENCE CHANCE s’engage à détruire ses données, sauf si leur conservation s’avère nécessaire à des fins probatoires ou pour répondre à une obligation légale.  
-Si l’Utilisateur souhaite savoir commentagencechance.com utilise ses Données Personnelles, demander à les rectifier ou s’oppose à leur traitement, l’Utilisateur peut contacter AGENCE CHANCE par écrit à l’adresse suivante :  
+Если AGENCE CHANCE становится известно о смерти Пользователя и он не оставил указаний, AGENCE CHANCE обязуется уничтожить его данные, кроме случаев, когда их хранение необходимо в качестве доказательства или для выполнения требований закона.  
+Чтобы узнать, как agencechance.com использует Персональные данные, запросить их исправление или возразить против их обработки, Пользователь может письменно обратиться в AGENCE CHANCE по адресу:  
 AGENCE CHANCE  
-1 square Claude Debussy – 75017 PARIS. Dans ce cas, l’Utilisateur doit indiquer les Données Personnelles qu’il souhaiterait que AGENCE CHANCE corrige, mette à jour ou supprime, en s’identifiant précisément avec une copie d’une pièce d’identité (carte d’identité ou passeport).  
-Les demandes de suppression de Données Personnelles seront soumises aux obligations qui sont imposées à AGENCE CHANCE par la loi, notamment en matière de conservation ou d’archivage des documents. Enfin, les Utilisateurs de agencechance.com peuvent déposer une réclamation auprès des autorités de contrôle, et notamment de la CNIL ([https://www.cnil.fr/fr/plaintes](https://www.cnil.fr/fr/plaintes)).
+1 square Claude Debussy – 75017 PARIS. В обращении необходимо указать, какие Персональные данные AGENCE CHANCE следует исправить, обновить или удалить, и приложить копию документа, удостоверяющего личность (удостоверения личности или паспорта).  
+Запросы на удаление Персональных данных выполняются с учётом обязанностей, возложенных на AGENCE CHANCE законом, в частности в отношении хранения и архивирования документов. Кроме того, Пользователи agencechance.com могут подать жалобу в надзорные органы, в частности в CNIL ([https://www.cnil.fr/fr/plaintes](https://www.cnil.fr/fr/plaintes)).
 
-### 7.4 Non-communication des données personnelles
+### 7.4 Неразглашение персональных данных
 
-AGENCE CHANCE s’interdit de traiter, héberger ou transférer les Informations collectées sur ses Clients vers un pays situé en dehors de l’Union européenne ou reconnu comme « non adéquat » par la Commission européenne sans en informer préalablement le client. Pour autant, AGENCE CHANCE reste libre du choix de ses sous-traitants techniques et commerciaux à la condition qu’il présentent les garanties suffisantes au regard des exigences du Règlement Général sur la Protection des Données (RGPD : n° 2016-679).  
-AGENCE CHANCE s’engage à prendre toutes les précautions nécessaires afin de préserver la sécurité des Informations et notamment qu’elles ne soient pas communiquées à des personnes non autorisées. Cependant, si un incident impactant l’intégrité ou la confidentialité des Informations du Client est portée à la connaissance de AGENCE CHANCE , celle-ci devra dans les meilleurs délais informer le Client et lui communiquer les mesures de corrections prises. Par ailleurs AGENCE CHANCE ne collecte aucune « données sensibles ».  
-Les Données Personnelles de l’Utilisateur peuvent être traitées par des filiales de AGENCE CHANCE et des sous-traitants (prestataires de services), exclusivement afin de réaliser les finalités de la présente politique.  
-Dans la limite de leurs attributions respectives et pour les finalités rappelées ci-dessus, les principales personnes susceptibles d’avoir accès aux données des Utilisateurs deagencechance.com sont principalement les agents de notre service client.
+AGENCE CHANCE обязуется не обрабатывать, не размещать и не передавать собранную о Клиентах Информацию в страны за пределами Европейского союза или в страны, уровень защиты в которых Европейская комиссия признала «недостаточным», без предварительного уведомления клиента. При этом AGENCE CHANCE свободна в выборе технических и коммерческих субподрядчиков при условии, что они предоставляют достаточные гарантии соблюдения Общего регламента по защите данных (GDPR, № 2016-679).  
+AGENCE CHANCE обязуется принимать все необходимые меры для защиты Информации, в частности от передачи посторонним лицам. Если AGENCE CHANCE станет известно об инциденте, затрагивающем целостность или конфиденциальность Информации Клиента, она в кратчайшие сроки уведомит Клиента и сообщит о принятых мерах. AGENCE CHANCE не собирает «чувствительные данные».  
+Персональные данные Пользователя могут обрабатываться дочерними компаниями AGENCE CHANCE и субподрядчиками (поставщиками услуг) исключительно в целях настоящей политики.  
+В пределах своих полномочий и для указанных выше целей доступ к данным Пользователей agencechance.com имеют главным образом сотрудники нашей службы по работе с клиентами.
 
-## 8\. Notification d’incident
+## 8\. Уведомление об инцидентах
 
-Quels que soient les efforts fournis, aucune méthode de transmission sur Internet et aucune méthode de stockage électronique n’est complètement sûre. Nous ne pouvons en conséquence pas garantir une sécurité absolue.  
-Si nous prenions connaissance d’une brèche de la sécurité, nous avertirions les utilisateurs concernés afin qu’ils puissent prendre les mesures appropriées. Nos procédures de notification d’incident tiennent compte de nos obligations légales, qu’elles se situent au niveau national ou européen. Nous nous engageons à informer pleinement nos clients de toutes les questions relevant de la sécurité de leur compte et à leur fournir toutes les informations nécessaires pour les aider à respecter leurs propres obligations réglementaires en matière de reporting.  
-Aucune information personnelle de l’utilisateur du site agencechance.com n’est publiée à l’insu de l’utilisateur, échangée, transférée, cédée ou vendue sur un support quelconque à des tiers. Seule l’hypothèse du rachat deagencechance.com et de ses droits permettrait la transmission des dites informations à l’éventuel acquéreur qui serait à son tour tenu de la même obligation de conservation et de modification des données vis à vis de l’utilisateur du site agencechance.com.
+Несмотря на все усилия, ни один способ передачи данных через интернет и ни один способ электронного хранения не является полностью безопасным. Поэтому мы не можем гарантировать абсолютную безопасность.  
+Если нам станет известно о нарушении безопасности, мы уведомим соответствующих пользователей, чтобы они могли принять необходимые меры. Наш порядок уведомления учитывает требования закона как на национальном, так и на европейском уровне. Мы обязуемся полностью информировать клиентов обо всех вопросах безопасности их аккаунта и предоставлять им все сведения, необходимые для выполнения их собственных обязанностей по отчётности.  
+Никакая персональная информация пользователей сайта agencechance.com не публикуется без их ведома, не обменивается, не передаётся, не уступается и не продаётся третьим лицам на каком-либо носителе. Только в случае приобретения сайта agencechance.com и прав на него эта информация может быть передана возможному покупателю, который, в свою очередь, будет обязан соблюдать те же правила хранения и изменения данных в отношении пользователей сайта.
 
-### Sécurité
+### Безопасность
 
-Pour assurer la sécurité et la confidentialité des Données Personnelles et des Données Personnelles de Santé,agencechance.com utilise des réseaux protégés par des dispositifs standards tels que par pare-feu, la pseudonymisation, l’encryption et mot de passe.  
-Lors du traitement des Données Personnelles,agencechance.comprend toutes les mesures raisonnables visant à les protéger contre toute perte, utilisation détournée, accès non autorisé, divulgation, altération ou destruction.
+Для обеспечения безопасности и конфиденциальности Персональных данных и Персональных данных о здоровье agencechance.com использует сети, защищённые стандартными средствами: межсетевым экраном, псевдонимизацией, шифрованием и паролями.  
+При обработке Персональных данных agencechance.com принимает все разумные меры для защиты от потери, неправомерного использования, несанкционированного доступа, разглашения, изменения или уничтожения.
 
-## 9\. Liens hypertextes « cookies » et balises (“tags”) internet
+## 9\. Гиперссылки, cookies и интернет-теги
 
-Le site agencechance.com contient un certain nombre de liens hypertextes vers d’autres sites, mis en place avec l’autorisation de agencechance.com. Cependant, agencechance.com n’a pas la possibilité de vérifier le contenu des sites ainsi visités, et n’assumera en conséquence aucune responsabilité de ce fait.  
-Sauf si vous décidez de désactiver les cookies, vous acceptez que le site puisse les utiliser. Vous pouvez à tout moment désactiver ces cookies et ce gratuitement à partir des possibilités de désactivation qui vous sont offertes et rappelées ci-après, sachant que cela peut réduire ou empêcher l’accessibilité à tout ou partie des Services proposés par le site.
+Сайт agencechance.com содержит ряд гиперссылок на другие сайты, размещённых с разрешения agencechance.com. Однако agencechance.com не имеет возможности проверять содержание этих сайтов и не несёт за него ответственности.  
+Если вы не отключили cookies, вы соглашаетесь с тем, что сайт может их использовать. Вы можете в любой момент бесплатно отключить их способами, описанными ниже. При этом доступ ко всем или части услуг сайта может быть ограничен или невозможен.
 
-### 9.1. « COOKIES »
+### 9.1. Cookies
 
-Un « cookie » est un petit fichier d’information envoyé sur le navigateur de l’Utilisateur et enregistré au sein du terminal de l’Utilisateur (ex : ordinateur, smartphone), (ci-après « Cookies »). Ce fichier comprend des informations telles que le nom de domaine de l’Utilisateur, le fournisseur d’accès Internet de l’Utilisateur, le système d’exploitation de l’Utilisateur, ainsi que la date et l’heure d’accès. Les Cookies ne risquent en aucun cas d’endommager le terminal de l’Utilisateur.  
-agencechance.com est susceptible de traiter les informations de l’Utilisateur concernant sa visite du Site, telles que les pages consultées, les recherches effectuées. Ces informations permettent àagencechance.com d’améliorer le contenu du Site, de la navigation de l’Utilisateur.  
-Les Cookies facilitant la navigation et/ou la fourniture des services proposés par le Site, l’Utilisateur peut configurer son navigateur pour qu’il lui permette de décider s’il souhaite ou non les accepter de manière à ce que des Cookies soient enregistrés dans le terminal ou, au contraire, qu’ils soient rejetés, soit systématiquement, soit selon leur émetteur. L’Utilisateur peut également configurer son logiciel de navigation de manière à ce que l’acceptation ou le refus des Cookies lui soient proposés ponctuellement, avant qu’un Cookie soit susceptible d’être enregistré dans son terminal.agencechance.com informe l’Utilisateur que, dans ce cas, il se peut que les fonctionnalités de son logiciel de navigation ne soient pas toutes disponibles.  
-Si l’Utilisateur refuse l’enregistrement de Cookies dans son terminal ou son navigateur, ou si l’Utilisateur supprime ceux qui y sont enregistrés, l’Utilisateur est informé que sa navigation et son expérience sur le Site peuvent être limitées. Cela pourrait également être le cas lorsqueagencechance.com ou l’un de ses prestataires ne peut pas reconnaître, à des fins de compatibilité technique, le type de navigateur utilisé par le terminal, les paramètres de langue et d’affichage ou le pays depuis lequel le terminal semble connecté à Internet.  
-Le cas échéant, agencechance.com décline toute responsabilité pour les conséquences liées au fonctionnement dégradé du Site et des services éventuellement proposés paragencechance.com, résultant (i) du refus de Cookies par l’Utilisateur (ii) de l’impossibilité pouragencechance.com d’enregistrer ou de consulter les Cookies nécessaires à leur fonctionnement du fait du choix de l’Utilisateur. Pour la gestion des Cookies et des choix de l’Utilisateur, la configuration de chaque navigateur est différente. Elle est décrite dans le menu d’aide du navigateur, qui permettra de savoir de quelle manière l’Utilisateur peut modifier ses souhaits en matière de Cookies.  
-À tout moment, l’Utilisateur peut faire le choix d’exprimer et de modifier ses souhaits en matière de Cookies.agencechance.com pourra en outre faire appel aux services de prestataires externes pour l’aider à recueillir et traiter les informations décrites dans cette section.  
-Enfin, en cliquant sur les icônes dédiées aux réseaux sociaux Twitter, Facebook, Linkedin et Google Plus figurant sur le Site deagencechance.com ou dans son application mobile et si l’Utilisateur a accepté le dépôt de cookies en poursuivant sa navigation sur le Site Internet ou l’application mobile deagencechance.com, Twitter, Facebook, Linkedin et Google Plus peuvent également déposer des cookies sur vos terminaux (ordinateur, tablette, téléphone portable).  
-Ces types de cookies ne sont déposés sur vos terminaux qu’à condition que vous y consentiez, en continuant votre navigation sur le Site Internet ou l’application mobile deagencechance.com. À tout moment, l’Utilisateur peut néanmoins revenir sur son consentement à ce queagencechance.com dépose ce type de cookies.
+Cookie — это небольшой информационный файл, который отправляется в браузер Пользователя и сохраняется на его устройстве (например, компьютере или смартфоне) (далее «Cookies»). Он содержит такие сведения, как доменное имя Пользователя, его интернет-провайдер и операционная система, а также дата и время посещения. Cookies никак не могут повредить устройство Пользователя.  
+agencechance.com может обрабатывать информацию о посещении Сайта Пользователем, например о просмотренных страницах и выполненных поисковых запросах. Это позволяет agencechance.com улучшать содержание Сайта и навигацию.  
+Поскольку Cookies облегчают навигацию и/или предоставление услуг Сайта, Пользователь может настроить браузер так, чтобы самостоятельно решать, принимать их или нет: сохранять Cookies на устройстве либо отклонять — всегда или в зависимости от отправителя. Можно также настроить браузер так, чтобы он каждый раз спрашивал согласие перед сохранением Cookie. agencechance.com предупреждает, что в этом случае некоторые функции браузера могут быть недоступны.  
+Если Пользователь запрещает сохранять Cookies на своём устройстве или в браузере либо удаляет уже сохранённые, возможности Сайта могут быть ограничены. То же возможно, если agencechance.com или один из его поставщиков услуг не может в целях технической совместимости распознать тип браузера, настройки языка и отображения или страну, из которой устройство подключено к интернету.  
+В таких случаях agencechance.com не несёт ответственности за последствия ухудшения работы Сайта и услуг, предлагаемых agencechance.com, вызванного (i) отказом Пользователя от Cookies или (ii) невозможностью для agencechance.com сохранить или прочитать необходимые для их работы Cookies из-за выбора Пользователя. Настройка Cookies в каждом браузере своя. Она описана в справочном меню браузера, где указано, как изменить свои предпочтения.  
+Пользователь может в любой момент выразить или изменить свои предпочтения в отношении Cookies. agencechance.com может также привлекать внешних поставщиков услуг для сбора и обработки информации, описанной в этом разделе.  
+Наконец, если Пользователь нажимает на иконки социальных сетей Twitter, Facebook, LinkedIn и Google Plus на Сайте agencechance.com или в его мобильном приложении и если он согласился на использование cookies, продолжив просмотр сайта или мобильного приложения agencechance.com, Twitter, Facebook, LinkedIn и Google Plus также могут размещать cookies на его устройствах (компьютере, планшете, мобильном телефоне).  
+Такие cookies размещаются на ваших устройствах только с вашего согласия, выраженного продолжением просмотра сайта или мобильного приложения agencechance.com. Пользователь может в любой момент отозвать своё согласие на размещение agencechance.com cookies этого типа.
 
-### 9.2. BALISES (“TAGS”) INTERNET
+### 9.2. Интернет-теги
 
-agencechance.com peut employer occasionnellement des balises Internet (également appelées « tags », ou balises d’action, GIF à un pixel, GIF transparents, GIF invisibles et GIF un à un) et les déployer par l’intermédiaire d’un partenaire spécialiste d’analyses Web susceptible de se trouver (et donc de stocker les informations correspondantes, y compris l’adresse IP de l’Utilisateur) dans un pays étranger.  
-Ces balises sont placées à la fois dans les publicités en ligne permettant aux internautes d’accéder au Site, et sur les différentes pages de celui-ci.  
-Cette technologie permet àagencechance.com d’évaluer les réponses des visiteurs face au Site et l’efficacité de ses actions (par exemple, le nombre de fois où une page est ouverte et les informations consultées), ainsi que l’utilisation de ce Site par l’Utilisateur.  
-Le prestataire externe pourra éventuellement recueillir des informations sur les visiteurs du Site et d’autres sites Internet grâce à ces balises, constituer des rapports sur l’activité du Site à l’attention deagencechance.com, et fournir d’autres services relatifs à l’utilisation de celui-ci et d’Internet.
+agencechance.com может время от времени использовать интернет-теги (также называемые тегами действия, однопиксельными, прозрачными, невидимыми GIF или GIF «один на один») и размещать их через партнёра, специализирующегося на веб-аналитике, который может находиться в другой стране (и, следовательно, хранить там соответствующую информацию, включая IP-адрес Пользователя).  
+Эти теги размещаются как в онлайн-рекламе, через которую посетители попадают на Сайт, так и на страницах самого Сайта.  
+Эта технология позволяет agencechance.com оценивать реакцию посетителей на Сайт и эффективность своих действий (например, сколько раз открывалась страница и какая информация просматривалась), а также то, как Пользователь пользуется Сайтом.  
+С помощью этих тегов внешний поставщик услуг может собирать информацию о посетителях Сайта и других сайтов, составлять для agencechance.com отчёты об активности на Сайте и предоставлять другие услуги, связанные с использованием Сайта и интернета.
 
-## 10\. Droit applicable et attribution de juridiction
+## 10\. Применимое право и подсудность
 
-Tout litige en relation avec l’utilisation du site agencechance.com est soumis au droit français.  
-En dehors des cas où la loi ne le permet pas, il est fait attribution exclusive de juridiction aux tribunaux compétents de Versailles.
+Любой спор, связанный с использованием сайта agencechance.com, регулируется французским правом.  
+За исключением случаев, когда закон этого не допускает, исключительной юрисдикцией обладают компетентные суды Версаля.
