@@ -20,7 +20,7 @@ export const services = {
       t: 'intro',
       text: pick({
         fr: 'Un mariage en France, c’est un lieu, des prestataires et des invités à accorder — plus encore quand les cultures se rencontrent. Nous prenons en charge <em>la structure et le pilotage</em> ; vous gardez l’essentiel.',
-        en: 'A wedding in France means a venue, vendors and guests to bring together — all the more when cultures meet. We take on <em>the structure and the management</em>; you keep what matters.',
+        en: 'A wedding in France means bringing together a venue, vendors and guests, which takes even more care when cultures meet. We handle <em>the planning and organisation</em>, so that you can focus on what matters.',
         ru: 'Свадьба во Франции — это площадка, подрядчики и гости, которых нужно соединить, особенно когда встречаются разные культуры. Мы берём на себя <em>структуру и управление</em>, а вам остаётся главное.',
       }, l),
     },
@@ -51,9 +51,9 @@ export const services = {
       eyebrow: pick({ fr: 'À partir de 1 500 €', en: 'From €1,500', ru: 'От 1 500 €' }, l),
       title: pick({ fr: 'Coordination <em>du jour J</em>', en: 'Day-of <em>coordination</em>', ru: 'Координация <em>дня свадьбы</em>' }, l),
       text: [pick({
-        fr: 'Tout est décidé ; nous prenons le relais. Déroulé à la minute, prestataires, invités : vous vivez la journée, nous la tenons.',
-        en: 'Everything is decided; we take over. Minute-by-minute timeline, vendors, guests: you live the day, we hold it together.',
-        ru: 'Всё решено — дальше работаем мы. Поминутный тайминг, подрядчики, гости: вы проживаете день, а мы держим его под контролем.',
+        fr: 'Tout est décidé ; nous prenons le relais. Déroulé à la minute, prestataires, invités : vous profitez de la journée, nous veillons à tout.',
+        en: 'You have made all the decisions; now we take over. Minute-by-minute timeline, vendors, guests: you enjoy the day while we keep everything on track.',
+        ru: 'Всё решено — дальше работаем мы. Поминутный тайминг, подрядчики, гости: вы наслаждаетесь праздником, а мы держим всё под контролем.',
       }, l)],
       cta: { label: pick({ fr: 'Découvrir', en: 'Discover', ru: 'Подробнее' }, l), href: r('coordination', l) },
     },
@@ -63,7 +63,7 @@ export const services = {
       title: pick({ fr: 'Nos <em>prestataires</em>', en: 'Our <em>vendors</em>', ru: 'Наши <em>подрядчики</em>' }, l),
       text: [pick({
         fr: 'Vous préparez votre mariage seuls ? Accédez à notre carnet de prestataires testés sur le terrain, parlant russe, français ou anglais.',
-        en: 'Planning on your own? Access our book of field-tested vendors who speak Russian, French or English.',
+        en: 'Planning on your own? Get access to our network of trusted vendors who speak Russian, French or English.',
         ru: 'Готовите свадьбу самостоятельно? Получите доступ к нашей базе проверенных подрядчиков, говорящих по-русски, по-французски или по-английски.',
       }, l)],
       cta: { label: pick({ fr: 'Découvrir', en: 'Discover', ru: 'Подробнее' }, l), href: r('vendors', l) },
@@ -81,7 +81,7 @@ export const services = {
     },
     {
       t: 'features',
-      eyebrow: pick({ fr: 'Que choisir ?', en: 'Which one?', ru: 'Что выбрать?' }, l),
+      eyebrow: pick({ fr: 'Que choisir ?', en: 'Which to choose?', ru: 'Что выбрать?' }, l),
       title: pick({ fr: 'Le bon format, <em>simplement</em>', en: 'The right format, <em>simply</em>', ru: 'Правильный формат — <em>просто</em>' }, l),
       items: [
         { title: pick({ fr: 'Tout déléguer', en: 'Delegate everything', ru: 'Доверить всё' }, l), text: pick({ fr: 'L’organisation clé en main.', en: 'Full wedding planning.', ru: 'Свадьба под ключ.' }, l) },
@@ -98,16 +98,16 @@ export const coordination = {
   hero: {
     image: '202510-nz7-0004', position: '50% 30%',
     fr: { eyebrow: 'Coordination', title: 'Coordination <em>du jour J</em>', lead: 'Toutes les décisions sont prises. Vous vivez la journée, nous veillons à ce qu’elle devienne un souvenir parfait.' },
-    en: { eyebrow: 'Coordination', title: 'Day-of <em>coordination</em>', lead: 'Every decision is made. You live the day; we make sure it becomes a perfect memory.' },
-    ru: { eyebrow: 'Координация', title: 'Координация <em>дня свадьбы</em>', lead: 'Все решения приняты. Вы проживаете день, а мы делаем так, чтобы он стал идеальным воспоминанием.' },
+    en: { eyebrow: 'Coordination', title: 'Day-of <em>coordination</em>', lead: 'Every decision has been made. You enjoy the day; we make sure it becomes a perfect memory.' },
+    ru: { eyebrow: 'Координация', title: 'Координация <em>дня свадьбы</em>', lead: 'Все решения приняты. Вы наслаждаетесь праздником, а мы заботимся о том, чтобы всё прошло идеально.' },
   },
   blocks: (l: Lang): Block[] => [
     {
       t: 'intro',
       text: pick({
         fr: 'Sans coordinateur, le jour J, ce sont des dizaines de décisions à prendre — en robe, au milieu de l’émotion. <em>Avec nous, il n’en reste aucune.</em>',
-        en: 'Without a coordinator, the wedding day means dozens of decisions — in your dress, in the middle of the emotion. <em>With us, there are none left.</em>',
-        ru: 'Без координатора день свадьбы — это десятки решений, которые приходится принимать в платье и на эмоциях. <em>С нами их не остаётся.</em>',
+        en: 'Without a coordinator, the wedding day means dozens of decisions — in your wedding dress, with emotions running high. <em>With us, you don’t have to make a single one.</em>',
+        ru: 'Без координатора день свадьбы — это десятки решений, которые приходится принимать в платье и на эмоциях. <em>С нами вам не придётся решать ничего.</em>',
       }, l),
     },
     {
@@ -153,7 +153,7 @@ export const vendors = {
       t: 'intro',
       text: pick({
         fr: 'Inutile de chercher au hasard sur Internet. Nous avons vérifié, sélectionné et négocié pour vous : notre carnet est le fruit de <em>quatorze ans d’expérience</em>.',
-        en: 'No need to search blindly online. We have checked, selected and negotiated for you: our book is the result of <em>fourteen years of experience</em>.',
+        en: 'No need to search blindly online. We have checked, selected and negotiated for you: our network is the result of <em>fourteen years of experience</em>.',
         ru: 'Не нужно искать вслепую в интернете. Мы проверили, отобрали и договорились за вас: наша база — результат <em>четырнадцати лет опыта</em>.',
       }, l),
     },
@@ -170,7 +170,7 @@ export const vendors = {
     {
       t: 'features', tone: 'ivory',
       eyebrow: pick({ fr: 'Notre sélection', en: 'How we choose', ru: 'Как мы выбираем' }, l),
-      title: pick({ fr: 'Le label <em>Agence Chance</em>', en: 'The <em>Agence Chance</em> label', ru: 'Знак качества <em>Agence Chance</em>' }, l),
+      title: pick({ fr: 'Le label <em>Agence Chance</em>', en: 'The <em>Agence Chance</em> standard', ru: 'Знак качества <em>Agence Chance</em>' }, l),
       items: pick({
         fr: [['Connus personnellement', 'Nous les avons vus travailler, sous pression, à de nombreuses reprises.'], ['À l’écoute', 'Pas de poses imposées ni de palettes toutes faites : votre mariage, pas le leur.'], ['Budgets négociés', 'Nous négocions, réaffectons, optimisons — souvent en formules groupées.'], ['Votre langue', 'Si votre mère ne parle que russe, la maquilleuse la comprendra.']],
         en: [['Personally known', 'We have seen them work, under pressure, many times.'], ['They listen', 'No imposed poses or ready-made palettes: your wedding, not theirs.'], ['Negotiated budgets', 'We negotiate, reallocate, optimise — often as packages.'], ['Your language', 'If your mother only speaks Russian, the make-up artist will understand her.']],
@@ -179,7 +179,7 @@ export const vendors = {
     },
     {
       t: 'cards', layout: 'four',
-      eyebrow: pick({ fr: 'Notre carnet', en: 'Our book', ru: 'Наша база' }, l),
+      eyebrow: pick({ fr: 'Notre carnet', en: 'Our network', ru: 'Наша база' }, l),
       title: pick({ fr: 'Ceux qui <em>font la magie</em>', en: 'The people who <em>make the magic</em>', ru: 'Те, кто <em>создаёт волшебство</em>' }, l),
       items: [
         { image: '202510-2h7a6718', title: pick({ fr: 'Photographes', en: 'Photographers', ru: 'Фотографы' }, l), text: pick({ fr: 'Fine art, reportage, éditorial — la lumière et l’émotion.', en: 'Fine art, documentary, editorial — light and emotion.', ru: 'Fine art, репортаж, editorial — свет и эмоции.' }, l), href: '#contact' },
@@ -253,7 +253,7 @@ export const forTwo = pkgPage({
   lead: { fr: 'La beauté d’un mariage à Paris, sans les contraintes ni la foule.', en: 'The beauty of a Paris wedding, without the hassle or the crowd.', ru: 'Красота свадьбы в Париже — без хлопот и толпы гостей.' },
   intro: {
     fr: 'Une cérémonie symbolique en plein air, un discours qui raconte <em>votre histoire</em>, Paris en toile de fond. Pour deux — et jusqu’à dix proches.',
-    en: 'A symbolic outdoor ceremony, a speech that tells <em>your story</em>, Paris as the backdrop. For two — and up to ten loved ones.',
+    en: 'A symbolic outdoor ceremony, a speech that tells <em>your story</em>, with Paris as the backdrop. For two — and up to ten loved ones.',
     ru: 'Выездная церемония под открытым небом, речь о <em>вашей истории</em>, Париж вокруг. Для двоих — и до десяти близких.',
   },
   stepsTitle: { fr: 'Votre journée', en: 'Your day', ru: 'Ваш день' },
@@ -279,17 +279,17 @@ export const forTwo = pkgPage({
 export const anniversary = pkgPage({
   image: '202510-yubiley-verhnyaya', image2: '202510-img-7822',
   eyebrow: { fr: 'Anniversaire de mariage', en: 'Wedding anniversary', ru: 'Годовщина свадьбы' },
-  title: { fr: 'Se dire <em>« oui »</em> à nouveau', en: 'Say <em>“yes”</em> again', ru: 'Сказать <em>«да»</em> снова' },
+  title: { fr: 'Se dire <em>« oui »</em> à nouveau', en: 'Say <em>“I do”</em> again', ru: 'Сказать <em>«да»</em> снова' },
   lead: { fr: 'Un an, cinq ans ou vingt-cinq ans : revivre votre grand jour au cœur de Paris.', en: 'One, five or twenty-five years: relive your big day in the heart of Paris.', ru: 'Год, пять или двадцать пять лет — заново прожить свой главный день в сердце Парижа.' },
   intro: {
     fr: 'Préparatifs à l’hôtel, renouvellement des vœux en plein air, dîner face à la tour Eiffel. <em>L’amour, toujours le même.</em>',
-    en: 'Getting ready at the hotel, renewing your vows outdoors, dinner facing the Eiffel Tower. <em>Love, just the same.</em>',
+    en: 'Getting ready at the hotel, renewing your vows outdoors, dinner facing the Eiffel Tower. <em>The same love as ever.</em>',
     ru: 'Сборы в отеле, обновление клятв под открытым небом, ужин с видом на Эйфелеву башню. <em>Любовь — всё та же.</em>',
   },
   stepsTitle: { fr: 'Votre journée', en: 'Your day', ru: 'Ваш день' },
   steps: {
     fr: [['Préparatifs', 'Coiffure et maquillage à l’hôtel, le photographe vous rejoint.'], ['First look', 'Les retrouvailles, les rires, les émotions sincères.'], ['Les vœux', 'Maître de cérémonie et violoniste dans un lieu parisien choisi.'], ['Le dîner', 'Restaurant avec vue sur la tour Eiffel, une coupe de champagne.']],
-    en: [['Getting ready', 'Hair and make-up at the hotel; the photographer joins you.'], ['First look', 'Reunion, laughter, sincere emotion.'], ['The vows', 'Celebrant and violinist at a chosen Paris location.'], ['Dinner', 'A restaurant with an Eiffel Tower view and a glass of champagne.']],
+    en: [['Getting ready', 'Hair and make-up at the hotel; the photographer joins you.'], ['First look', 'Seeing each other, laughter, sincere emotion.'], ['The vows', 'Celebrant and violinist at a chosen Paris location.'], ['Dinner', 'A restaurant with an Eiffel Tower view and a glass of champagne.']],
     ru: [['Сборы', 'Причёска и макияж в отеле, к вам присоединяется фотограф.'], ['First look', 'Встреча, смех, искренние эмоции.'], ['Клятвы', 'Ведущий и скрипачка в выбранном месте Парижа.'], ['Ужин', 'Ресторан с видом на Эйфелеву башню и бокал шампанского.']],
   },
   price: { fr: 'dès 4 500 €', en: 'from €4,500', ru: 'от 4 500 €' },

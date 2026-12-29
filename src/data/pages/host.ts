@@ -6,7 +6,7 @@ const t = {
   en: {
     hero: 'Wedding Host',
     langs: 'Russian · French · English',
-    intro: 'A wedding host is an essential part of a wedding reception when at least one of the partners is Russian-speaking. They bring cultures and guests together, ensuring that everyone feels included and that the celebration flows naturally.',
+    intro: 'When at least one of you is Russian-speaking, a wedding host is an essential part of the reception. They bring cultures and guests together, ensuring that everyone feels included and that the celebration flows naturally.',
     whyEyebrow: 'Why a wedding host?',
     why: [
       ['Translation of Speeches', 'Making speeches and important moments accessible to guests who speak different languages.'],
@@ -46,11 +46,11 @@ const t = {
   ru: {
     hero: 'Ведущая на свадьбу',
     langs: 'Русский · Французский · Английский',
-    intro: 'Ведущий — важная часть свадебного банкета, если хотя бы один из молодожёнов говорит по-русски. Он объединяет культуры и гостей, чтобы каждый чувствовал себя частью праздника, а вечер шёл легко и естественно.',
+    intro: 'Если хотя бы один из молодожёнов говорит по-русски, без ведущего на банкете не обойтись. Он объединяет культуры и гостей, чтобы каждый чувствовал себя частью праздника, а вечер шёл легко и естественно.',
     whyEyebrow: 'Зачем нужен ведущий?',
     why: [
       ['Перевод речей', 'Речи и важные моменты праздника становятся понятны гостям, говорящим на разных языках.'],
-      ['Комфорт гостей', 'Родственники и гости из разных стран чувствуют себя желанными, вовлечёнными и непринуждённо на протяжении всего праздника.'],
+      ['Комфорт гостей', 'Родственники и гости из разных стран весь праздник чувствуют себя желанными гостями и легко включаются в происходящее.'],
       ['Программа вечера', 'Ведущая задаёт тон банкету, знакомит и объединяет гостей из разных стран и вплетает в праздник славянские традиции.'],
     ],
     name: 'Татьяна Шанс',

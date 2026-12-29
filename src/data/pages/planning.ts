@@ -21,7 +21,7 @@ const t = {
     extrasEyebrow: 'In-house additional services',
     extras: [
       ['Art Direction', 'From €1,000', ul(['Personalised concept creation', 'Event identity (logo visualisation and zoning)', 'Selection and supervision of decoration and floristry', 'Scenography and event production', 'Technical direction', 'Wedding stationery'])],
-      ['Wedding Celebrant', 'From €1,000', '<p>Personalised celebrant services for your wedding ceremony.</p>'],
+      ['Wedding Celebrant', 'From €1,000', '<p>A personalised wedding ceremony led by our celebrant.</p>'],
       ['Wedding Host', 'From €2,000', '<p>Professional multilingual hosting in three languages: English, French and Russian.</p>'],
     ],
     alts: ['Bride holding a burgundy chrysanthemum', 'Wedding celebrant reading the ceremony in a château garden', 'Multilingual wedding host'],

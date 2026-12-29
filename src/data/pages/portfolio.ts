@@ -190,7 +190,7 @@ const couples: Couple[] = [
       ],
       en: [
         'Jasmine and Ramil dreamt of a themed wedding in Paris, in the luxury and artistry of the Roaring Twenties.',
-        'A journey back in time, from 2025 to 1925: an artistic salon in the spirit of 1920s Paris, followed by dinner in a gastronomic restaurant.',
+        'A journey back in time, from 2025 to 1925: an artistic salon in the spirit of 1920s Paris, followed by dinner in a fine-dining restaurant.',
       ],
       ru: [
         'Жасмин и Рамиль мечтали о тематической свадьбе в Париже — в атмосфере роскоши и артистизма «безумных двадцатых».',

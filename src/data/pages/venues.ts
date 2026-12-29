@@ -47,15 +47,15 @@ const venues: Venue[] = [
       en: 'A listed 16th-century château with period suites and a 22-hectare park.',
       ru: 'Замок XVI века, исторический памятник, старинные сьюты и парк 22 гектара.',
     },
-    introEyebrow: { fr: 'Historique', en: 'Historical', ru: 'История' },
+    introEyebrow: { fr: 'Histoire', en: 'History', ru: 'История' },
     intro: {
       fr: 'Une occasion rare de s’immerger dans l’art de vivre des XVIe–XVIIIe siècles.',
       en: 'A rare opportunity to immerse yourself in the art of living of the 16th–18th centuries.',
-      ru: 'Редкая возможность погрузиться в art de vivre XVI–XVIII веков.',
+      ru: 'Редкая возможность погрузиться в атмосферу и образ жизни XVI–XVIII веков.',
     },
     facts: {
       fr: ['Château du XVIe siècle, Monument historique', '<em>Suites historiques des XVIIe et XVIIIe siècles pour les préparatifs des mariés</em>', 'Parc privé de 22 hectares', '<em>Chapelle privée pour une cérémonie symbolique</em>', 'Réceptions jusqu’à 300 invités', 'Hébergement jusqu’à 45 personnes', 'À seulement 1 h 30 de Paris, Dieppe ou Caen'],
-      en: ['16th-century château, listed historic monument', '<em>Historic 17th and 18th-century suites for the bride and groom’s preparations</em>', 'Private 22-hectare park', '<em>Private chapel for a symbolic ceremony</em>', 'Receptions for up to 300 guests', 'On-site accommodation for up to 45', 'Just 1h30 from Paris, Dieppe or Caen'],
+      en: ['16th-century château, listed historic monument', '<em>Historic 17th and 18th-century suites for the bride and groom’s preparations</em>', 'Private 22-hectare park', '<em>Private chapel for a symbolic ceremony</em>', 'Receptions for up to 300 guests', 'On-site accommodation for up to 45 guests', 'Just 1h30 from Paris, Dieppe or Caen'],
       ru: ['Замок XVI века, памятник истории', '<em>Исторические сьюты XVII–XVIII веков для сборов жениха и невесты</em>', 'Частный парк 22 гектара', '<em>Собственная часовня для выездной церемонии</em>', 'Банкет до 300 гостей', 'Проживание до 45 человек', 'Всего 1,5 часа от Парижа, Дьеппа или Кана'],
     },
     split: {
@@ -64,7 +64,7 @@ const venues: Venue[] = [
       text: {
         fr: ['Ce château familial, remarquablement entretenu, offre une atmosphère chaleureuse et accueillante. Il s’en dégage une élégance discrète et rare — authentique, simple et raffinée à la fois, avec un véritable sens de l’art de vivre.'],
         en: ['This is a family-run château, exceptionally well maintained and filled with a warm, welcoming atmosphere. It has a rare sense of understated elegance — authentic, simple yet refined, with a genuine appreciation for the art of living.'],
-        ru: ['Это семейный замок, в прекрасном состоянии и с тёплой, гостеприимной атмосферой. В нём чувствуется редкая сдержанная элегантность — подлинная, простая и в то же время утончённая, с настоящим вкусом к art de vivre.'],
+        ru: ['Это семейный замок, в прекрасном состоянии и с тёплой, гостеприимной атмосферой. В нём чувствуется редкая сдержанная элегантность — подлинная, простая и в то же время утончённая, с настоящим вкусом к жизни.'],
       },
     },
     credit: { fr: 'Vidéo : Volodymyr Gerashchenko · Photos : Fox Slav', en: 'Video: Volodymyr Gerashchenko · Photos: Fox Slav', ru: 'Видео: Volodymyr Gerashchenko · Фото: Fox Slav' },
@@ -75,7 +75,7 @@ const venues: Venue[] = [
     card: 'chateau-bouffemont-aerial',
     hero: 'bouffemont-facade',
     name: 'Château Bouffémont',
-    tagline: { fr: 'Aux portes de Paris', en: 'At the gates of Paris', ru: 'У ворот Парижа' },
+    tagline: { fr: 'Aux portes de Paris', en: 'Just outside Paris', ru: 'Рядом с Парижем' },
     hub: {
       fr: 'Élégant château du XIXe siècle, entre grandeur historique et luxe contemporain.',
       en: 'Elegant 19th-century château blending historic grandeur with contemporary luxury.',
@@ -94,7 +94,7 @@ const venues: Venue[] = [
     },
     facts: {
       fr: ['Château Belle Époque <em>à 30 minutes de Paris</em>', '<em>Escaliers monumentaux iconiques</em>', 'Salons spacieux et parc pour une cérémonie en extérieur', 'Esthétique mode et éditoriale', 'Réceptions jusqu’à 150 invités', 'Hébergement sur place jusqu’à 30 personnes'],
-      en: ['Belle Époque château <em>30 minutes from Paris</em>', '<em>Iconic monumental staircases</em>', 'Spacious salons and a park for an outdoor ceremony', 'Fashion and editorial aesthetic', 'Receptions for up to 150 guests', 'On-site accommodation for up to 30'],
+      en: ['Belle Époque château <em>30 minutes from Paris</em>', '<em>Iconic monumental staircases</em>', 'Spacious salons and a park for an outdoor ceremony', 'Fashion and editorial aesthetic', 'Receptions for up to 150 guests', 'On-site accommodation for up to 30 guests'],
       ru: ['Замок Belle Époque <em>в 30 минутах от Парижа</em>', '<em>Знаменитые монументальные лестницы</em>', 'Просторные салоны и парк для церемонии на улице', 'Эстетика fashion и editorial', 'Банкет до 150 гостей', 'Проживание до 30 человек'],
     },
     split: {
@@ -103,7 +103,7 @@ const venues: Venue[] = [
       text: {
         fr: ['Le château offre une expérience de mariage complète et soigneusement pensée, alliant la grandeur d’un domaine français au confort et au service d’un hôtel de luxe. Sa proximité avec Paris et l’aéroport Charles-de-Gaulle le rend aussi particulièrement pratique pour les invités internationaux qui viennent en France.'],
         en: ['The château offers a complete and beautifully curated wedding experience, combining the grandeur of a French estate with the comfort and service of a luxury hotel. Its proximity to Paris and Charles de Gaulle Airport also makes it particularly convenient for international guests travelling to France.'],
-        ru: ['Замок предлагает цельный, продуманный до деталей свадебный опыт: величие французского поместья в сочетании с комфортом и сервисом роскошного отеля. Близость к Парижу и аэропорту Шарль-де-Голль делает его особенно удобным для гостей, прилетающих во Францию из других стран.'],
+        ru: ['В замке всё продумано для свадьбы: величие французского поместья в сочетании с комфортом и сервисом роскошного отеля. Близость к Парижу и аэропорту Шарль-де-Голль делает его особенно удобным для гостей, прилетающих во Францию из других стран.'],
       },
     },
     credit: { fr: 'Vidéo : Keeley Wedding Films · Photos : Demi’s Design', en: 'Video: Keeley Wedding Films · Photos: Demi’s Design', ru: 'Видео: Keeley Wedding Films · Фото: Demi’s Design' },
@@ -128,9 +128,9 @@ const venues: Venue[] = [
     },
     introEyebrow: { fr: 'Hospitalité', en: 'Hospitality', ru: 'Гостеприимство' },
     intro: {
-      fr: 'Un domaine de château historique offrant un hébergement hôtelier prestigieux pour tous vos invités, avec l’espace et le confort nécessaires pour vivre ensemble un week-end de mariage immersif.',
-      en: 'A historic château estate offering prestigious hotel accommodation for all your guests, with the space and comfort to enjoy an immersive wedding weekend together.',
-      ru: 'Историческое поместье с замком и престижным гостиничным размещением для всех ваших гостей — достаточно простора и комфорта, чтобы вместе провести свадебный уикенд с полным погружением.',
+      fr: 'Un domaine de château historique offrant un hébergement hôtelier prestigieux pour tous vos invités, avec tout l’espace et le confort nécessaires pour partager pleinement un week-end de mariage.',
+      en: 'A historic château estate offering prestigious hotel accommodation for all your guests, with all the space and comfort you need to share an entire wedding weekend.',
+      ru: 'Историческое поместье с замком и престижным гостиничным размещением для всех ваших гостей — здесь достаточно простора и комфорта, чтобы провести вместе весь свадебный уикенд.',
     },
     factsImage: 'aveny-bride-roses',
     facts: {
@@ -177,9 +177,9 @@ export const venuesHub = {
       t: 'intro',
       eyebrow: { fr: 'La sélection Agence Chance', en: 'Agence Chance selection', ru: 'Подборка Agence Chance' }[l],
       text: {
-        fr: '<p>Chaque lieu de notre sélection est choisi autant pour sa <em>beauté</em> que pour <em>l’expérience</em> qu’il offre à nos invités internationaux.</p><p>Notre sélection réunit des propriétés d’exception à Paris et en Normandie, tout en restant ouverte à des lieux remarquables partout en France, selon la vision de votre mariage.</p>',
-        en: '<p>Every venue in our selection is chosen as much for its <em>beauty</em> as for the <em>experience</em> it offers our international guests.</p><p>Our selection features exceptional properties in Paris and Normandy, while remaining open to remarkable venues throughout France, depending on your wedding vision.</p>',
-        ru: '<p>Каждую площадку в нашей подборке мы выбираем не только за <em>красоту</em>, но и за <em>впечатления</em>, которые она дарит нашим гостям из разных стран.</p><p>В подборке — исключительные места в Париже и Нормандии, но мы открыты и другим замечательным площадкам по всей Франции, в зависимости от того, какой вы видите свою свадьбу.</p>',
+        fr: '<p>Chaque lieu de notre sélection est choisi autant pour sa <em>beauté</em> que pour <em>l’expérience</em> qu’il offre à nos invités internationaux.</p><p>Notre sélection réunit des propriétés d’exception près de Paris et en Normandie, tout en restant ouverte à des lieux remarquables partout en France, selon la vision de votre mariage.</p>',
+        en: '<p>Every venue in our selection is chosen as much for its <em>beauty</em> as for the <em>experience</em> it offers our international guests.</p><p>Our selection features exceptional properties near Paris and in Normandy, while remaining open to remarkable venues throughout France, depending on your wedding vision.</p>',
+        ru: '<p>Каждую площадку в нашей подборке мы выбираем не только за <em>красоту</em>, но и за <em>впечатления</em>, которые она дарит нашим гостям из разных стран.</p><p>В подборке — исключительные места под Парижем и в Нормандии, но мы открыты и другим замечательным площадкам по всей Франции, в зависимости от того, какой вы видите свою свадьбу.</p>',
       }[l],
     },
     ...cards.map((v, i): Block => ({
