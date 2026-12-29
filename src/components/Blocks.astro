@@ -328,7 +328,7 @@ const playLabel = { fr: 'Lire la vidéo', en: 'Play video', ru: 'Смотрет�
     case 'cta':
       return (
         <section class="blk-cta on-dark">
-          <div class="blk-cta__media"><Img base={b.image} alt="" position={b.position} /></div>
+          <div class="blk-cta__media"><Img base={b.image} alt="" sizes="(max-width: 760px) 135vh, 100vw" position={b.position} /></div>
           <div class="blk-cta__veil"></div>
           <div class="wrap wrap--text center blk-cta__body reveal">
             {b.eyebrow && <p class="eyebrow eyebrow--rule">{b.eyebrow}</p>}

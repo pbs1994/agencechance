@@ -8,6 +8,8 @@ type G = keyof typeof galleries;
 type Couple = {
   key: 'galina' | 'boryslava' | 'alla' | 'clara' | 'valeriia' | 'ekaterina' | 'maria' | 'jasmine' | 'veronica';
   cover: string;
+  /** landscape hero photo on the wedding's own page, when it differs from the cover */
+  hero?: string;
   position?: string;
   name: T;
   /** location: shown on the portfolio hub and the 'next wedding' card */
@@ -181,6 +183,8 @@ const couples: Couple[] = [
   {
     key: 'jasmine',
     cover: '202510-1h2a5475',
+    hero: 'jasmine-ramil-cover',
+    position: '48% 35%',
     name: { fr: 'Jasmine & Ramil', en: 'Jasmine & Ramil', ru: 'Жасмин и Рамиль' },
     place: { fr: 'Paris – Plaza Athénée', en: 'Paris – Plaza Athénée', ru: 'Париж – Plaza Athénée' },
     story: {
@@ -233,9 +237,9 @@ export const portfolio = {
     image: 'clara-kevin-cover',
     position: '55.5% 25%',
     align: 'center',
-    fr: { title: heroTitle('Les mariages d’Agence Chance', 'Portfolio') },
-    en: { title: heroTitle('Weddings by Agence Chance', 'Portfolio') },
-    ru: { title: heroTitle('Свадьбы Agence Chance', 'Портфолио') },
+    fr: { title: heroTitle('Portfolio') },
+    en: { title: heroTitle('Portfolio') },
+    ru: { title: heroTitle('Портфолио') },
   },
   blocks: (l: Lang): Block[] => [
     ...couples.map((c, i): Block => ({
@@ -250,7 +254,7 @@ export const portfolio = {
       tone: i % 2 === 1 ? 'ivory' : undefined,
       cta: { label: { fr: 'Voir le mariage', en: 'View the wedding', ru: 'Смотреть свадьбу' }[l], href: r(c.key, l) },
     })),
-    { t: 'cta', image: '202510-1h2a1901-retouched', title: common[l].plan, button: { label: common[l].planBtn, href: '#contact' } },
+    { t: 'cta', image: 'cta-tatiana', position: '70% 30%', title: common[l].plan, button: { label: common[l].planBtn, href: '#contact' } },
   ],
 } satisfies Omit<PageData, 'meta'> as unknown as PageData;
 
@@ -260,8 +264,11 @@ export const couplePages = Object.fromEntries(
     const next = couples[(i + 1) % couples.length];
     const page = {
       hero: {
-        image: c.cover,
+        image: c.hero ?? c.cover,
         position: c.position,
+        // a landscape hero is cropped to portrait on phones: this makes them load a larger file
+        mobileImage: c.hero,
+        mobilePosition: c.hero ? c.position : undefined,
         align: 'center',
         fr: { title: heroTitle(c.name.fr, c.heroLine?.fr) },
         en: { title: heroTitle(c.name.en, c.heroLine?.en) },
@@ -277,11 +284,12 @@ export const couplePages = Object.fromEntries(
           t: 'cards', eyebrow: common[l].next, layout: 'two',
           items: [
             { image: next.cover, title: next.name[l], meta: next.place[l], href: r(next.key, l) },
-            { image: '202510-portfolio-hab-verhnee-foto', title: common[l].all, href: r('portfolio', l) },
+            // Jasmine & Ramil's hero is this same photo: show another one there
+            { image: c.key === 'jasmine' ? 'clara-kevin-cover' : '202510-portfolio-hab-verhnee-foto', title: common[l].all, href: r('portfolio', l) },
           ],
           tone: 'ivory',
         },
-        { t: 'cta', image: '202510-1h2a1402-retouched', title: common[l].plan, button: { label: common[l].planBtn, href: '#contact' } },
+        { t: 'cta', image: 'cta-tatiana', position: '70% 30%', title: common[l].plan, button: { label: common[l].planBtn, href: '#contact' } },
       ],
     } as unknown as PageData;
     return [c.key, page];
