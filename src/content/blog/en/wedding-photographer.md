@@ -5,7 +5,7 @@ metaTitle: "Wedding photographer in France: prices and how to choose"
 description: "Wedding photographers in France: current prices, what you are paying for and how to choose the right one. Expert advice from Agence Chance."
 date: "2025-09-10"
 updated: "2025-10-27"
-cover: "202510-predlozhenie-ruki-i-serdca-verhnyaya"
+cover: "wedding-photographer-cover"
 legacyUrl: "/en/blog/information/wedding-photographer/"
 ---
 
@@ -15,7 +15,7 @@ Your wedding is one of the most important days of your life, and you will want t
 
 ### Professional equipment, the basis of quality
 
-![Wedding photographer. Agence Chance](/media/202509-russkie-na-mavrikii-17-1280.webp)
+![Photographer holding a professional camera](/media/wedding-photographer-camera-1280.webp)
 
 A good wedding photographer invests heavily in equipment, which has to be maintained and regularly renewed. Professional cameras, lenses of different focal lengths, lighting and backup gear add up to tens of thousands of euros.
 
@@ -47,7 +47,7 @@ Photographing a wedding means working with planners, florists and hosts. At the 
 
 ## How wedding photography is priced
 
-![Wedding photography in France. Agence Chance](/media/202509-russkie-na-mavrikii-20-1280.webp)
+![Wedding album on a table in a château](/media/wedding-photographer-album-1280.webp)
 
 ### What the price includes
 
@@ -101,7 +101,7 @@ Read reviews and ask other couples for recommendations. A modest price does not 
 
 ## Current trends in wedding photography
 
-![Wedding photo session. Agence Chance](/media/202509-russkie-na-mavrikii-19-1280.webp)
+![Photographer reviewing wedding photos on a camera and a laptop](/media/wedding-photographer-editing-1280.webp)
 
 Wedding photography is constantly evolving. According to [The Knot](https://www.theknot.com/), couples increasingly prefer a natural style that captures sincere emotions and gives an honest picture of the day.
 

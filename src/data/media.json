@@ -4505,5 +4505,46 @@
    1280,
    1920
   ]
+ },
+ "local:wedding-photographer-editing": {
+  "base": "wedding-photographer-editing",
+  "w": 1599,
+  "h": 984,
+  "widths": [
+   640,
+   1280,
+   1599
+  ]
+ },
+ "local:wedding-photographer-cover": {
+  "base": "wedding-photographer-cover",
+  "focus": "63% 0%",
+  "w": 1536,
+  "h": 1024,
+  "widths": [
+   640,
+   1280,
+   1536
+  ]
+ },
+ "local:wedding-photographer-camera": {
+  "base": "wedding-photographer-camera",
+  "w": 1536,
+  "h": 1024,
+  "widths": [
+   640,
+   1280,
+   1536
+  ]
+ },
+ "local:wedding-photographer-album": {
+  "base": "wedding-photographer-album",
+  "w": 1536,
+  "h": 1024,
+  "widths": [
+   640,
+   1280,
+   1536
+  ]
  }
 }

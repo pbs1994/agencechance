@@ -5,7 +5,7 @@ metaTitle: "Photographe de mariage : prix en France et conseils"
 description: "Photographe de mariage en France : tarifs actuels, ce que comprend le prix et comment bien choisir. Les conseils d’experts d’Agence Chance."
 date: "2025-09-10"
 updated: "2025-10-27"
-cover: "202510-predlozhenie-ruki-i-serdca-verhnyaya"
+cover: "wedding-photographer-cover"
 legacyUrl: "/fr/blog/info/photographe-de-mariage/"
 ---
 
@@ -15,7 +15,7 @@ Votre mariage est l’un des jours les plus importants de votre vie, et vous vou
 
 ### Un matériel professionnel, gage de qualité
 
-![Photographe de mariage. Agence Chance](/media/202509-russkie-na-mavrikii-17-1280.webp)
+![Photographe tenant un appareil photo professionnel](/media/wedding-photographer-camera-1280.webp)
 
 Un bon photographe investit des sommes importantes dans son matériel, qu’il doit entretenir et renouveler régulièrement. Boîtiers professionnels, objectifs de différentes focales, éclairage, matériel de secours : l’ensemble représente des dizaines de milliers d’euros.
 
@@ -47,7 +47,7 @@ Photographier un mariage, c’est travailler avec les organisateurs, les fleuris
 
 ## Comment se construit le tarif
 
-![Reportage photo de mariage en France. Agence Chance](/media/202509-russkie-na-mavrikii-20-1280.webp)
+![Album de mariage posé sur une table dans un château](/media/wedding-photographer-album-1280.webp)
 
 ### Ce que comprend la prestation
 
@@ -101,7 +101,7 @@ Lisez les avis et demandez conseil à d’autres couples. Un prix modéré n’e
 
 ## Les tendances actuelles
 
-![Séance photo de mariage. Agence Chance](/media/202509-russkie-na-mavrikii-19-1280.webp)
+![Photographe triant des photos de mariage sur son appareil et son ordinateur](/media/wedding-photographer-editing-1280.webp)
 
 La photographie de mariage évolue sans cesse. Selon [The Knot](https://www.theknot.com/), les couples préfèrent de plus en plus un style naturel, qui saisit les émotions sincères et restitue fidèlement la fête.
 
