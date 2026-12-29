@@ -26,7 +26,7 @@ const couples: Couple[] = [
     cover: 'galina-leo-cover',
     position: '70% 60%',
     name: { fr: 'Galina & Léo', en: 'Galina & Léo', ru: 'Галина и Лео' },
-    place: { fr: 'Strasbourg – Château d’Osthoffen', en: 'Strasbourg – Château d’Osthoffen', ru: 'Страсбург – Château d’Osthoffen' },
+    place: { fr: 'Château d’Osthoffen – Strasbourg', en: 'Château d’Osthoffen – Strasbourg', ru: 'Château d’Osthoffen – Страсбург' },
     heroLine: { fr: 'Mariage franco-russe', en: 'Franco-Russian wedding', ru: 'Франко-русская свадьба' },
     story: {
       fr: [
@@ -79,10 +79,10 @@ const couples: Couple[] = [
   },
   {
     key: 'clara',
-    cover: 'clara-kevin-cover',
-    position: '57% 25%',
+    cover: 'portfolio-hero-clara-kevin',
+    position: '57% 35%',
     name: { fr: 'Clara & Kevin', en: 'Clara & Kevin', ru: 'Клара и Кевин' },
-    place: { fr: 'Paris – Château Bouffémont', en: 'Paris – Château Bouffémont', ru: 'Париж – Château Bouffémont' },
+    place: { fr: 'Château Bouffémont – Paris', en: 'Château Bouffémont – Paris', ru: 'Château Bouffémont – Париж' },
     heroLine: { fr: 'Elopement en France', en: 'French elopement', ru: 'Elopement во Франции' },
     story: {
       fr: ['Un mariage intimiste au château, inspiré par l’élégance et les traditions des célébrations à la française.'],
@@ -101,7 +101,7 @@ const couples: Couple[] = [
     cover: 'alla-kirill-cover',
     position: '54% 40%',
     name: { fr: 'Alla & Kirill', en: 'Alla & Kirill', ru: 'Алла и Кирилл' },
-    place: { fr: 'Normandie – Château de Bonnemare', en: 'Normandy – Château de Bonnemare', ru: 'Нормандия – Château de Bonnemare' },
+    place: { fr: 'Château de Bonnemare – Normandie', en: 'Château de Bonnemare – Normandy', ru: 'Château de Bonnemare – Нормандия' },
     heroLine: { fr: 'Destination wedding russe', en: 'Russian destination wedding', ru: 'Русская destination wedding' },
     story: {
       fr: ['Un mariage intimiste au château, qui a réuni amis et famille venus d’Amsterdam et de toute l’Europe pour trois jours de célébration chaleureuse, au cœur de l’élégance et des traditions du mariage à la française.'],
@@ -120,7 +120,7 @@ const couples: Couple[] = [
     cover: 'valeriia-david-cover',
     position: '60% 40%',
     name: { fr: 'Valeriia & David', en: 'Valeriia & David', ru: 'Валерия и Давид' },
-    place: { fr: 'Près de Paris', en: 'Near Paris', ru: 'Под Парижем' },
+    place: { fr: 'Paris – Manoir privé', en: 'Paris – Private manor', ru: 'Париж – Частный особняк' },
     heroLine: { fr: 'Mariage juif-ukrainien', en: 'Jewish-Ukrainian wedding', ru: 'Еврейско-украинская свадьба' },
     story: {
       fr: ['Une joyeuse célébration d’une journée près de Paris, qui marie l’élégance des traditions du mariage à la française à des éléments forts des cultures ukrainienne et juive.'],
@@ -140,7 +140,7 @@ const couples: Couple[] = [
     // the couple sits right of centre: keep them in frame on phones
     position: '70% 35%',
     name: { fr: 'Ekaterina & Christoph', en: 'Ekaterina & Christoph', ru: 'Екатерина и Кристоф' },
-    place: { fr: 'Paris – Château de la Tour', en: 'Paris – Château de la Tour', ru: 'Париж – Château de la Tour' },
+    place: { fr: 'Château de la Tour – Paris', en: 'Château de la Tour – Paris', ru: 'Château de la Tour – Париж' },
     story: {
       fr: [
         'Un mariage multiculturel dans l’intimité d’un château aux portes de Paris, avec des invités venus de huit pays.',
@@ -161,7 +161,7 @@ const couples: Couple[] = [
     key: 'maria',
     cover: '202601-9p4a9802-resized',
     name: { fr: 'Maria & André', en: 'Maria & André', ru: 'Мария и Андрэ' },
-    place: { fr: 'Normandie – Château de Bonnemare', en: 'Normandy – Château de Bonnemare', ru: 'Нормандия – Château de Bonnemare' },
+    place: { fr: 'Château de Bonnemare – Normandie', en: 'Château de Bonnemare – Normandy', ru: 'Château de Bonnemare – Нормандия' },
     story: {
       fr: [
         'Un projet d’image qui résume notre approche du mariage clé en main dans un château : une journée pensée en détail, les traditions françaises et russophones, le confort des invités internationaux.',
@@ -198,9 +198,9 @@ const couples: Couple[] = [
       ],
     },
     credit: {
-      fr: 'Vidéo : Natalya Bogdanovska · Préparatifs, mairie et bar : Xenchik · Paris et dîner : Mila Shoot',
-      en: 'Video: Natalya Bogdanovska · Getting ready, town hall and bar: Xenchik · Paris and dinner: Mila Shoot',
-      ru: 'Видео: Natalya Bogdanovska · Сборы, мэрия и бар: Xenchik · Париж и ужин: Mila Shoot',
+      fr: 'Vidéo : Natalya Bogdanovska · Photos : Xenchik Wed',
+      en: 'Video: Natalya Bogdanovska · Photos: Xenchik Wed',
+      ru: 'Видео: Natalya Bogdanovska · Фото: Xenchik Wed',
     },
   },
   {
@@ -230,8 +230,8 @@ const heroTitle = (name: string, line = 'Agence Chance') => `<span class="hero__
 
 export const portfolio = {
   hero: {
-    image: 'portfolio-hero-clara-kevin',
-    position: '57% 35%',
+    image: 'clara-kevin-cover',
+    position: '55.5% 25%',
     align: 'center',
     fr: { title: heroTitle('Les mariages d’Agence Chance', 'Portfolio') },
     en: { title: heroTitle('Weddings by Agence Chance', 'Portfolio') },

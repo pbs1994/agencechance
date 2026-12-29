@@ -172,7 +172,7 @@ export const home = {
         weddings: [
           ['Galina & Léo', 'Mariage franco-russe', r('galina', l), 'galina-leo-cover'],
           ['Boryslava & Benjamin', 'Mariage germano-ukrainien', r('boryslava', l), 'boryslava-benjamin-cover'],
-          ['Clara & Kevin', 'Elopement en France', r('clara', l), 'clara-kevin-cover'],
+          ['Clara & Kevin', 'Elopement en France', r('clara', l), 'portfolio-hero-clara-kevin'],
           ['Alla & Kirill', 'Destination wedding russe', r('alla', l), 'alla-kirill-cover'],
           ['Valeriia & David', 'Près de Paris', r('valeriia', l), 'valeriia-david-cover'],
           ['Ekaterina & Christoph', 'Château · 8 pays', r('ekaterina', l), 'ekaterina-christoph-cover'],
@@ -237,7 +237,7 @@ export const home = {
         weddings: [
           ['Galina & Léo', 'Franco-Russian wedding', r('galina', l), 'galina-leo-cover'],
           ['Boryslava & Benjamin', 'German-Ukrainian wedding', r('boryslava', l), 'boryslava-benjamin-cover'],
-          ['Clara & Kevin', 'French elopement', r('clara', l), 'clara-kevin-cover'],
+          ['Clara & Kevin', 'French elopement', r('clara', l), 'portfolio-hero-clara-kevin'],
           ['Alla & Kirill', 'Russian destination wedding', r('alla', l), 'alla-kirill-cover'],
           ['Valeriia & David', 'Near Paris', r('valeriia', l), 'valeriia-david-cover'],
           ['Ekaterina & Christoph', 'Château · 8 countries', r('ekaterina', l), 'ekaterina-christoph-cover'],
@@ -302,7 +302,7 @@ export const home = {
         weddings: [
           ['Галина и Лео', 'Франко-русская свадьба', r('galina', l), 'galina-leo-cover'],
           ['Борислава и Бенджамин', 'Немецко-украинская свадьба', r('boryslava', l), 'boryslava-benjamin-cover'],
-          ['Клара и Кевин', 'Elopement во Франции', r('clara', l), 'clara-kevin-cover'],
+          ['Клара и Кевин', 'Elopement во Франции', r('clara', l), 'portfolio-hero-clara-kevin'],
           ['Алла и Кирилл', 'Русская destination wedding', r('alla', l), 'alla-kirill-cover'],
           ['Валерия и Давид', 'Под Парижем', r('valeriia', l), 'valeriia-david-cover'],
           ['Екатерина и Кристоф', 'Замок · 8 стран', r('ekaterina', l), 'ekaterina-christoph-cover'],
