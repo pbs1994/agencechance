@@ -88,10 +88,11 @@ fs.writeFileSync('public/.htaccess', ht.join('\n') + '\n');
 
 /* ---------------- vercel.json (previews) ---------------- */
 const vr = [
+  // trailingSlash: true adds the slash first, so every source must end with one
   { source: '/', destination: '/en/', permanent: true },
-  { source: '/:lang(fr|en|ru)/blog/:y(\\d{4})/:rest*', destination: '/:lang/blog/', permanent: true },
-  { source: '/:lang(fr|en|ru)/blog/page/:n', destination: '/:lang/blog/', permanent: true },
-  ...Object.entries(redirects).map(([from, to]) => ({ source: from.replace(/\/$/, ''), destination: to, permanent: true })),
+  { source: '/:lang(fr|en|ru)/blog/:y(\\d{4})/:rest*/', destination: '/:lang/blog/', permanent: true },
+  { source: '/:lang(fr|en|ru)/blog/page/:n/', destination: '/:lang/blog/', permanent: true },
+  ...Object.entries(redirects).map(([from, to]) => ({ source: from, destination: to, permanent: true })),
 ];
 const vercel = {
   $schema: 'https://openapi.vercel.sh/vercel.json',

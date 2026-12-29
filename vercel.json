@@ -8,697 +8,697 @@
       "permanent": true
     },
     {
-      "source": "/:lang(fr|en|ru)/blog/:y(\\d{4})/:rest*",
+      "source": "/:lang(fr|en|ru)/blog/:y(\\d{4})/:rest*/",
       "destination": "/:lang/blog/",
       "permanent": true
     },
     {
-      "source": "/:lang(fr|en|ru)/blog/page/:n",
+      "source": "/:lang(fr|en|ru)/blog/page/:n/",
       "destination": "/:lang/blog/",
       "permanent": true
     },
     {
-      "source": "/about",
+      "source": "/about/",
       "destination": "/ru/about-us/",
       "permanent": true
     },
     {
-      "source": "/blog/info/byudzhet-svadby-vo-francii",
+      "source": "/blog/info/byudzhet-svadby-vo-francii/",
       "destination": "/ru/blog/info/byudzhet-svadby-vo-francii/",
       "permanent": true
     },
     {
-      "source": "/blog/info/francuzskie-svadebnye-tradicii",
+      "source": "/blog/info/francuzskie-svadebnye-tradicii/",
       "destination": "/ru/blog/info/francuzskie-svadebnye-tradicii/",
       "permanent": true
     },
     {
-      "source": "/blog/info/godovschiny-svadeb",
+      "source": "/blog/info/godovschiny-svadeb/",
       "destination": "/ru/blog/info/godovschiny-svadeb/",
       "permanent": true
     },
     {
-      "source": "/blog/info/mariage-franco-russe",
+      "source": "/blog/info/mariage-franco-russe/",
       "destination": "/ru/blog/info/mariage-franco-russe/",
       "permanent": true
     },
     {
-      "source": "/blog/info/svadba-v-normandii",
+      "source": "/blog/info/svadba-v-normandii/",
       "destination": "/ru/blog/info/svadba-v-normandii/",
       "permanent": true
     },
     {
-      "source": "/blog/info/svadba-v-parizhe",
+      "source": "/blog/info/svadba-v-parizhe/",
       "destination": "/ru/blog/info/svadba-v-parizhe/",
       "permanent": true
     },
     {
-      "source": "/blog/info/svadebnye-platya",
+      "source": "/blog/info/svadebnye-platya/",
       "destination": "/ru/blog/info/svadebnye-platya/",
       "permanent": true
     },
     {
-      "source": "/blog/info/svadebnye-pricheski",
+      "source": "/blog/info/svadebnye-pricheski/",
       "destination": "/ru/blog/info/svadebnye-pricheski/",
       "permanent": true
     },
     {
-      "source": "/blog/info/svadebnyj-fotograf",
+      "source": "/blog/info/svadebnyj-fotograf/",
       "destination": "/ru/blog/info/svadebnyj-fotograf/",
       "permanent": true
     },
     {
-      "source": "/blog/info/svidetel-na-svadbe",
+      "source": "/blog/info/svidetel-na-svadbe/",
       "destination": "/ru/blog/info/svidetel-na-svadbe/",
       "permanent": true
     },
     {
-      "source": "/blog/info/tajming-svadebnogo-dnya",
+      "source": "/blog/info/tajming-svadebnogo-dnya/",
       "destination": "/ru/blog/info/tajming-svadebnogo-dnya/",
       "permanent": true
     },
     {
-      "source": "/blog/info/vedushchij-na-svadbu",
+      "source": "/blog/info/vedushchij-na-svadbu/",
       "destination": "/ru/blog/info/vedushchij-na-svadbu/",
       "permanent": true
     },
     {
-      "source": "/blog/info/zachem-nuzhen-organizator-svadby",
+      "source": "/blog/info/zachem-nuzhen-organizator-svadby/",
       "destination": "/ru/blog/info/zachem-nuzhen-organizator-svadby/",
       "permanent": true
     },
     {
-      "source": "/contacts",
+      "source": "/contacts/",
       "destination": "/ru/",
       "permanent": true
     },
     {
-      "source": "/cookies",
+      "source": "/cookies/",
       "destination": "/ru/cookies/",
       "permanent": true
     },
     {
-      "source": "/en/about",
+      "source": "/en/about/",
       "destination": "/en/about-us/",
       "permanent": true
     },
     {
-      "source": "/en/blog/2025/04/09",
+      "source": "/en/blog/2025/04/09/",
       "destination": "/en/blog/",
       "permanent": true
     },
     {
-      "source": "/en/blog/2025/04/23",
+      "source": "/en/blog/2025/04/23/",
       "destination": "/en/blog/",
       "permanent": true
     },
     {
-      "source": "/en/blog/2025/05/06",
+      "source": "/en/blog/2025/05/06/",
       "destination": "/en/blog/",
       "permanent": true
     },
     {
-      "source": "/en/blog/2025/05/14",
+      "source": "/en/blog/2025/05/14/",
       "destination": "/en/blog/",
       "permanent": true
     },
     {
-      "source": "/en/blog/2025/05/21",
+      "source": "/en/blog/2025/05/21/",
       "destination": "/en/blog/",
       "permanent": true
     },
     {
-      "source": "/en/blog/2025/05/27",
+      "source": "/en/blog/2025/05/27/",
       "destination": "/en/blog/",
       "permanent": true
     },
     {
-      "source": "/en/blog/2025/06/19",
+      "source": "/en/blog/2025/06/19/",
       "destination": "/en/blog/",
       "permanent": true
     },
     {
-      "source": "/en/blog/2025/07/15",
+      "source": "/en/blog/2025/07/15/",
       "destination": "/en/blog/",
       "permanent": true
     },
     {
-      "source": "/en/blog/2025/08/14",
+      "source": "/en/blog/2025/08/14/",
       "destination": "/en/blog/",
       "permanent": true
     },
     {
-      "source": "/en/blog/2025/09/10",
+      "source": "/en/blog/2025/09/10/",
       "destination": "/en/blog/",
       "permanent": true
     },
     {
-      "source": "/en/blog/2025/11/23",
+      "source": "/en/blog/2025/11/23/",
       "destination": "/en/blog/",
       "permanent": true
     },
     {
-      "source": "/en/blog/2025/11/25",
+      "source": "/en/blog/2025/11/25/",
       "destination": "/en/blog/",
       "permanent": true
     },
     {
-      "source": "/en/blog/2025/12/03",
+      "source": "/en/blog/2025/12/03/",
       "destination": "/en/blog/",
       "permanent": true
     },
     {
-      "source": "/en/blog/2025/12/08",
+      "source": "/en/blog/2025/12/08/",
       "destination": "/en/blog/",
       "permanent": true
     },
     {
-      "source": "/en/blog/2026/02/05",
+      "source": "/en/blog/2026/02/05/",
       "destination": "/en/blog/",
       "permanent": true
     },
     {
-      "source": "/en/blog/2026/07/09",
+      "source": "/en/blog/2026/07/09/",
       "destination": "/en/blog/",
       "permanent": true
     },
     {
-      "source": "/en/blog/2026/08/06",
+      "source": "/en/blog/2026/08/06/",
       "destination": "/en/blog/",
       "permanent": true
     },
     {
-      "source": "/en/blog/2026/09/28",
+      "source": "/en/blog/2026/09/28/",
       "destination": "/en/blog/",
       "permanent": true
     },
     {
-      "source": "/en/blog/2026/10/29",
+      "source": "/en/blog/2026/10/29/",
       "destination": "/en/blog/",
       "permanent": true
     },
     {
-      "source": "/en/blog/info/godovschiny-svadeb",
+      "source": "/en/blog/info/godovschiny-svadeb/",
       "destination": "/en/blog/information/wedding-anniversaries/",
       "permanent": true
     },
     {
-      "source": "/en/blog/info/zachem-nuzhen-organizator-svadby",
+      "source": "/en/blog/info/zachem-nuzhen-organizator-svadby/",
       "destination": "/en/blog/information/why-is-a-wedding-planner-needed/",
       "permanent": true
     },
     {
-      "source": "/en/blog/information/wedding-host-2",
+      "source": "/en/blog/information/wedding-host-2/",
       "destination": "/en/blog/information/wedding-host-guide/",
       "permanent": true
     },
     {
-      "source": "/en/blog/page/2",
+      "source": "/en/blog/page/2/",
       "destination": "/en/blog/",
       "permanent": true
     },
     {
-      "source": "/en/blog/page/3",
+      "source": "/en/blog/page/3/",
       "destination": "/en/blog/",
       "permanent": true
     },
     {
-      "source": "/en/chance-agency-copy",
+      "source": "/en/chance-agency-copy/",
       "destination": "/en/wedding-venues-france/",
       "permanent": true
     },
     {
-      "source": "/en/contacts",
+      "source": "/en/contacts/",
       "destination": "/en/",
       "permanent": true
     },
     {
-      "source": "/en/information",
+      "source": "/en/information/",
       "destination": "/en/blog/",
       "permanent": true
     },
     {
-      "source": "/en/information/page/2",
+      "source": "/en/information/page/2/",
       "destination": "/en/blog/",
       "permanent": true
     },
     {
-      "source": "/en/information/page/3",
+      "source": "/en/information/page/3/",
       "destination": "/en/blog/",
       "permanent": true
     },
     {
-      "source": "/en/leading",
+      "source": "/en/leading/",
       "destination": "/en/",
       "permanent": true
     },
     {
-      "source": "/en/services",
+      "source": "/en/services/",
       "destination": "/en/full-wedding-planning/",
       "permanent": true
     },
     {
-      "source": "/en/webinar",
+      "source": "/en/webinar/",
       "destination": "/en/",
       "permanent": true
     },
     {
-      "source": "/en/wedding-venues-france/chateau-bouffemont-wedding",
+      "source": "/en/wedding-venues-france/chateau-bouffemont-wedding/",
       "destination": "/en/wedding-venues-france/chateau-bouffemont/",
       "permanent": true
     },
     {
-      "source": "/en/wedding-venues-france/chateau-de-bonnemare-wedding",
+      "source": "/en/wedding-venues-france/chateau-de-bonnemare-wedding/",
       "destination": "/en/wedding-venues-france/chateau-de-bonnemare/",
       "permanent": true
     },
     {
-      "source": "/en/wedding-venues-france/la-grande-cascade-paris-wedding-diner",
+      "source": "/en/wedding-venues-france/la-grande-cascade-paris-wedding-diner/",
       "destination": "/en/wedding-venues-france/",
       "permanent": true
     },
     {
-      "source": "/en/wedding-venues-france/the-great-waterfall",
+      "source": "/en/wedding-venues-france/the-great-waterfall/",
       "destination": "/en/wedding-venues-france/",
       "permanent": true
     },
     {
-      "source": "/fr/about",
+      "source": "/fr/about/",
       "destination": "/fr/a-propos-de-nous/",
       "permanent": true
     },
     {
-      "source": "/fr/agence-chance-copy",
+      "source": "/fr/agence-chance-copy/",
       "destination": "/fr/lieux-de-mariage-en-france/",
       "permanent": true
     },
     {
-      "source": "/fr/blog/2025/04/09",
+      "source": "/fr/blog/2025/04/09/",
       "destination": "/fr/blog/",
       "permanent": true
     },
     {
-      "source": "/fr/blog/2025/04/23",
+      "source": "/fr/blog/2025/04/23/",
       "destination": "/fr/blog/",
       "permanent": true
     },
     {
-      "source": "/fr/blog/2025/05/06",
+      "source": "/fr/blog/2025/05/06/",
       "destination": "/fr/blog/",
       "permanent": true
     },
     {
-      "source": "/fr/blog/2025/05/14",
+      "source": "/fr/blog/2025/05/14/",
       "destination": "/fr/blog/",
       "permanent": true
     },
     {
-      "source": "/fr/blog/2025/05/21",
+      "source": "/fr/blog/2025/05/21/",
       "destination": "/fr/blog/",
       "permanent": true
     },
     {
-      "source": "/fr/blog/2025/05/27",
+      "source": "/fr/blog/2025/05/27/",
       "destination": "/fr/blog/",
       "permanent": true
     },
     {
-      "source": "/fr/blog/2025/06/19",
+      "source": "/fr/blog/2025/06/19/",
       "destination": "/fr/blog/",
       "permanent": true
     },
     {
-      "source": "/fr/blog/2025/07/15",
+      "source": "/fr/blog/2025/07/15/",
       "destination": "/fr/blog/",
       "permanent": true
     },
     {
-      "source": "/fr/blog/2025/08/14",
+      "source": "/fr/blog/2025/08/14/",
       "destination": "/fr/blog/",
       "permanent": true
     },
     {
-      "source": "/fr/blog/2025/09/10",
+      "source": "/fr/blog/2025/09/10/",
       "destination": "/fr/blog/",
       "permanent": true
     },
     {
-      "source": "/fr/blog/2025/11/23",
+      "source": "/fr/blog/2025/11/23/",
       "destination": "/fr/blog/",
       "permanent": true
     },
     {
-      "source": "/fr/blog/2025/11/25",
+      "source": "/fr/blog/2025/11/25/",
       "destination": "/fr/blog/",
       "permanent": true
     },
     {
-      "source": "/fr/blog/2025/12/03",
+      "source": "/fr/blog/2025/12/03/",
       "destination": "/fr/blog/",
       "permanent": true
     },
     {
-      "source": "/fr/blog/2025/12/08",
+      "source": "/fr/blog/2025/12/08/",
       "destination": "/fr/blog/",
       "permanent": true
     },
     {
-      "source": "/fr/blog/2026/02/05",
+      "source": "/fr/blog/2026/02/05/",
       "destination": "/fr/blog/",
       "permanent": true
     },
     {
-      "source": "/fr/blog/2026/07/09",
+      "source": "/fr/blog/2026/07/09/",
       "destination": "/fr/blog/",
       "permanent": true
     },
     {
-      "source": "/fr/blog/2026/08/06",
+      "source": "/fr/blog/2026/08/06/",
       "destination": "/fr/blog/",
       "permanent": true
     },
     {
-      "source": "/fr/blog/2026/09/28",
+      "source": "/fr/blog/2026/09/28/",
       "destination": "/fr/blog/",
       "permanent": true
     },
     {
-      "source": "/fr/blog/2026/10/29",
+      "source": "/fr/blog/2026/10/29/",
       "destination": "/fr/blog/",
       "permanent": true
     },
     {
-      "source": "/fr/blog/info/en-route-pour-le-mariage",
+      "source": "/fr/blog/info/en-route-pour-le-mariage/",
       "destination": "/fr/blog/info/animateur-de-mariage-franco-russe/",
       "permanent": true
     },
     {
-      "source": "/fr/blog/info/godovschiny-svadeb",
+      "source": "/fr/blog/info/godovschiny-svadeb/",
       "destination": "/fr/blog/info/anniversaires-de-mariage/",
       "permanent": true
     },
     {
-      "source": "/fr/blog/info/wedding-cake-france",
+      "source": "/fr/blog/info/wedding-cake-france/",
       "destination": "/fr/blog/info/gateau-de-mariage-france/",
       "permanent": true
     },
     {
-      "source": "/fr/blog/info/zachem-nuzhen-organizator-svadby",
+      "source": "/fr/blog/info/zachem-nuzhen-organizator-svadby/",
       "destination": "/fr/blog/info/pourquoi-faire-appel-a-un-organisateur-de-mariage/",
       "permanent": true
     },
     {
-      "source": "/fr/blog/page/2",
+      "source": "/fr/blog/page/2/",
       "destination": "/fr/blog/",
       "permanent": true
     },
     {
-      "source": "/fr/blog/page/3",
+      "source": "/fr/blog/page/3/",
       "destination": "/fr/blog/",
       "permanent": true
     },
     {
-      "source": "/fr/contacts",
+      "source": "/fr/contacts/",
       "destination": "/fr/",
       "permanent": true
     },
     {
-      "source": "/fr/full-wedding-planning",
+      "source": "/fr/full-wedding-planning/",
       "destination": "/fr/organisation-complete-dun-mariage/",
       "permanent": true
     },
     {
-      "source": "/fr/info",
+      "source": "/fr/info/",
       "destination": "/fr/blog/",
       "permanent": true
     },
     {
-      "source": "/fr/info/page/2",
+      "source": "/fr/info/page/2/",
       "destination": "/fr/blog/",
       "permanent": true
     },
     {
-      "source": "/fr/info/page/3",
+      "source": "/fr/info/page/3/",
       "destination": "/fr/blog/",
       "permanent": true
     },
     {
-      "source": "/fr/leading",
+      "source": "/fr/leading/",
       "destination": "/fr/",
       "permanent": true
     },
     {
-      "source": "/fr/lieux-de-mariage-en-france/chateau-bouffemont-wedding",
+      "source": "/fr/lieux-de-mariage-en-france/chateau-bouffemont-wedding/",
       "destination": "/fr/lieux-de-mariage-en-france/chateau-de-bouffemont/",
       "permanent": true
     },
     {
-      "source": "/fr/lieux-de-mariage-en-france/chateau-de-bonnemare-wedding",
+      "source": "/fr/lieux-de-mariage-en-france/chateau-de-bonnemare-wedding/",
       "destination": "/fr/lieux-de-mariage-en-france/chateau-de-bonnemare/",
       "permanent": true
     },
     {
-      "source": "/fr/lieux-de-mariage-en-france/la-grande-cascade-paris-wedding-diner",
+      "source": "/fr/lieux-de-mariage-en-france/la-grande-cascade-paris-wedding-diner/",
       "destination": "/fr/lieux-de-mariage-en-france/",
       "permanent": true
     },
     {
-      "source": "/fr/lieux-de-mariage-en-france/la-grande-cascade",
+      "source": "/fr/lieux-de-mariage-en-france/la-grande-cascade/",
       "destination": "/fr/lieux-de-mariage-en-france/",
       "permanent": true
     },
     {
-      "source": "/fr/services",
+      "source": "/fr/services/",
       "destination": "/fr/organisation-complete-dun-mariage/",
       "permanent": true
     },
     {
-      "source": "/fr/webinaire",
+      "source": "/fr/webinaire/",
       "destination": "/fr/",
       "permanent": true
     },
     {
-      "source": "/fr/wedding-host",
+      "source": "/fr/wedding-host/",
       "destination": "/fr/animateur-de-mariage/",
       "permanent": true
     },
     {
-      "source": "/full-wedding-planning",
+      "source": "/full-wedding-planning/",
       "destination": "/ru/full-wedding-planning/",
       "permanent": true
     },
     {
-      "source": "/leading",
+      "source": "/leading/",
       "destination": "/ru/",
       "permanent": true
     },
     {
-      "source": "/mentions-legales",
+      "source": "/mentions-legales/",
       "destination": "/ru/mentions-legales/",
       "permanent": true
     },
     {
-      "source": "/portfolio",
+      "source": "/portfolio/",
       "destination": "/ru/portfolio/",
       "permanent": true
     },
     {
-      "source": "/portfolio/ekaterina-and-christoph",
+      "source": "/portfolio/ekaterina-and-christoph/",
       "destination": "/ru/portfolio/ekaterina-and-christoph/",
       "permanent": true
     },
     {
-      "source": "/proposal-in-paris",
+      "source": "/proposal-in-paris/",
       "destination": "/ru/proposal-in-paris/",
       "permanent": true
     },
     {
-      "source": "/rgpd",
+      "source": "/rgpd/",
       "destination": "/ru/rgpd/",
       "permanent": true
     },
     {
-      "source": "/ru/agence-chance-copy",
+      "source": "/ru/agence-chance-copy/",
       "destination": "/ru/wedding-venues-france/",
       "permanent": true
     },
     {
-      "source": "/ru/blog/2025/04/09",
+      "source": "/ru/blog/2025/04/09/",
       "destination": "/ru/blog/",
       "permanent": true
     },
     {
-      "source": "/ru/blog/2025/04/23",
+      "source": "/ru/blog/2025/04/23/",
       "destination": "/ru/blog/",
       "permanent": true
     },
     {
-      "source": "/ru/blog/2025/05/06",
+      "source": "/ru/blog/2025/05/06/",
       "destination": "/ru/blog/",
       "permanent": true
     },
     {
-      "source": "/ru/blog/2025/05/14",
+      "source": "/ru/blog/2025/05/14/",
       "destination": "/ru/blog/",
       "permanent": true
     },
     {
-      "source": "/ru/blog/2025/05/21",
+      "source": "/ru/blog/2025/05/21/",
       "destination": "/ru/blog/",
       "permanent": true
     },
     {
-      "source": "/ru/blog/2025/05/27",
+      "source": "/ru/blog/2025/05/27/",
       "destination": "/ru/blog/",
       "permanent": true
     },
     {
-      "source": "/ru/blog/2025/06/19",
+      "source": "/ru/blog/2025/06/19/",
       "destination": "/ru/blog/",
       "permanent": true
     },
     {
-      "source": "/ru/blog/2025/07/15",
+      "source": "/ru/blog/2025/07/15/",
       "destination": "/ru/blog/",
       "permanent": true
     },
     {
-      "source": "/ru/blog/2025/08/14",
+      "source": "/ru/blog/2025/08/14/",
       "destination": "/ru/blog/",
       "permanent": true
     },
     {
-      "source": "/ru/blog/2025/09/10",
+      "source": "/ru/blog/2025/09/10/",
       "destination": "/ru/blog/",
       "permanent": true
     },
     {
-      "source": "/ru/blog/2025/11/23",
+      "source": "/ru/blog/2025/11/23/",
       "destination": "/ru/blog/",
       "permanent": true
     },
     {
-      "source": "/ru/blog/2025/11/25",
+      "source": "/ru/blog/2025/11/25/",
       "destination": "/ru/blog/",
       "permanent": true
     },
     {
-      "source": "/ru/blog/2025/12/03",
+      "source": "/ru/blog/2025/12/03/",
       "destination": "/ru/blog/",
       "permanent": true
     },
     {
-      "source": "/ru/blog/2025/12/08",
+      "source": "/ru/blog/2025/12/08/",
       "destination": "/ru/blog/",
       "permanent": true
     },
     {
-      "source": "/ru/blog/2026/02/05",
+      "source": "/ru/blog/2026/02/05/",
       "destination": "/ru/blog/",
       "permanent": true
     },
     {
-      "source": "/ru/blog/2026/07/09",
+      "source": "/ru/blog/2026/07/09/",
       "destination": "/ru/blog/",
       "permanent": true
     },
     {
-      "source": "/ru/blog/2026/08/06",
+      "source": "/ru/blog/2026/08/06/",
       "destination": "/ru/blog/",
       "permanent": true
     },
     {
-      "source": "/ru/blog/2026/09/28",
+      "source": "/ru/blog/2026/09/28/",
       "destination": "/ru/blog/",
       "permanent": true
     },
     {
-      "source": "/ru/blog/2026/10/29",
+      "source": "/ru/blog/2026/10/29/",
       "destination": "/ru/blog/",
       "permanent": true
     },
     {
-      "source": "/ru/blog/page/2",
+      "source": "/ru/blog/page/2/",
       "destination": "/ru/blog/",
       "permanent": true
     },
     {
-      "source": "/ru/blog/page/3",
+      "source": "/ru/blog/page/3/",
       "destination": "/ru/blog/",
       "permanent": true
     },
     {
-      "source": "/ru/contacts",
+      "source": "/ru/contacts/",
       "destination": "/ru/",
       "permanent": true
     },
     {
-      "source": "/ru/info",
+      "source": "/ru/info/",
       "destination": "/ru/blog/",
       "permanent": true
     },
     {
-      "source": "/ru/info/page/2",
+      "source": "/ru/info/page/2/",
       "destination": "/ru/blog/",
       "permanent": true
     },
     {
-      "source": "/ru/info/page/3",
+      "source": "/ru/info/page/3/",
       "destination": "/ru/blog/",
       "permanent": true
     },
     {
-      "source": "/ru/services",
+      "source": "/ru/services/",
       "destination": "/ru/full-wedding-planning/",
       "permanent": true
     },
     {
-      "source": "/ru/webinar",
+      "source": "/ru/webinar/",
       "destination": "/ru/",
       "permanent": true
     },
     {
-      "source": "/ru/wedding-venues-france/la-grande-cascade",
+      "source": "/ru/wedding-venues-france/la-grande-cascade/",
       "destination": "/ru/wedding-venues-france/",
       "permanent": true
     },
     {
-      "source": "/services",
+      "source": "/services/",
       "destination": "/ru/full-wedding-planning/",
       "permanent": true
     },
     {
-      "source": "/wedding-host",
+      "source": "/wedding-host/",
       "destination": "/ru/wedding-host/",
       "permanent": true
     },
     {
-      "source": "/wedding-vendors",
+      "source": "/wedding-vendors/",
       "destination": "/ru/wedding-vendors/",
       "permanent": true
     },
     {
-      "source": "/wedding-venues-france",
+      "source": "/wedding-venues-france/",
       "destination": "/ru/wedding-venues-france/",
       "permanent": true
     },
     {
-      "source": "/wedding-venues-france/chateau-bouffemont-wedding",
+      "source": "/wedding-venues-france/chateau-bouffemont-wedding/",
       "destination": "/ru/wedding-venues-france/chateau-bouffemont/",
       "permanent": true
     },
     {
-      "source": "/wedding-venues-france/chateau-de-bonnemare-wedding",
+      "source": "/wedding-venues-france/chateau-de-bonnemare-wedding/",
       "destination": "/ru/wedding-venues-france/chateau-de-bonnemare/",
       "permanent": true
     },
     {
-      "source": "/wedding-venues-france/la-grande-cascade-paris-wedding-diner",
+      "source": "/wedding-venues-france/la-grande-cascade-paris-wedding-diner/",
       "destination": "/ru/wedding-venues-france/",
       "permanent": true
     },
     {
-      "source": "/weekend-paris",
+      "source": "/weekend-paris/",
       "destination": "/ru/weekend-paris/",
       "permanent": true
     }
