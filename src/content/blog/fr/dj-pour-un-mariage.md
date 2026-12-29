@@ -29,6 +29,8 @@ Un professionnel vient avec son matériel : bonnes enceintes, table de mixage, m
 
 Un DJ habitué aux mariages en connaît tous les pièges : comment plaire à toutes les générations, comment tenir compte des particularités culturelles d’un mariage franco-russe, comment se coordonner avec le [wedding planner](/fr/blog/info/pourquoi-faire-appel-a-un-organisateur-de-mariage/) et les autres [prestataires](/fr/prestataires-de-mariage/), et comment s’insérer dans le [planning du jour J](/fr/blog/info/le-deroulement-de-la-journee-de-mariage/).
 
+![DJ à la table de mixage sur un bateau, près de la tour Eiffel](/media/wedding-dj-boat-1280.webp)
+
 ## DJ ou tamada : quelle différence ?
 
 Les couples qui ont des invités russophones hésitent souvent entre un DJ et un *tamada* traditionnel. Voici ce qui les distingue.
@@ -46,6 +48,8 @@ Cette formule est particulièrement appréciée pour les [mariages à Paris](/fr
 ### Le DJ-animateur : deux en un
 
 Certains DJ font aussi office d’animateur : ils annoncent les moments clés, coordonnent le programme et échangent avec les invités. C’est l’idéal pour un mariage intime ou pour un couple qui souhaite une formule moderne et moins formelle.
+
+![Animatrice de mariage au micro à côté de la DJ](/media/wedding-dj-host-1280.webp)
 
 ## Comment choisir son DJ, étape par étape
 
@@ -81,6 +85,8 @@ Le tarif varie selon l’expérience, la réputation, le nombre d’heures et le
 
 Vérifiez que le contrat mentionne la date exacte, les heures de début et de fin, ce qui est compris (matériel, éclairage, options), les conditions d’annulation et de remboursement, ainsi que les responsabilités de chacun.
 
+![Réglages sur la console d’une DJ](/media/wedding-dj-mixer-1280.webp)
+
 ## La musique : comment créer la playlist idéale
 
 Préparer la musique avec votre DJ est un travail créatif, et le résultat doit vous ressembler.
@@ -112,6 +118,8 @@ Certains DJ créent même des mix qui mêlent les deux cultures et donnent au ma
 ### Une bande-son personnelle
 
 Les meilleurs DJ aident les couples à créer une bande-son vraiment personnelle : la chanson de votre rencontre ou celle de votre [demande en mariage à Paris](/fr/proposition-a-paris/), les titres de votre [week-end romantique à Paris](/fr/week-end-a-paris/), les morceaux qui comptent pour vos familles, des remix de tubes avec vos prénoms ou la date du mariage.
+
+![Équipe de prestataires de mariage sur un bateau devant la tour Eiffel](/media/wedding-dj-team-1280.webp)
 
 ## La coordination avec les autres prestataires
 
@@ -148,6 +156,8 @@ Très en vogue : associer un DJ à des musiciens. Un saxophoniste sur le set du 
 ### La silent disco
 
 Si le bruit est limité, comme dans beaucoup de parcs et de bâtiments historiques, des casques sans fil permettent de danser jusqu’à l’aube sans déranger personne.
+
+![DJ de mariage derrière sa console](/media/wedding-dj-console-1280.webp)
 
 ## En résumé
 

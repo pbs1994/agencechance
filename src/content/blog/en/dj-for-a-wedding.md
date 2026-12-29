@@ -29,6 +29,8 @@ Professional DJs bring their own equipment: good speakers, a mixing desk, microp
 
 A DJ who knows weddings also knows the pitfalls: how to please guests of all ages, how to handle the cultural side of a French-Russian wedding, how to work with the [wedding planner](/en/blog/information/why-is-a-wedding-planner-needed/) and the other [vendors](/en/wedding-vendors/), and how to fit into the [wedding day timeline](/en/blog/information/wedding-day-timing/).
 
+![DJ at the mixing desk on a boat on the Seine, near the Eiffel Tower](/media/wedding-dj-boat-1280.webp)
+
 ## DJ or tamada: what’s the difference?
 
 Couples with Russian-speaking guests often hesitate between a DJ and a traditional *tamada*. Here is how they differ.
@@ -46,6 +48,8 @@ This format is especially popular for [weddings in Paris](/en/blog/information/w
 ### DJ and host in one
 
 Some DJs also act as host: they announce the key moments, keep the programme on track and talk to the guests. This is ideal for intimate weddings or for couples who want something modern and less formal.
+
+![Wedding host with a microphone next to the DJ](/media/wedding-dj-host-1280.webp)
 
 ## How to choose a wedding DJ, step by step
 
@@ -81,6 +85,8 @@ Prices vary according to experience, reputation, the number of hours and any ext
 
 Make sure the contract states the exact date, the start and finish times, what is included (equipment, lighting, extras), the cancellation and refund terms, and each party’s responsibilities.
 
+![DJ adjusting the controls on a mixing console](/media/wedding-dj-mixer-1280.webp)
+
 ## The music: how to create the perfect playlist
 
 Working on the music with your DJ is a creative process, and the result should reflect who you are as a couple.
@@ -112,6 +118,8 @@ Some DJs even create special mixes that blend the two cultures and give a French
 ### Making it personal
 
 The best DJs help couples create a truly personal soundtrack: the song that was playing when you met, or during your [proposal in Paris](/en/proposal-in-paris/); the tracks from your [romantic weekend in Paris](/en/weekend-in-paris/); music that matters to your families; remixes of popular songs with your names or your wedding date.
+
+![Wedding team on a boat in front of the Eiffel Tower](/media/wedding-dj-team-1280.webp)
 
 ## Working with the other vendors
 
@@ -148,6 +156,8 @@ Combining a DJ with live musicians is very popular: a saxophonist playing over t
 ### Silent disco
 
 If your venue has noise restrictions, as many parks and historic buildings do, wireless headphones let everyone dance until dawn without disturbing the peace.
+
+![Wedding DJ behind her console](/media/wedding-dj-console-1280.webp)
 
 ## In short
 

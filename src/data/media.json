@@ -4455,5 +4455,55 @@
    1920,
    2200
   ]
+ },
+ "local:wedding-dj-host": {
+  "base": "wedding-dj-host",
+  "w": 1536,
+  "h": 1024,
+  "widths": [
+   640,
+   1280,
+   1536
+  ]
+ },
+ "local:wedding-dj-mixer": {
+  "base": "wedding-dj-mixer",
+  "w": 1536,
+  "h": 1024,
+  "widths": [
+   640,
+   1280,
+   1536
+  ]
+ },
+ "local:wedding-dj-console": {
+  "base": "wedding-dj-console",
+  "w": 1536,
+  "h": 1024,
+  "widths": [
+   640,
+   1280,
+   1536
+  ]
+ },
+ "local:wedding-dj-boat": {
+  "base": "wedding-dj-boat",
+  "w": 1920,
+  "h": 1281,
+  "widths": [
+   640,
+   1280,
+   1920
+  ]
+ },
+ "local:wedding-dj-team": {
+  "base": "wedding-dj-team",
+  "w": 1920,
+  "h": 1830,
+  "widths": [
+   640,
+   1280,
+   1920
+  ]
  }
 }
