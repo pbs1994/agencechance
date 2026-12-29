@@ -21,6 +21,8 @@ Vous apprendrez quelles options existent, comment elles se distinguent et commen
 
 ## Le gâteau de mariage en France, un concept très vaste
 
+![Jeunes mariés près d’une pièce montée et d’une pyramide de champagne](/media/wedding-cake-croquembouche-couple-1280.webp)
+
 ### Une pyramide de profilés
 
 Le dessert de mariage le plus traditionnel en France s’appelle pièce montée. C’est généralement une grande pyramide composée de petits éclairs (choux).
@@ -46,6 +48,8 @@ La pyramide n’est pas le seul choix. Le catering peut également proposer d’
 Par exemple, un buffet composé de mini-gâteaux, tartes, mousseux et fruits. Les invités choisissent eux-mêmes ce qu'ils veulent goûter. C'est pratique et élégant, surtout lors d'un mariage d'été en plein air.
 
 Parfois, le service de restauration propose également un gâteau simple. Le plus souvent, il s’agit d’un gâteau à un seul étage ou à deux étages, avec un décor classique. C’est un bon compromis si vous êtes soucieux du moment même du découpage du gâteau.
+
+![Buffet de desserts avec pièce montée, gâteaux et pyramide de champagne](/media/wedding-cake-dessert-table-1280.webp)
 
 ### Le dessert est déjà inclus dans le menu
 
@@ -79,6 +83,8 @@ Une telle présentation doit être planifiée à l'avance avec le présentateur,
 
 ## Le gâteau de mariage comme œuvre d'art de la pâtisserie
 
+![Pâtissière décorant un gâteau de mariage à étages](/media/wedding-cake-pastry-chef-1280.webp)
+
 ### Le gâteau à plusieurs étages, c’est un genre à part
 
 Le gâteau de mariée classique à plusieurs étages est moins courant en France. Mais il est tout à fait possible de le commander.
@@ -96,6 +102,8 @@ Le gâteau à plusieurs étages est particulièrement populaire lors de mariages
 Pour de nombreux invités venus de Russie, d'Ukraine, du Kazakhstan, des États-Unis ou du Royaume-Uni, un mariage sans gâteau semble incomplet. Le moment où les futurs mariés partagent un gâteau ensemble est tout aussi important pour eux que le premier danses.
 
 La pyramide française en profilé peut être une agréable découverte. Mais parfois, une paire veut aussi préserver sa tradition. Et c'est tout à fait possible.
+
+![Gâteau de mariage à étages aux fleurs bleues et pyramide de macarons](/media/wedding-cake-tiered-macarons-1280.webp)
 
 ### Commande séparée du service de restauration
 
@@ -190,6 +198,8 @@ C’est parfait si vous souhaitez une composition sophistiquée, un décor perso
 De nombreuses couples choisissent un compromis. Un petit gâteau personnalisé pour le moment solennel du découpage, et une pyramide de pâtes ou de macaron préparée par le traiteur pour les invités.
 
 Ainsi, vous conservez la tradition française et obtenez le gâteau de vos rêves. C’est une solution particulièrement judicieuse pour les mariages internationaux, où les invités de différentes nationalités attendent des choses différentes.
+
+![Jeunes mariés devant leur gâteau à étages, bougies étincelantes et pyramide de macarons](/media/wedding-cake-sparklers-1280.webp)
 
 ## Les questions les plus fréquentes concernant le gâteau de mariage en France
 

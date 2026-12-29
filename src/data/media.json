@@ -4249,5 +4249,117 @@
    1920,
    2560
   ]
+ },
+ "local:blog-hero-clara-kevin": {
+  "base": "blog-hero-clara-kevin",
+  "w": 2560,
+  "h": 1708,
+  "widths": [
+   640,
+   1280,
+   1920,
+   2560
+  ]
+ },
+ "local:wedding-cake-croquembouche-couple": {
+  "base": "wedding-cake-croquembouche-couple",
+  "w": 1535,
+  "h": 1025,
+  "widths": [
+   640,
+   1280,
+   1535
+  ]
+ },
+ "local:wedding-cake-dessert-table": {
+  "base": "wedding-cake-dessert-table",
+  "w": 1535,
+  "h": 1024,
+  "widths": [
+   640,
+   1280,
+   1535
+  ]
+ },
+ "local:wedding-cake-pastry-chef": {
+  "base": "wedding-cake-pastry-chef",
+  "w": 1920,
+  "h": 1281,
+  "widths": [
+   640,
+   1280,
+   1920
+  ]
+ },
+ "local:wedding-cake-tiered-macarons": {
+  "base": "wedding-cake-tiered-macarons",
+  "w": 1280,
+  "h": 853,
+  "widths": [
+   640,
+   1280
+  ]
+ },
+ "local:wedding-cake-sparklers": {
+  "base": "wedding-cake-sparklers",
+  "w": 1920,
+  "h": 1280,
+  "widths": [
+   640,
+   1280,
+   1920
+  ]
+ },
+ "local:destination-wedding-paris-cover": {
+  "base": "destination-wedding-paris-cover",
+  "focus": "78% 100%",
+  "w": 2500,
+  "h": 1667,
+  "widths": [
+   640,
+   1280,
+   1920,
+   2500
+  ]
+ },
+ "local:destination-wedding-paris-gastronomy": {
+  "base": "destination-wedding-paris-gastronomy",
+  "w": 1920,
+  "h": 1280,
+  "widths": [
+   640,
+   1280,
+   1920
+  ]
+ },
+ "local:destination-wedding-paris-guests": {
+  "base": "destination-wedding-paris-guests",
+  "w": 1920,
+  "h": 1280,
+  "widths": [
+   640,
+   1280,
+   1920
+  ]
+ },
+ "local:destination-wedding-paris-palace": {
+  "base": "destination-wedding-paris-palace",
+  "w": 1920,
+  "h": 1281,
+  "widths": [
+   640,
+   1280,
+   1920
+  ]
+ },
+ "local:destination-wedding-paris-dinner": {
+  "base": "destination-wedding-paris-dinner",
+  "w": 1920,
+  "h": 1280,
+  "widths": [
+   640,
+   1280,
+   1920
+  ]
  }
 }

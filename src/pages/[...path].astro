@@ -124,7 +124,7 @@ const schema =
 
 {kind === 'blog' && meta && (
   <Base lang={lang} title={meta.title} description={meta.description} alternates={ROUTES.blog} overHero schema={schema}>
-    <Hero image="202510-1h2a1402-retouched" size="tall" eyebrow={t.title} title={({ fr: 'Le <em>journal</em>', en: 'The <em>journal</em>', ru: '<em>Журнал</em>' })[lang]} lead={t.lead} />
+    <Hero image="blog-hero-clara-kevin" position="57% 30%" size="wide" align="center" title={`<span class="hero__brand">${({ fr: 'Blog', en: 'Blog', ru: 'Блог' })[lang]}</span> <span class="hero__line">${({ fr: 'Le journal', en: 'The journal', ru: 'Журнал' })[lang]}</span>`} lead={t.lead} />
     <section class="section">
       <div class="wrap">
         {latest[0] && (

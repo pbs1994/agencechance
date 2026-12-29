@@ -21,6 +21,8 @@ You will learn which options exist, how they differ and how to choose the one th
 
 ## The wedding cake in France: a broad notion
 
+![Newlyweds beside a croquembouche and a champagne tower](/media/wedding-cake-croquembouche-couple-1280.webp)
+
 ### The cream puff tower
 
 The most traditional French wedding dessert is called the pièce montée, or croquembouche. Most often it is a tall pyramid of small cream puffs (choux).
@@ -46,6 +48,8 @@ The tower is not the only option. Caterers can suggest other desserts.
 For example, a dessert table with mini pastries, tarts, mousses and fruit, where guests help themselves. It is practical and beautiful, especially at an outdoor summer wedding.
 
 Sometimes the caterer also offers a simple cake, usually one or two tiers with classic decoration. It is a good compromise if the cake-cutting moment matters to you.
+
+![Dessert table with a croquembouche, cakes and a champagne tower](/media/wedding-cake-dessert-table-1280.webp)
 
 ### Dessert is already on the menu
 
@@ -79,6 +83,8 @@ Coordinate this moment in advance with your host, photographer and caterer, so i
 
 ## The wedding cake as a work of pastry art
 
+![Pastry chef decorating a tiered wedding cake](/media/wedding-cake-pastry-chef-1280.webp)
+
 ### The tiered cake is a speciality of its own
 
 The classic tiered wedding cake is less common in France, but you can certainly order one.
@@ -96,6 +102,8 @@ Tiered cakes are especially popular at international and multicultural weddings.
 For many guests from Russia, Ukraine, Kazakhstan, the US or the UK, a wedding without a cake feels incomplete. Cutting the cake together is as important to them as the first dance.
 
 A French cream puff tower can be a delightful discovery. But sometimes a couple wants to keep their own tradition too — and that is entirely possible.
+
+![Tiered wedding cake with blue flowers next to a macaron tower](/media/wedding-cake-tiered-macarons-1280.webp)
 
 ### Ordered separately from the caterer
 
@@ -188,6 +196,8 @@ This is for you if you want an elaborate composition, signature decoration, a ca
 Many couples choose a compromise: a small bespoke cake for the cake-cutting moment, and a cream puff or macaron tower from the caterer for the guests.
 
 You keep the French tradition and get the cake of your dreams. It works particularly well at international weddings, where guests from different countries expect different things.
+
+![Newlyweds with a tiered cake, sparklers and a macaron tower](/media/wedding-cake-sparklers-1280.webp)
 
 ## Frequently asked questions about wedding cakes in France
 

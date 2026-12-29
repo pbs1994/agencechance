@@ -123,9 +123,9 @@ export const UI = {
     },
   },
   blog: {
-    fr: { title: 'Journal', lead: 'Conseils, traditions et inspirations pour un mariage en France.', minutes: 'min de lecture', related: 'À lire aussi', updated: 'Mis à jour le' },
-    en: { title: 'Journal', lead: 'Advice, traditions and inspiration for a wedding in France.', minutes: 'min read', related: 'Read next', updated: 'Updated' },
-    ru: { title: 'Журнал', lead: 'Советы, традиции и вдохновение для свадьбы во Франции.', minutes: 'мин чтения', related: 'Читайте также', updated: 'Обновлено' },
+    fr: { title: 'Journal', lead: 'Tout ce qu’il faut savoir sur le mariage en France', minutes: 'min de lecture', related: 'À lire aussi', updated: 'Mis à jour le' },
+    en: { title: 'Journal', lead: 'All you need to know about the wedding in France', minutes: 'min read', related: 'Read next', updated: 'Updated' },
+    ru: { title: 'Журнал', lead: 'Всё, что нужно знать о свадьбе во Франции', minutes: 'мин чтения', related: 'Читайте также', updated: 'Обновлено' },
   },
 } as const;
 
