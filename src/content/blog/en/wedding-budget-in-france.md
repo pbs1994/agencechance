@@ -1,120 +1,120 @@
 ---
 key: "byudzhet-svadby-vo-francii"
-title: "Wedding budgeting in France: a complete planning guide"
-metaTitle: "Wedding budget in France"
-description: "Learn everything about a wedding budget in France. A detailed breakdown of 10 main expense categories, saving tips, and professional recommendations."
+title: "Wedding budget in France: a complete planning guide"
+metaTitle: "Wedding budget in France: 10 key costs explained"
+description: "How much does a wedding in France cost? The 10 main expenses with prices, ways to save and advice from professional wedding planners."
 date: "2025-05-21"
 updated: "2025-10-27"
 cover: "202504-img-6358"
 legacyUrl: "/en/blog/information/wedding-budget-in-france/"
 ---
 
-A wedding is one of the most important and memorable events in everyone's life. Especially if it takes place in such a romantic country as France. However, behind the romance lies serious planning and correct budget calculation. In this article, we will detail the 10 essential and sufficient points for a successful wedding in France, and explain how to properly allocate your wedding budget.
+A wedding is one of the most important and memorable events in life, all the more so in a country as romantic as France. But behind the romance lies serious planning and a carefully calculated budget. Here are the 10 main expenses you need to cover for a successful wedding in France, and how to divide your budget between them.
 
-## The main expenses in a wedding budget
+## The main expenses
 
-### Banquet venue
+### 1\. The venue
 
-Start with this—it will set the tone for the entire event. Choosing a venue is a key factor that determines the atmosphere of the entire celebration and accounts for a significant portion of the wedding budget. It’s best to look for what are known as salles de fêtes or salles de mariages—they have all the necessary permits and are equipped with soundproofing and the right facilities. In Paris, venues start at 5,000 euros per evening. If you travel about an hour by car from the capital, you’ll find venues that are up to 30% cheaper.
+Start here, because the venue sets the tone for everything else. It defines the atmosphere and takes up a significant part of the budget. Your best option is what the French call a *salle de fêtes* or *salle de mariage*: these venues have all the necessary permits and are suitably soundproofed and equipped. In Paris, expect to pay from €5,000 for an evening. An hour’s drive from the capital, you will find venues that cost up to 30% less.
 
-French wedding venues offer a variety of options, from historic castles and chateaux to modern banquet halls with panoramic views. When choosing a venue, it's important to consider not only the rental cost but also accessibility for guests and the seasonality, which can significantly impact the overall wedding budget.
+France has all kinds of wedding venues, from historic castles and châteaux to modern reception rooms with panoramic views. Look beyond the rental price: consider how easily your guests can get there and the time of year, which can make a big difference to the overall cost.
 
-### 2\. Restoration and Food
+### 2\. Catering
 
-Wedding venues will most often offer their services or those of their trusted contractors. French cuisine is known for its exquisite taste and variety, making catering one of the most significant parts of the wedding budget. Be sure to arrange a food tasting before confirming: you can always adjust the menu or invite your own caterer. Food prices start from €55 per person in the provinces to €120 in Paris (excluding drinks).
+Most wedding venues will offer their own catering or that of a partner they know well. French cuisine is famous for its refinement and variety, which makes catering one of the biggest items in the budget. Always arrange a tasting before you confirm. You can still adjust the menu or bring in your own caterer. Prices range from €55 per person in the regions to €120 in Paris, drinks not included.
 
-It is worth noting that French catering companies usually offer various service packages that include not only food preparation and catering but also service, which is important to consider when planning a wedding budget. Many services also offer special children's menus and take into account guests' dietary preferences.
+French caterers usually offer packages that cover not only the food but also the waiting staff, so take this into account when you compare quotes. Many also provide children’s menus and cater for dietary requirements.
 
 ### 3\. Drinks
 
-Most venues allow you to bring your own alcohol. We recommend taking advantage of this option; it will be cheaper and allow you to save a significant portion of your wedding budget. Bring all the drinks a few days in advance so that the wine has time to settle and the champagne can be chilled for the celebration.
+Most venues let you bring your own alcohol. We recommend doing so: it is cheaper and can save you a considerable amount. Deliver the drinks a few days ahead, so that the wine can rest and the Champagne can be properly chilled.
 
-France is a country of wine, so choosing the right drinks can truly enhance your celebration. Many wineries offer special wedding collections or the possibility to create personalized labels. When calculating the volume of drinks, consider approximately 0.5-0.75 bottles of wine per guest and 1-2 glasses of champagne for toasts.
+France is a wine country, and well-chosen drinks can be one of the pleasures of the day. Many estates offer special wedding selections or personalised labels. Allow roughly 0.5 to 0.75 of a bottle of wine per guest and 1 or 2 glasses of Champagne for the toasts.
 
-## Creating Atmosphere: Decor and Entertainment within a Wedding Budget
+## Creating the atmosphere: decor and entertainment
 
-![Wedding Budget in France - Agence Chance](/media/202505-dizayn-bez-nazvaniya-76-1280.webp)
+![Wedding budget in France. Agence Chance](/media/202505-dizayn-bez-nazvaniya-76-1280.webp)
 
-### 4\. Decoration
+### 4\. Decor
 
-Ask what decor is included in the venue rental. Often, it's nothing but bare tables and chairs. If you order catering, white tablecloths and all necessary cutlery, dishes, and napkins are usually included in the package. Sometimes, flowers for the center of the tables are offered: artificial, and rarely fresh. All other decor: cocktail table decorations, a floral arch, ceiling or terrace decoration – that's all the decorator's job. The cost of their services starts from €2000.
+Ask what is included in the venue hire. Very often it is nothing more than bare tables and chairs. If you order catering, the package usually includes white tablecloths, tableware, cutlery and napkins. Some caterers also provide flowers for the tables, usually artificial, occasionally fresh. Everything else, from the cocktail table and the flower arch to decorations for the ceiling or terrace, is the decorator’s job. Prices start at €2,000.
 
-Decor holds a special place in a wedding budget as it creates the visual aesthetic for the entire celebration. French-style wedding decor typically combines elegance and romance. To reduce costs, you can focus on a few key decorative elements that will make the biggest impact: a floral arch for the ceremony, centerpieces for the tables, and photo booth decor.
+Decor deserves a special place in the budget, because it shapes the look of the whole celebration. The French style tends to combine elegance and romance. To keep costs down, focus on a few elements that make the biggest impression: a flower arch for the ceremony, centrepieces and a photo corner.
 
-### 5\. DJ and Equipment
+### 5\. DJ and equipment
 
-Light, sound, mixers, microphones, special effects — these are all non-obvious things that are absolutely necessary for your celebration to create the right atmosphere. Sometimes there's a minimum available at the venue. Sometimes the DJ has all this wealth. But often, all of this has to be rented. The cost of this service starts from €1000.
+Lighting, sound, a mixing desk, microphones, special effects: these are easy to overlook, yet they are essential for the right atmosphere. Some venues have the basics, and some DJs bring everything themselves. Often, though, it all has to be hired. Prices start at €1,000.
 
-Good technical equipment is the key to a successful celebration, and this needs to be factored into the wedding budget. Modern DJs in France typically offer not just musical accompaniment, but also lighting shows, operation of smoke machines, and other special effects. When choosing a DJ, pay attention to their repertoire and their willingness to work with a multilingual audience if you will have guests from different countries.
+Good equipment is vital to a successful party, so be sure to budget for it. DJs in France today often provide not only the music but also a light show, smoke machines and other special effects. When choosing one, look at their repertoire and, if your guests come from different countries, their experience with a multilingual crowd.
 
-### Musicians
+### 6\. Musicians
 
-Live music always adds soul to an event and can become an unforgettable part of the celebration, enhancing the wedding budget with an investment in emotions. A single musician will cost you from €300 for a short performance.
+Live music always gives a celebration soul, and it can become one of its most memorable moments. A single musician will cost from €300 for a short performance.
 
-French weddings often feature live music during the cocktail hour or ceremony. This could be a string quartet, a jazz ensemble, or even an accordionist to create a Parisian atmosphere. The cost of musical accompaniment depends on the number of musicians, the duration of their performance, and their popularity.
+At French weddings, live music often accompanies the cocktail hour or the ceremony. It might be a string quartet, a jazz band or even an accordionist for a Parisian touch. The price depends on the number of musicians, how long they play and how well known they are.
 
-### 7\. Animator or host
+### 7\. The host
 
-At French weddings, this role isn't the most sought-after, as guests often set the tone for the event themselves. And with a good DJ and musicians, the atmosphere creates itself. However, for multilingual weddings, we recommend considering this option. A host will be able to speak in different languages, as well as create the necessary bridge among a diverse audience, adding entertainment to the program that will relax and unite guests. Approximately €1500.
+This role is not the most common at French weddings, where guests often set the mood themselves and a good DJ and musicians do the rest. For multilingual weddings, however, we do recommend it. A host can speak several languages, bring a mixed crowd together and add some entertainment that relaxes and unites everyone. Allow around €1,500.
 
-When planning an international wedding, this budget item may be particularly relevant. A professional MC (Master of Ceremonies) not only coordinates the evening's program but also helps overcome language barriers, making the celebration comfortable for all guests. Many French MCs have experience with international weddings and can offer tailored entertainment.
+For an international wedding, this can be money particularly well spent. A professional host not only runs the evening but also helps to overcome the language barrier, so that everyone feels at ease. Many hosts in France have experience of international weddings and can suggest suitable entertainment.
 
-## Capturing the moment and wedding budget logistics
+## Memories and logistics
 
-![Wedding Budget in France - Agence Chance](/media/202505-dizayn-bez-nazvaniya-77-1280.webp)
+![Wedding budget in France. Agence Chance](/media/202505-dizayn-bez-nazvaniya-77-1280.webp)
 
-### 8\. Photographer and Videographer
+### 8\. Photographer and videographer
 
-Absolutely essential people at the celebration. A wedding doesn't happen every day, and capturing these unforgettable moments with quality is the foundation of good memories for years to come. Due to the responsibility of the task, wedding photo and video shooting costs more than usual. Feel free to budget €2500 - €3000 for photo and video.
+You absolutely need them. A wedding doesn’t happen every day, and good pictures will keep these moments alive for years to come. Because of the responsibility involved, wedding photography and video cost more than an ordinary shoot. Allow €2,500–3,000 for both.
 
-France, with its historical monuments, picturesque streets, and natural beauty, offers endless opportunities for magnificent wedding photography. Professional photo and video shoots are an investment in memories, which is why many couples allocate a significant portion of their wedding budget to this item. When choosing a photographer, pay attention not only to their portfolio, but also to their knowledge of the area and their ability to work with natural light.
+With its historic monuments, picturesque streets and natural beauty, France offers endless possibilities for wonderful wedding photos. Professional pictures are an investment in your memories, and many couples devote a good part of their budget to them. When choosing a photographer, look at the portfolio, but also at how well they know the area and work with natural light.
 
-### 9\. Transportation
+### 9\. Transport
 
-A beautiful motorcade, with at least one car for the newlyweds, decorated with flowers – a lovely addition to your celebration and a great prop for your photoshoot. Rental for a few hours starts at €300.
+A beautiful car decorated with flowers for the newlyweds, or a whole procession, is a lovely addition to the day and looks great in photos. Hiring one for a few hours costs from €300.
 
-Wedding budget transportation costs include not only the wedding car for the newlyweds but also guest transportation between the ceremony, reception, and accommodation. In France, you can choose from classic limousines to vintage cars characteristic of French culture, such as the Citroën 2CV or Renault 4L. To create an atmosphere of French romance, some couples may even opt for horse-drawn carriages in historic locations.
+Your transport budget should also cover moving guests between the ceremony, the reception and their accommodation. In France, you can choose a classic limousine or a vintage car with real French character, such as a Citroën 2CV or a Renault 4L. For even more romance, some couples opt for a horse-drawn carriage in a historic setting.
 
 ### 10\. Accommodation
 
-When you move away from Paris, you need to consider accommodation for guests (it could be at your expense or theirs – that depends on your guests). In the provinces, the price for a double room is around €100. Sometimes you may need to arrange a bus for guests.
+If you are marrying outside Paris, think about where your guests will stay. Whether you or they pay depends on your guests. In the regions, a double room costs around €100. You may also need to arrange a coach.
 
-Accommodation costs can represent a significant portion of a wedding budget, especially if you plan to cover these expenses for your guests. Many French wedding venues offer on-site accommodation or partner with nearby hotels, allowing for group discounts. For your guests' comfort, it's advisable to book a certain number of rooms in advance with the option to cancel without penalty.
+Accommodation can take up a large part of the budget, especially if you intend to cover it for everyone. Many French venues have rooms on site or partnerships with nearby hotels, which can mean group discounts. Reserve a number of rooms in advance, ideally with free cancellation.
 
-## Additional expenses and wedding budget planning
+## Extra costs and the total budget
 
-The bride's hair and makeup (approximately €300), as well as the bride's and groom's outfits, will be left out. These personal expenses must also be included in the overall wedding budget. French stylists are known for their craftsmanship, and many brides prefer to book a trial makeup and hairstyle a few weeks before the wedding.
+We have not yet mentioned the bride’s hair and make-up (around €300) or the couple’s outfits. These personal expenses should also be included. French stylists are known for their skill, and many brides book a trial a few weeks before the wedding.
 
-You can add "cherry on top" elements to the cake, such as the newlyweds' dance to open the ball, a photo booth to entertain guests, releasing glowing balloons into the sky, and other pleasant (and costly :)) little things. Here, your imagination is limitless and is only constrained by legal norms (some things, such as aerial animation, need to be coordinated with the mayor's office).
+Then there are the finishing touches: dance lessons for the first dance, a photo booth for the guests, glowing balloons released into the sky and other delightful (and expensive) little extras. The only limits are your imagination and the law. Some things, such as anything released into the sky, need approval from the town hall.
 
-In general, any wedding, big or small, will cost you from €15,000. To not strain yourself or hold back, budget €30,000 for a middle-up level wedding for 100 people.
+All in all, even a modest wedding will cost from €15,000. To plan comfortably, without having to count every euro, allow €30,000 for an upper mid-range wedding with 100 guests.
 
-## How to optimize a wedding budget?
+## How to make the most of your budget
 
-![Wedding Budget in France - Agence Chance](/media/202505-dizayn-bez-nazvaniya-78-1280.webp)
+![Wedding budget in France. Agence Chance](/media/202505-dizayn-bez-nazvaniya-78-1280.webp)
 
-What can be saved on?
+Where can you save?
 
-On a package deal. If you book your wedding «all-in-one,» it saves you a colossal amount of time and money: the team is coordinated, the quality is proven, and bargaining is possible.
+On a package. When you book everything through one agency, you save a tremendous amount of time and money. The team is used to working together, the quality is proven and there is room to negotiate.
 
-A wedding planner is here to help you with exactly that. Through their contacts, they can find you quality venues, negotiate prices with vendors, and create a program so that it's clear what you need and what you can give up without issues.
+This is exactly where a wedding planner comes in. Thanks to their contacts, they can find you good venues, negotiate with vendors and put together a programme that makes it clear what you really need and what you can happily do without.
 
-Hiring a wedding planner may seem like an extra expense, but it ultimately helps optimize your wedding budget thanks to their professional approach and established relationships with vendors. Wedding planners in France typically charge around 10–15% of the total budget or a flat fee, depending on the scope of work.
+Hiring a planner may look like an extra cost, but their expertise and contacts help you get more out of your budget. Wedding planners in France usually charge around 10–15% of the total budget, or a fixed fee depending on the amount of work.
 
-### Seasonal Factors in Wedding Budget Planning
+### The time of year
 
-The time of year you choose can significantly affect your wedding budget. The peak wedding season in France runs from May through September, when prices are at their highest. By choosing the off-season (March–April or October–November), you can save up to 30% on venue rentals and vendor services. Winter weddings, while less popular, can be incredibly romantic and significantly more affordable.
+The season can make a real difference. In France, the wedding season peaks between May and September, when prices are at their highest. In the shoulder season (March–April or October–November), you can save up to 30% on the venue and vendors. Winter weddings are less popular, but they can be incredibly romantic and much more affordable.
 
-### The official part in the wedding budget
+### The official ceremony
 
-If you plan to have not only a festive but also a legal ceremony in France, you must factor in additional expenses. For foreigners, the process can be complex and may require document translations, legalization, and even legal assistance. An alternative could be a symbolic ceremony in France after an official registration in your home country, which would significantly simplify organization and reduce costs.
+If you want the legal ceremony in France too, allow for additional costs. For foreign nationals, the process can be complicated and may require translations, legalised documents and even a lawyer. An alternative is to marry officially in your own country and hold a symbolic ceremony in France, which is much simpler and cheaper.
 
-## Conclusion: Smart wedding budget planning
+## In short: plan wisely
 
-Planning a wedding in France is an exciting process that requires careful attention to budget and thorough organization. Setting the right priorities will help create an unforgettable celebration without unnecessary financial stress.
+Planning a wedding in France is an exciting project that calls for careful budgeting and thorough organisation. With the right priorities, you can create an unforgettable celebration without financial stress.
 
-Remember that your wedding budget should align with your financial capabilities and priorities. Determine what's most important to you – the venue, catering, photography, or entertainment program – and allocate the larger portion of your budget to these items, while saving on less significant elements.
+Your budget should reflect your means and what matters most to you. Decide what counts, whether it is the setting, the food, the photos or the entertainment. Spend more there and save on the rest.
 
-France offers an endless array of possibilities for a wedding of any size and style. Smart wedding budget planning will allow you to enjoy all the beauty and romance of this amazing country, creating an event that will be remembered for a lifetime.
+France offers endless possibilities for weddings of every size and style. A well-planned budget lets you enjoy all the beauty and romance of this remarkable country and create a day you will remember for the rest of your life.
 
-For the professional organization of your wedding in France, with optimal budget allocation, we recommend contacting [Agence Chance](/en/ "Agence Chance") — an agency with extensive experience in creating unique wedding celebrations, that will help bring your dreams to reality while maintaining control over expenses and ensuring the highest quality for every element of the celebration.
+If you would like professional help with your wedding in France, get in touch with [Agence Chance](/en/). With our experience of creating one-of-a-kind celebrations, we will help you bring your dream to life while keeping costs under control and quality high in every detail.

@@ -1,137 +1,137 @@
 ---
 key: "svidetel-na-svadbe"
-title: "Witness at a wedding: a complete guide to responsibilities and preparation"
-metaTitle: "Wedding witness: a complete guide to preparation"
-description: "Wedding Witness: A Complete Guide to Duties and Preparation. What the Groom's and Bride's witnesses should do, their roles in the ceremony and marriage registration."
+title: "Wedding witnesses: a complete guide to the role and how to prepare"
+metaTitle: "Wedding witness: duties and how to prepare"
+description: "What does a wedding witness do? The duties of the best man and maid of honour, from the preparations and legal signature to the speech at dinner."
 date: "2025-08-14"
 updated: "2025-10-27"
 cover: "202504-img-6357"
 legacyUrl: "/en/blog/information/best-man/"
 ---
 
-A wedding is one of the most important events in a person's life, and the role of witnesses in this celebration cannot be overstated. A witness at a wedding performs many functions, from officially confirming the marriage union to actively participating in the organization of the celebration. Let's examine in detail all aspects of this responsible role.
+A wedding is one of the biggest days in anyone’s life, and the witnesses play a real part in it. They make the marriage official with their signature, and they often help to organise the celebration too. Here is everything the role involves.
 
-## A witness is a person who is officially present at a wedding to attest to the fact that the marriage has taken place. Their role is to sign the marriage certificate after the ceremony, confirming that the couple has legally married.
+## Who are the witnesses, and what do they do at a wedding?
 
-A witness is a person who officially confirms the fact of a marriage between the groom and the bride. According to Russian legislation, witnesses sign the civil registry book, thereby certifying that the marriage registration ceremony took place in their presence.
+A witness is someone who formally attests that two people have married. In the Russian tradition, for example, the witnesses sign the civil register to confirm that the marriage took place in their presence.
 
-Traditionally, two witnesses are chosen: the groom's witness (best man or groomsman) and the bride's witness (maid of honor or bridesmaid). The witness represents the groom's interests, and the witness supports the bride throughout the wedding day.
+There are usually two of them: one for the groom (the best man) and one for the bride (the maid of honour). The best man looks after the groom, while the maid of honour supports the bride throughout the day.
 
-The role of witnesses goes far beyond simply being present at the ceremony. They become the main assistants to the newlyweds, taking responsibility for organizing many aspects of the celebration.
+Their role goes far beyond being present at the ceremony. They are the couple’s right-hand people and take charge of many moments of the celebration.
 
-## International Traditions and Specifics
+## How the role varies from country to country
 
-In different countries, the role of witnesses can vary significantly. In some European countries, witnesses not only sign official documents but also bear legal responsibility for the accuracy of information about the newlyweds. In France, according to official information from the portal [Service-Public.fr](https://www.service-public.fr/particuliers/vosdroits/F1248), witnesses must provide documents verifying their identity, and may be held liable for providing false information.
+The role of a witness can differ widely. In some European countries, witnesses not only sign the official documents but are also legally responsible for the accuracy of what they declare about the couple. In France, according to the official [Service-Public.fr](https://www.service-public.fr/particuliers/vosdroits/F1248) website, witnesses must provide proof of identity and can be held liable for false statements.
 
-In American tradition, the roles of «Best Man» and «Maid of Honor» are more ceremonial; they organize pre-wedding parties, give speeches, and assist with wedding planning, but they do not have legal obligations. Understanding these differences is important for couples planning an international wedding or a ceremony in another country.
+In the American tradition, the best man and maid of honour have a more ceremonial role. They organise the pre-wedding parties, give speeches and help with the preparations, but have no legal obligations as such. These differences are worth knowing if you are planning an international wedding or a ceremony abroad.
 
-## How to choose a maid of honor and best man
+## How to choose your witnesses
 
-![Wedding Witness. Agence Chance](/media/202508-russkie-na-mavrikii-10-1280.webp)
+![Witness at a wedding. Agence Chance](/media/202508-russkie-na-mavrikii-10-1280.webp)
 
-Choosing witnesses is an important decision for the bride and groom. Typically, newlyweds choose from among their single friends or relatives, although in modern realities, witnesses can be absolutely anyone, including married and divorced individuals.
+Choosing your witnesses is an important decision. Couples often turn to single friends or relatives, but today a witness can be absolutely anyone, including people who are married or divorced.
 
-Traditionally, witnesses are expected to be unmarried, symbolizing their readiness to support the young couple as they begin their family life. However, this requirement is not legally binding.
+Traditionally, witnesses were expected to be unmarried, as a sign that they were ready to support the young couple at the start of their life together. Legally, however, this is not a requirement.
 
-The groom usually chooses a best man from among his closest friends, and the bride chooses a maid of honor from among her closest female friends. It is important that the chosen individuals are responsible, organized, and willing to actively participate in wedding events.
+The groom usually asks one of his closest friends, and the bride one of hers. What matters is that they are reliable, organised and happy to be actively involved.
 
-## Psychological support for newlyweds
+## Emotional support for the couple
 
-One of the most important, yet often underestimated, responsibilities of wedding attendants is providing emotional support to the couple. A wedding day can be stressful for the bride and groom, and as attendants, individuals should be prepared to comfort, encourage, and help manage any anxieties.
+One of the most important duties of a witness, and one of the most underrated, is moral support. A wedding day can be stressful, and the witnesses should be ready to reassure the couple, cheer them up and calm their nerves.
 
-The best man/maid of honor must be able to make quick decisions in unforeseen situations, remain calm, and maintain a positive attitude. The wedding celebration should remain in the young couple's memory as a happy day, and much of this depends on how professionally and sensitively the best man/maid of honor fulfills their role. People capable of handling organizational matters should be by the newlyweds' side so that the bride and groom can fully enjoy their special day.
+A good witness makes quick decisions when something unexpected happens, and stays calm and positive. The couple should remember the day as a happy one, and that depends a great deal on how tactful and capable their witnesses are. With people nearby who can deal with practical matters, the bride and groom can simply enjoy their day.
 
-## Duties of a wedding witness
+## The best man’s duties
 
-### Preparatory stage
+### Before the wedding
 
-The duties of a witness begin long before the wedding day. A witness must:
+The best man’s work starts long before the wedding day. He is expected to:
 
--   Help organize a bachelor party for the groom
--   Participate in the selection of a costume and accessories
--   Coordinate the actions of the other groomsmen
--   Prepare a toast for a banquet
--   Brainstorming the details of a bride's ransom
+-   Help organise the stag party
+-   Help choose the groom’s suit and accessories
+-   Coordinate the groom’s other friends
+-   Prepare a toast for the dinner
+-   Plan the “bride ransom”, a playful Russian custom in which the groom has to win his bride through games and small challenges
 
-On the eve of the wedding, the best man must ensure that all preparations are completed and that the groom is mentally ready for the solemn ceremony.
+The day before, he checks that everything is ready and that the groom is in the right frame of mind.
 
 ### On the wedding day
 
-On the morning of the wedding, the best man arrives at the groom's place and helps him get ready. He makes sure the groom looks presentable, helps him put on his boutonniere, and offers emotional support.
+In the morning, the best man joins the groom and helps him get ready. He checks that the groom looks his best, helps with the buttonhole and keeps his spirits up.
 
-During the bride ransom, the best man actively participates in contests and games, helping the groom «free» his beloved. He should stock up on small bills and gifts for the bridesmaids in advance.
+If there is a bride ransom, he takes part in the games and challenges and helps the groom to “win” his bride. He should bring small change and little presents for the bridesmaids.
 
-At the registry office, the witness signs the registration book, officially confirming the conclusion of the marriage. This is one of the most solemn moments, where the role of witnesses is especially important.
+At the registry office, he signs the register and officially confirms the marriage. It is one of the most solemn moments of the day, and the one where the witnesses matter most.
 
-## Responsibilities of the witness
+## The maid of honour’s duties
 
-### Wedding preparation
+### Before the wedding
 
-The witness has an equally important role. The duties of the witness include:
+The maid of honour’s role is just as important. She is expected to:
 
--   Organizing a bachelorette party for the bride
--   Help choosing a wedding dress and accessories
--   Bridesmaid coordination
--   Preparing to Say Goodbye to the Single Life
+-   Organise the hen party
+-   Help choose the wedding dress and accessories
+-   Coordinate the bridesmaids
+-   Prepare the bride’s farewell to single life
 
-### On the day of the celebration
+### On the wedding day
 
-A bridesmaid performs many tasks. She helps the bride with her makeup and hair, keeps an eye on her appearance throughout the day, and adjusts her dress and veil.
+The maid of honour has plenty to do. She helps the bride with her hair and make-up, keeps an eye on her appearance throughout the day and adjusts the dress and veil.
 
-During the ransom, the bridesmaid organizes contests for the groom and his friends, ensuring that «the bride isn't stolen» too easily. She actively participates in creating a fun atmosphere.
+During the bride ransom, she sets the challenges for the groom and his friends and makes sure they don’t win the bride too easily. She does a great deal to create a cheerful mood.
 
-## Witnesses: Working as a Team
+## Best man and maid of honour: a team effort
 
-![Wedding Witness. Agence Chance](/media/202508-russkie-na-mavrikii-11-1280.webp)
+![Witnesses at a wedding. Agence Chance](/media/202508-russkie-na-mavrikii-11-1280.webp)
 
-The bridesmaids' task is to work as a unified team to ensure a perfect wedding day. They need to coordinate their efforts, make sure everything runs according to plan, and be prepared for unexpected situations.
+The two witnesses work as a team to make the day run smoothly. They coordinate with each other, make sure everything goes to plan and stay ready for surprises.
 
-During the wedding ceremony, the witnesses stand next to the newlyweds, offering emotional support. After registering the marriage at the civil registry office, they participate in a photo shoot and accompany the newlyweds to the banquet venue.
+During the ceremony, they stand beside the couple and support them. Once the marriage has been registered, they join the photo session and accompany the newlyweds to the reception.
 
-## What should a witness do during a banquet
+## What the witnesses do at the reception
 
-At the banquet, the witnesses act as the toastmaster's main assistants. The witness must:
+At the reception, the witnesses are the host’s main allies. They are expected to:
 
--   A toast to the newlyweds
--   Organize guests to participate in competitions
--   Make sure the newlyweds' glasses are always full.
--   Assist in coordinating the wedding procession
--   Maintain a fun atmosphere during the celebration
+-   Give a toast to the newlyweds
+-   Encourage guests to join in the games
+-   Make sure the couple’s glasses are never empty
+-   Help coordinate the wedding cars
+-   Keep the atmosphere lively
 
-## Witness appearance requirements
+## What the witnesses should wear
 
-Witnesses should look festive, but not overshadow the newlyweds. The best man typically wears a classic suit that complements the groom's attire. A boutonniere is pinned to the lapel.
+Witnesses should look elegant without outshining the couple. The best man usually wears a classic suit that goes with the groom’s, with a buttonhole on the lapel.
 
-The witness is choosing an elegant dress, avoiding white (which is the bride's color) and overly bright shades. It's important to coordinate the outfit with the bride in advance.
+The maid of honour chooses an elegant dress, avoiding white, which is reserved for the bride, and very bright colours. It is best to agree on the outfit with the bride in advance.
 
-## Modern trends and signs
+## Modern trends and old superstitions
 
-Nowadays, the role of witnesses has evolved. If previously they had to be people of the opposite sex to the newlyweds, now it is not mandatory. Witnesses can be both men and women; the main thing is their closeness to the bride and groom.
+The role has changed over time. The groom’s witness no longer has to be a man, nor the bride’s a woman. What counts is how close they are to the couple.
 
-There are many superstitions associated with witnesses. It is believed that witnesses should not be divorced so as not to «pass on» bad luck to the young couple. Although this is a superstition, many couples still adhere to this tradition.
+There are also many superstitions about witnesses. One says that they should not be divorced, so as not to “pass on” bad luck to the newlyweds. It is only a superstition, but some couples still respect it.
 
-## Participation in a wedding ceremony
+## Witnesses at a church wedding
 
-![Wedding Witness. Agence Chance](/media/202508-russkie-na-mavrikii-12-1280.webp)
+![Witness at a wedding ceremony. Agence Chance](/media/202508-russkie-na-mavrikii-12-1280.webp)
 
-If newlyweds plan a church wedding after registering with the Civil Registry Office (ZAGS), which is considered the official place of marriage, the witnesses play an important role in the church ceremony as well. They hold the crowns over the heads of the bride and groom during the wedding, which is a great honor and responsibility.
+If the couple has a religious ceremony after the civil one, the witnesses often have a role there too. In an Orthodox wedding, they hold the crowns above the heads of the bride and groom, which is both a great honour and a responsibility.
 
-## Post-wedding duties
+## After the wedding
 
-The work of the maid of honor and best man doesn't end when the wedding reception is over. They can help the newlyweds with cleanup, collecting gifts, and returning rented items. The maid of honor and best man should be prepared that their support may also be needed after the celebration.
+The witnesses’ work does not end with the last dance. They can help the couple tidy up, gather the presents and return hired items. They should be prepared to lend a hand in the days that follow too.
 
-## Tips for Future Bridesmaids
+## Tips for future witnesses
 
-Those invited as witnesses should:
+If you have been asked to be a witness:
 
--   Discuss all details and expectations with the newlyweds in advance.
--   Prepare physically and emotionally for a long day
--   Review the wedding program and your responsibilities.
--   Be prepared for the unexpected and maintain a positive attitude
--   Remember that the main thing is to support the young couple on their special day
+-   Talk through the details and expectations with the couple in advance
+-   Prepare yourself, physically and mentally, for a long day
+-   Learn the programme and your own tasks
+-   Expect the unexpected and stay positive
+-   Remember that the main thing is to be there for the couple on their special day
 
-Witnesses should be people whom the bride and groom completely trust. They are responsible for organizing many aspects of the celebration, so it is important to approach this role seriously and responsibly.
+Above all, witnesses should be people the couple trusts completely. A good part of the day rests on their shoulders, so the role deserves to be taken seriously.
 
 * * *
 
-Planning a wedding in France and looking for professional help to organize an unforgettable celebration? Agence Chance is your trusted partner in creating your dream wedding. Our specialists will not only assist with selecting and preparing witnesses but will also take care of every detail of your special day, from the civil ceremony to a luxurious reception in the most beautiful locations in France.
+Are you planning a wedding in France and looking for professional help? Agence Chance is here to help you create the wedding you have been dreaming of. We can advise you on choosing and preparing your witnesses, and we take care of every detail, from the official ceremony to an elegant dinner in some of the most beautiful venues in France.
