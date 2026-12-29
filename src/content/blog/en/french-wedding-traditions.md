@@ -1,218 +1,218 @@
 ---
 key: "francuzskie-svadebnye-tradicii"
-title: "French Wedding Traditions: What You Need to Know About Celebrations in France"
-metaTitle: "French Wedding Traditions"
-description: "French Wedding Traditions: From the Civil Ceremony to the Pièce Montée. Discover French Wedding Traditions with Agence Chance."
+title: "French wedding traditions: how weddings are celebrated in France"
+metaTitle: "French wedding traditions: customs and symbols"
+description: "French wedding traditions explained: the town hall ceremony, vin d’honneur, pièce montée, dragées, regional customs and tips for French-Russian couples."
 date: "2025-12-03"
 updated: "2026-01-29"
 cover: "202512-0502-resized"
 legacyUrl: "/en/blog/information/french-wedding-traditions/"
 ---
 
-France is a country associated with romance, elegance, and refined taste. It's no wonder that French wedding traditions are distinguished by their special sophistication and deep symbolism. For couples planning a Franco-Russian wedding or simply wishing to add French charm to their celebration, understanding these traditions will open up new possibilities for creating an unforgettable event. In this article, we will detail how weddings are conducted in France, which customs are observed, and how they can be adapted for a modern celebration.
+France is a byword for romance, elegance and refined taste, so it is no surprise that its wedding traditions are both sophisticated and full of meaning. If you are planning a French-Russian wedding, or simply want to add some French charm to your celebration, knowing these customs opens up all kinds of possibilities. Here is how weddings are celebrated in France, which traditions people still follow and how to adapt them to a modern wedding.
 
-## The history of French wedding traditions
+## A short history of French wedding traditions
 
-French wedding traditions have been shaped over centuries, absorbing influences from the Catholic Church, aristocratic customs, and folk culture. Unlike in many other countries, traditions in France have evolved slowly and organically, maintaining a balance between conservatism and modernity.
+French wedding traditions took shape over centuries under the influence of the Catholic Church, the aristocracy and popular culture. Unlike in many other countries, they changed slowly and naturally, keeping a balance between the old and the new.
 
-Historically, a French wedding was less a romantic event and more a legal and economic transaction between families. Marriages in aristocratic circles were arranged to strengthen political alliances, while in peasant families, they were intended to consolidate landholdings. However, even within this practical approach, the French managed to find room for beauty and elegance.
+Historically, a French wedding was less a romantic event than a legal and economic agreement between families. Aristocrats married to strengthen political alliances, peasants to join plots of land. Yet even within this practical approach, the French found room for beauty and elegance.
 
-Starting from the 18th century, the Age of Enlightenment, the emphasis began to shift towards love and personal choice. The 19th-century Romantic movement definitively established the concept of marriage as a union of loving hearts. It was then that many French wedding traditions took on the form we know them in today.
+From the 18th century, the Age of Enlightenment, the emphasis began to shift towards love and personal choice. The Romantic movement of the 19th century firmly established marriage as a union of two people in love. That is when many French traditions took the form we know today.
 
-## Legal aspect: The civil ceremony comes first
+## The legal side: the civil ceremony comes first
 
-![French Wedding Traditions. Agence Chance](/media/202601-001319-1280.webp)
+![Civil wedding ceremony in France. Agence Chance](/media/202601-001319-1280.webp)
 
-One of the main features of French wedding traditions is the absolute priority of the civil ceremony over the religious one. This feature dates back to the French Revolution of 1789, when the church was separated from the state.
+One of the main features of French weddings is that the civil ceremony always takes precedence over the religious one. This goes back to the French Revolution, which introduced civil marriage in 1792.
 
-### Mandatory registration at the mayor's office
+### The town hall ceremony is compulsory
 
-In France, only a civil marriage registered at the town hall (mairie) is legally recognized. The ceremony is conducted by the mayor (maire) or their deputy in a formal setting. Without this registration, the marriage has no legal standing, even if the couple has had a church wedding.
+In France, only a civil marriage registered at the town hall (*mairie*) is legally recognised. The mayor (*maire*) or a deputy conducts the ceremony in a formal setting. Without it, the marriage has no legal force, even if the couple has married in church.
 
-The civil ceremony is quite formal and lasts about 20-30 minutes. Articles of the Civil Code concerning the rights and obligations of spouses are read out, the newlyweds say «Oui» («Yes»), exchange rings, and sign documents in the presence of witnesses (témoins). By law, each of the newlyweds must have between one and four witnesses.
+The ceremony is fairly formal and lasts around 20–30 minutes. Articles of the Civil Code on the rights and duties of spouses are read out, the couple say “Oui”, exchange rings and sign the register in the presence of their witnesses (*témoins*). By law, there must be between two and four witnesses in total, at least one for each of you.
 
-Interestingly, the French civil ceremony at the town hall is public - the doors of the hall are open to anyone. This reflects the republican principle of transparency in public acts.
+Interestingly, the ceremony is public: the doors of the room stay open to anyone who wishes to attend. This reflects the republican principle that acts of the state should be transparent.
 
-### Religious ceremony as an addition
+### The religious ceremony as an addition
 
-If a couple wishes to marry in the church, it only happens after civil registration – usually on the same day, but later. The Catholic Church will not perform a wedding without proof of civil marriage. This is a fundamental difference from many other countries where a religious ceremony can have legal effect.
+If the couple want a church wedding, it takes place only after the civil one, usually later the same day. The Catholic Church will not marry a couple without proof of their civil marriage. This is an important difference from many countries where a religious ceremony can have legal force.
 
-For Franco-Russian couples planning [wedding in Paris](/en/blog/information/wedding-in-paris/), it is important to understand this peculiarity and to decide in advance whether they will have an official registration in France or limit themselves to a symbolic ceremony.
+French-Russian couples planning a [wedding in Paris](/en/blog/information/wedding-in-paris/) should bear this in mind and decide in advance whether to marry legally in France or hold only a symbolic ceremony.
 
-## Pre-wedding traditions
+## Before the wedding
 
-French wedding traditions begin long before the celebration itself.
+French wedding traditions begin long before the big day.
 
-### French engagement
+### Getting engaged, the French way
 
-In France, an engagement (fiançailles) is an important but less formal step than in some other cultures. Traditionally, the groom asks the bride's father for her hand, although in modern society this tradition is often simplified to simply notifying the parents.
+In France, the engagement (*fiançailles*) is important but less formal than in some other cultures. Traditionally, the groom asks the bride’s father for her hand, though today this often comes down to simply telling the parents.
 
-An engagement ring is usually worn on the ring finger of the left hand. After the wedding, the wedding ring is worn on the same finger, and both rings are worn together. However, many modern French couples forgo the engagement ring altogether, opting for only wedding rings.
+The engagement ring (*bague de fiançailles*) is usually worn on the ring finger of the left hand. After the wedding, the wedding ring goes on the same finger and the two are worn together. Many modern couples, however, skip the engagement ring altogether.
 
-It's interesting that in France very popular [Marriage proposals in Paris](/en/proposal-in-paris/) — at the Eiffel Tower, on the bridges over the Seine, or in the city's romantic parks.
+[Proposals in Paris](/en/proposal-in-paris/) are very popular, of course: by the Eiffel Tower, on a bridge over the Seine or in one of the city’s romantic parks.
 
-### Bachelorette party and bachelor party
+### Hen and stag parties
 
-The French call a bachelorette party «enterrement de vie de jeune fille» (literally «funeral of a young girl's life»), and a bachelor party «enterrement de vie de garçon» («funeral of a bachelor's life»). These names sound dramatic, but in reality, they are fun celebrations with friends.
+The French call the hen party *enterrement de vie de jeune fille* (literally, “burial of life as a young girl”) and the stag party *enterrement de vie de garçon* (“burial of life as a bachelor”). It sounds dramatic, but in fact they are cheerful get-togethers with friends.
 
-Unlike the American tradition, French bachelorette and bachelor parties are usually more restrained and elegant. Popular [Romantic weekends in Paris](/en/weekend-in-paris/) or trips to wine regions, spa days, dinners at restaurants, rather than noisy parties at clubs.
+They tend to be more restrained and elegant than their American equivalents. Popular choices include [romantic weekends in Paris](/en/weekend-in-paris/), trips to wine regions, spa days and restaurant dinners rather than noisy nights in clubs.
 
-### Wedding registry — wish list
+### The liste de mariage
 
-One of the most practical French wedding traditions is creating a \*liste de mariage\*, or gift registry. Couples register at one or more stores (traditionally Galeries Lafayette, Printemps, La Redoute, or specialized wedding boutiques), choose items they need, and guests can purchase something from that list.
+One of the most practical French traditions is the *liste de mariage*, or wedding list. The couple register with one or more shops (traditionally Galeries Lafayette, Printemps, La Redoute or specialist boutiques), choose what they would like, and guests buy something from the list.
 
-This solves the problem of duplicate or unwanted gifts and helps guests with their choices. Invitations usually indicate where the registry is located, or guests can find out from [Best man](/en/blog/information/best-man/). Monetary gifts are also accepted and often preferred, especially if the couple is saving for a down payment on a home or for their honeymoon.
+It avoids duplicate or unwanted presents and makes the choice easier for guests. The invitation usually says where the list is held, or guests can ask one of the [witnesses](/en/blog/information/best-man/). Money is also a welcome gift, and often the preferred one, especially if the couple are saving for a home or a honeymoon.
 
-## Wedding Day: Structure and Customs
+## The wedding day
 
-French wedding traditions define a specific structure for the wedding day that differs from what Russian couples are accustomed to.
+A French wedding day has its own structure, which may be different from what you are used to.
 
-### Bride's Morning
+### The bride’s morning
 
-![French Wedding Traditions. Agence Chance](/media/202601-1147-resized-1280.webp)
+![Bride getting ready in France. Agence Chance](/media/202601-1147-resized-1280.webp)
 
-In the French tradition, the bride's morning is usually more relaxed than in the Russian tradition. The bride prepares at home or in a hotel with the help of close friends and a professional makeup artist. [Wedding hairstyles](/en/blog/information/wedding-hairstyles/) French style often looks natural and slightly unkempt (the famous «French chic»), unlike more structured hairstyles in other cultures.
+The bride’s morning is usually calmer than in the Russian tradition. She gets ready at home or in a hotel with the help of close friends and a professional make-up artist. French-style [wedding hairstyles](/en/blog/information/wedding-hairstyles/) often look natural and slightly undone, with that famous French chic, rather than highly structured.
 
-Traditionally, the groom should not see the bride in [wedding dress](/en/blog/information/wedding-dresses/) before the ceremony — this superstition is observed in France as well.
+Traditionally, the groom should not see the bride in her [wedding dress](/en/blog/information/wedding-dresses/) before the ceremony, and this superstition is respected in France too.
 
-### City Hall ceremony
+### The town hall ceremony
 
-City Hall ceremonies are usually scheduled for the morning or early afternoon. Only the closest family and friends attend – parents, witnesses, and a few friends. Many couples come to City Hall in elegant everyday attire, saving their festive outfits for a religious ceremony or reception.
+The civil ceremony is usually held in the morning or early afternoon. Only those closest to the couple attend: parents, witnesses and a few friends. Many couples wear smart everyday clothes and save their wedding outfits for the religious ceremony or the reception.
 
-After the official part at the city hall, a small cocktail reception or a light gathering is often organized right in the square in front of the building. This is a moment for initial congratulations and photos.
+Afterwards, there is often a small drinks reception on the square in front of the town hall, a moment for the first congratulations and photos.
 
-### Religious ceremony (optional)
+### The religious ceremony (optional)
 
-![French Wedding Traditions. Agence Chance](/media/202601-4016-resized-1280.webp)
+![Church wedding in France. Agence Chance](/media/202601-4016-resized-1280.webp)
 
-If a couple chooses a church wedding, it typically takes place a few hours after the civil ceremony at the registry office. A Catholic Mass can last an hour or more. The bride walks down the aisle with her father, who «gives her away» to the groom at the altar.
+If the couple choose a church wedding, it usually takes place a few hours after the town hall. A Catholic Mass can last an hour or more. The bride enters on her father’s arm, and he “gives” her to the groom at the altar.
 
-In France, there isn't a tradition of throwing rice or rose petals (it's often forbidden by churches for practical reasons), but guests might form a «tunnel» for the newlyweds as they exit the church.
+Many churches do not allow rice or rose petals for practical reasons, but guests can form a guard of honour as the newlyweds come out.
 
-### Cocktail
+### The vin d’honneur
 
-One of the key French wedding traditions is the vin d'honneur, a cocktail reception held between the ceremony and the banquet. This is an outdoor reception (in the garden of a chateau, on a restaurant terrace, in a park) where champagne, wine, and light appetizers such as canapés, verrines, and mini-tarts are served.
+A key French tradition is the *vin d’honneur*, the drinks reception between the ceremony and dinner. It is usually held outdoors, in the garden of a château, on a restaurant terrace or in a park, with Champagne, wine and light bites such as canapés, verrines and miniature tarts.
 
-The vin d'honneur lasts 1-2 hours and serves several purposes: it provides time for the newlyweds' photo session, allows guests to socialize in an informal setting, and creates a smooth transition to the evening banquet. The cocktail reception often includes more people than the banquet – colleagues, distant acquaintances, and neighbors.
+It lasts 1–2 hours and has several purposes. It gives the couple time for photos, lets guests chat informally and leads smoothly into the evening. More people are often invited to the *vin d’honneur* than to the dinner: colleagues, acquaintances, neighbours.
 
-### Wedding dinner
+### Le repas de noces: the wedding dinner
 
-A French wedding banquet is a work of art in itself. France is the country of haute cuisine, and this is reflected in the structure of the wedding dinner.
+A French wedding dinner is a work of art in itself. This is the home of haute cuisine, and it shows.
 
-A typical menu includes 4-6 courses: an aperitif with amuse-bouches (small appetizers), a cold appetizer (often foie gras or seafood), a hot appetizer (fish), a main course (meat or poultry), cheese (a mandatory element!), and dessert. Between courses, there can be a «trou normand» – a shot of Calvados or sorbet to «cleanse» the palate.
+A typical menu has 4–6 courses: an aperitif with *amuse-bouches* (small bites), a cold starter (often foie gras or seafood), a hot starter (fish), a main course (meat or poultry), cheese (an absolute must!) and dessert. In between, there may be a *trou normand*, a small glass of Calvados or a sorbet to cleanse the palate.
 
-Wine is paired with each dish, which is an important part of French gastronomic culture. Champagne is served at the beginning and when cutting the cake.
+Wine is matched to each course, an important part of French food culture. Champagne is served at the beginning and with the cake.
 
-An important difference from Russian weddings: the French banquet is more structured and calm. There is no tradition of shouting «Gorko!» (Bitters!), fewer contests and activities. The emphasis is on the quality of food, wine, and relaxed conversations. [Wedding Host & MC](/en/wedding-host/) plays a more modest role in the French style than at Russian celebrations.
+One important difference from a Russian wedding is that a French dinner is calmer and more structured. Nobody shouts “Gorko!”, and there are fewer games and activities. The focus is on good food, good wine and relaxed conversation. A [wedding host](/en/wedding-host/) plays a more discreet role than at a Russian celebration.
 
-### Pièce montée instead of cake
+### The pièce montée instead of a cake
 
-The traditional French wedding dessert is not the cake we are accustomed to, but a pièce montée (literally «assembled item») – a tower of profiteroles held together with caramel. The profiteroles are filled with cream (usually vanilla or chocolate) and arranged in a pyramid, decorated with caramel threads, sugar flowers, or macarons.
+The traditional French wedding dessert is not a tiered cake but a *pièce montée* (literally “assembled piece”), a tower of cream puffs held together with caramel. The puffs are filled with cream, usually vanilla or chocolate, and built into a pyramid decorated with spun caramel, sugar flowers or macarons.
 
-However, modern couples often choose classic cakes or combine both options. The cake cutting (or pièce montée) takes place after dinner and is accompanied by guests' applause.
+Modern couples often choose a classic cake or combine the two. The cake or *pièce montée* is cut after dinner to applause from the guests.
 
-### Dancing and fun
+### Dancing and celebration
 
-The dancing portion begins after dinner. The newlyweds' first dance (première danse) is a mandatory tradition. It's usually a slow, romantic dance, after which the parents join the couple, followed by the witnesses, and finally all the guests.
+After dinner comes the dancing. The couple’s first dance (*première danse*) is a must. It is usually slow and romantic, after which the parents join in, then the witnesses and finally everyone else.
 
-French weddings usually last until late at night or even into the morning. The music ranges from classical melodies to modern hits, often with a live band or DJ.
+French weddings generally go on until late at night, or even until morning. The music ranges from classics to current hits, often with a live band or a DJ.
 
-## Symbols and Omens
+## Symbols and superstitions
 
-French wedding traditions include many symbols and omens, some of which are still observed today.
+French weddings are full of symbols and superstitions, some of which are still observed today.
 
-### Colors and their meanings
+### Colours and their meaning
 
-White is the classic bridal color, symbolizing purity. In France, white wedding dresses became popular after Empress Eugénie's wedding in 1853. Blue is the color of fidelity (hence the tradition of «something blue»). Pink is a symbol of happiness and joy. Green is considered an unlucky color for a wedding (an old superstition is related to jealousy).
+White is the classic bridal colour and symbolises purity. In France, white wedding dresses became popular after Empress Eugénie’s wedding in 1853. Blue is the colour of fidelity (hence “something blue”). Pink stands for happiness and joy. Green is considered unlucky for a wedding, an old superstition linked to jealousy.
 
-### «Something old, something new, something borrowed, and something blue»
+### Something old, something new, something borrowed, something blue
 
-This tradition, though of English origin, is also popular in France. The bride must have: something old (a connection to the past, often a family heirloom), something new (a symbol of the future), something borrowed (happiness from a happily married friend), something blue (fidelity).
+Although this tradition is English, it is popular in France too. The bride should wear something old (a link with the past, often a family heirloom), something new (a symbol of the future), something borrowed (happiness from a happily married friend) and something blue (fidelity).
 
-### The garter — the bride's garter
+### La jarretière: the bride’s garter
 
-The garter tradition has medieval roots. At the end of the evening, the groom removes the garter from the bride's leg (often with his teeth, which amuses the guests) and throws it to the unmarried men. Whoever catches it is believed to get married next.
+The garter tradition has medieval roots. At the end of the evening, the groom removes the bride’s garter, often with his teeth, to much laughter, and throws it to the unmarried men. Whoever catches it will supposedly be the next to marry.
 
-Modern French couples often skip this tradition, considering it too frivolous, but it is still found at traditional weddings.
+Modern couples often leave this out because they find it too risqué, but you will still see it at traditional weddings.
 
-### Sugar-coated almonds
+### Dragées: sugared almonds
 
-One of the oldest French wedding traditions is to give guests dragées, almonds coated in sugar glaze. These candies symbolize the balance of life: the almond is bitter, and the sugar is sweet. An odd number (usually five) is traditionally given, symbolizing health, wealth, longevity, happiness, and fertility.
+One of the oldest French traditions is to give guests *dragées*, sugar-coated almonds. They symbolise the balance of life: the almond is bitter, the sugar sweet. There is traditionally an odd number, usually five, for health, wealth, long life, happiness and fertility.
 
-Dragées are packaged in small tulle or organza bags and given to each guest as a keepsake. This is an essential element of a French wedding.
+The *dragées* are wrapped in small tulle or organza bags and given to each guest as a keepsake. No French wedding is complete without them.
 
-## The role of family and witnesses
+## The role of the family and witnesses
 
-![French Wedding Traditions. Agence Chance](/media/202601-1h2a7477-1280.webp)
+![Family at a French wedding. Agence Chance](/media/202601-1h2a7477-1280.webp)
 
-French wedding traditions place particular importance on the roles of family and witnesses.
+The family and the witnesses have a special place in French wedding traditions.
 
-### The parents of the newlyweds
+### The parents
 
-In France, the bride's father traditionally walks his daughter down the aisle and «gives her away» to the groom. This moment symbolizes the bride's transition from her birth family to her new family. The bride's mother and the groom's parents occupy honored seats during the ceremony and at the reception hall.
+In France, the bride’s father traditionally walks his daughter to the altar and “gives” her to the groom, a symbol of her passage from one family to another. The bride’s mother and the groom’s parents have places of honour at the ceremony and at dinner.
 
-Parents often give speeches during the banquet, expressing their joy and wishes to the newlyweds. These speeches are usually short, touching, and emotional.
+The parents often give speeches during the meal to share their joy and wish the couple well. They are usually short, touching and full of emotion.
 
-### Witnesses
+### The témoins
 
-Witnesses play an important legal role in a civil ceremony; they sign documents along with the newlyweds. However, their role is not limited to formalities. Witnesses are usually the newlyweds' best friends who help organize the wedding, give speeches at the reception, and support the couple throughout the day.
+The witnesses have an important legal role at the town hall, where they sign the register with the couple. But they do much more than that. They are usually the couple’s best friends, and they help with the preparations, give speeches at dinner and support the couple throughout the day.
 
-Unlike the Russian tradition, where witnesses actively participate in contests and entertainment, French témoins play a more reserved role. Their main task is to be by the newlyweds' side and ensure their comfort.
+In the Russian tradition, the witnesses take an active part in the games and entertainment. French *témoins* are more discreet. Their main job is to be there for the couple and make sure they are comfortable.
 
 ## Regional differences
 
-France is a country with rich regional traditions, and wedding customs vary depending on the region.
+France has rich regional traditions, and wedding customs vary from one part of the country to another.
 
 ### Provence
 
-In Provence, weddings are often held outdoors, in lavender fields or vineyards. Traditionally, the bride wears a wreath of fresh herbs, and lavender is actively used in the decor. After the ceremony, the newlyweds can plant an olive tree – a symbol of peace and prosperity.
+In Provence, weddings are often held outdoors, among lavender fields or vineyards. The bride traditionally wears a crown of fresh herbs, and lavender features prominently in the decor. After the ceremony, the couple may plant an olive tree, a symbol of peace and prosperity.
 
 ### Brittany
 
-Celtic traditions are preserved in Brittany. Brides sometimes wear traditional Breton headdresses (coiffes), and Breton music with bagpipes is played at weddings. The gavotte dance is the traditional first dance at Breton weddings.
+Celtic traditions live on in Brittany. Brides sometimes wear a traditional Breton headdress (*coiffe*), and Breton music with bagpipes is played. The gavotte is the traditional first dance.
 
 ### Alsace
 
-Alsatian weddings are influenced by German culture. The tradition of «[Bachelor party](https://germanfoods.org/german-food-facts/german-wedding-traditions/)»A noisy pre-wedding party with the smashing of dishes (believed to bring good luck).
+Weddings in Alsace show the influence of German culture. A popular custom is the [Polterabend](https://germanfoods.org/german-food-facts/german-wedding-traditions/), a noisy party on the eve of the wedding at which crockery is smashed to bring good luck.
 
-## Modern French Weddings
+## French weddings today
 
-Modern French wedding traditions are evolving, maintaining a balance between honoring the past and embracing the new.
+French wedding traditions continue to evolve, with respect for the past and openness to new ideas.
 
-### Eclectic
+### Mixing styles
 
-![French Wedding Traditions. Agence Chance](/media/202601-1h2a9511-1280.webp)
+![French-Russian wedding. Agence Chance](/media/202601-1h2a9511-1280.webp)
 
-Franco-Russian couples often create a unique synthesis of traditions from both cultures. An official ceremony at the mayor's office, in the French style, can be combined with a more emotional and lively banquet in the Russian style. [Wedding planner](/en/blog/information/why-is-a-wedding-planner-needed/), Specializing in Franco-Russian celebrations, they will help harmoniously combine different traditions.
+French-Russian couples often create a unique blend of both cultures. A formal French ceremony at the town hall can be followed by a livelier, more emotional reception in the Russian style. A [wedding planner](/en/blog/information/why-is-a-wedding-planner-needed/) who specialises in French-Russian weddings will help you combine the two in harmony.
 
-### Environmental awareness
+### Eco-friendly weddings
 
-Many modern French couples are choosing eco-friendly weddings: local seasonal products, minimal plastic, flowers from local farmers, vintage decor instead of disposable items. This reflects the growing environmental consciousness of French society.
+Many French couples today opt for an environmentally friendly wedding: local, seasonal food, as little plastic as possible, flowers from nearby growers, and vintage decor instead of disposable items. This reflects a growing awareness in French society as a whole.
 
-### Personalization
+### Making it personal
 
-The French are increasingly moving away from strict traditions in favor of personalization. Couples are creating unique ceremonies that reflect their love story, choosing non-traditional locations, and writing their own vows. However, certain elements—civil registration, quality cuisine, and elegance—remain unchanged.
+The French are moving away from strict conventions towards something more personal. Couples create ceremonies that reflect their love story, choose unusual venues and write their own vows. But some things never change: the town hall, good food and elegance.
 
-## French-Russian wedding planning
+## Planning a French-Russian wedding
 
-For couples combining French and Russian wedding traditions, meticulous planning is essential.
+If you want to combine French and Russian traditions, careful planning is essential.
 
-### Timing and daily structure
+### Timing and structure
 
-French weddings are generally longer than Russian ones, but less intense. It is important to think about [Wedding day timeline](/en/blog/information/wedding-day-timing/) so as to take into account the features of both cultures: a formal ceremony in the morning, a long cocktail hour, a multi-course dinner lasting for hours, and dancing until the morning.
+French weddings are usually longer than Russian ones but less intense. Plan your [wedding day timeline](/en/blog/information/wedding-day-timing/) with both cultures in mind: an official ceremony in the morning, a long cocktail, a dinner of several courses lasting several hours, and dancing until dawn.
 
 ### Budget
 
-[Wedding budget in France](/en/blog/information/wedding-budget-in-france/) often higher than in Russia, especially in Paris. The French traditionally invest heavily in the quality of food, wine, and location. It is important to prioritize in advance and allocate the budget wisely.
+A [wedding budget in France](/en/blog/information/wedding-budget-in-france/) is often higher than in Russia, especially in Paris. The French traditionally spend a good deal on the quality of the food, the wine and the venue. Set your priorities early and allocate your budget wisely.
 
-### Working with contractors
+### Working with vendors
 
-French [wedding vendors](/en/wedding-vendors/) value professionalism and punctuality. [Wedding photographer](/en/blog/information/wedding-photographer/) In France, the work is usually more in a reportage style than in Russia, creating natural, lively shots. The service [full wedding planning](/en/full-wedding-planning/) especially useful for couples unfamiliar with local customs.
+French [wedding vendors](/en/wedding-vendors/) value professionalism and punctuality. A [wedding photographer](/en/blog/information/wedding-photographer/) in France usually works in a more documentary style than in Russia, creating natural, lively pictures. Our [full wedding planning service](/en/full-wedding-planning/) is especially helpful if you are not familiar with the way things work locally.
 
-## Conclusion
+## In short
 
-French wedding traditions are a unique blend of elegance, practicality, and deep symbolism. From the mandatory civil registration at the town hall to the pièce montée, from the vin d’honneur to the dragées – each element has its own significance and creates the unique atmosphere of a French celebration.
+French wedding traditions are a unique combination of elegance, practicality and deep symbolism. From the compulsory ceremony at the town hall to the *pièce montée*, from the *vin d’honneur* to the *dragées*, each element has its meaning and adds to the special atmosphere of a French celebration.
 
-For Franco-Russian couples, understanding these traditions opens up the possibility of creating a truly unique wedding that combines the best of both cultures. The elegance and sophistication of the French approach perfectly complement the emotionality and warmth of Russian traditions.
+For French-Russian couples, understanding these customs is an opportunity to create a truly unique wedding that brings together the best of both cultures. French refinement and Russian warmth complement each other beautifully.
 
-The main thing to remember is that traditions exist not to restrict, but to inspire. Choose what resonates with you, adapt it to your partner, and create your own love story, in which French wedding traditions will become a beautiful frame for your unique celebration.
+Remember that traditions are there to inspire you, not to limit you. Choose the ones that speak to you, adapt them to who you are and let them be a beautiful frame for your own love story.

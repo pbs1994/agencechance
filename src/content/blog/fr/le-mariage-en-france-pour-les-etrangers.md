@@ -1,204 +1,176 @@
 ---
 key: "marriage-in-france-for-foreigners"
-title: "Le mariage en France pour les étrangers : guide complet sur les documents, les délais et la cérémonie"
-metaTitle: "Le mariage en France pour les étrangers"
-description: "Comment se marier en France pour les étrangers — lorsque l'un des conjoints ou les deux ne sont pas de nationalité française. Documents, apostille, délais, coût et erreurs courantes."
+title: "Se marier en France quand on est étranger : documents, délais et cérémonie"
+metaTitle: "Se marier en France quand on est étranger : le guide"
+description: "Comment se marier en France si l’un des futurs époux ou les deux ne sont pas français : documents, apostille, délais, coûts et erreurs les plus fréquentes."
 date: "2026-08-06"
 updated: "2026-08-06"
 cover: "202608-2-2"
 legacyUrl: "/fr/blog/info/le-mariage-en-france-pour-les-etrangers/"
 ---
 
-L'amour ne connaît pas de frontières — mais l'administration française, hélas, les connaît très bien. Si vous prévoyez de **le mariage en France**, Si l'un des futurs époux (ou les deux) est ressortissant d'un autre pays, vous devrez non seulement vivre une histoire d'amour, mais aussi vous lancer dans un parcours bien concret entre mairie, consulats, traductions et cachets. La bonne nouvelle, c’est que ce parcours est tout à fait réalisable : des milliers de couples internationaux se marient en France chaque année, et avec une bonne préparation, la procédure s’avère prévisible et compréhensible.
+L’amour ne connaît pas de frontières. L’administration française, elle, les connaît très bien. Si vous souhaitez **vous marier en France** et que l’un de vous (ou les deux) est ressortissant d’un autre pays, vous attendent la romance, mais aussi un parcours très concret entre mairie, consulats, traductions et tampons. La bonne nouvelle : ce parcours est tout à fait réalisable. Des milliers de couples internationaux se marient chaque année en France, et une bonne préparation rend la procédure claire et prévisible.
 
-Cet article s'adresse en premier lieu aux étrangers qui souhaitent se marier officiellement en France, qu'il s'agisse d'un couple dont les deux conjoints sont étrangers ou d'une union dans laquelle l'un des futurs conjoints n'a pas la nationalité française.
+Cet article s’adresse avant tout aux étrangers qui veulent se marier officiellement en France, que vous soyez tous deux étrangers ou que l’un de vous seulement n’ait pas la nationalité française.
 
-Dans cet article, nous allons aborder tous ces points un par un : qui a le droit de se marier officiellement en France, quand faut-il être inscrit au registre de la population et quelles sont les exceptions, quels documents faut-il rassembler, qu'est-ce qu'un apostille, le certificat de coutume et le certificat de célibat, comment se déroule la publication des bans, si un interprète est nécessaire lors de la cérémonie, combien de temps tout cela dure et combien cela coûte, et — ce qui est particulièrement important pour notre équipe chez Agence Chance — comment concilier l'enregistrement officiel avec la belle cérémonie symbolique de vos rêves.
+Nous verrons tout dans l’ordre : qui peut se marier en France, dans quels cas il faut y résider et quelles sont les exceptions, quels documents réunir, ce que sont l’apostille, le certificat de coutume et le certificat de célibat, comment se passe la publication des bans, s’il faut un interprète, combien de temps cela dure et combien cela coûte. Et, un sujet qui nous tient à cœur chez Agence Chance, comment associer le mariage officiel à la cérémonie symbolique de vos rêves.
 
-## Qui a le droit de se marier en France ?
+## Qui peut se marier en France ?
 
-Commençons par l'essentiel : **le mariage en France** ouvert à tous, quelle que soit la nationalité. La législation française (articles 63 et 144 à 164 du Code civil) n’exige pas qu’au moins l’un des époux soit français. Peuvent se marier deux étrangers, un Français et une étrangère, deux étrangères — toute combinaison est possible, y compris les couples de même sexe, puisque les mariages entre personnes de même sexe sont légaux en France depuis 2013.
+Commençons par l’essentiel : le **mariage en France** est ouvert à tous, quelle que soit la nationalité. La loi (articles 63 et 144 à 164 du Code civil) n’exige pas que l’un des époux soit français. Deux étrangers, un Français et une étrangère, deux étrangères : toutes les combinaisons sont possibles, y compris pour les couples de même sexe, qui peuvent se marier en France depuis 2013.
 
-Cependant, « ouvert à tous » ne signifie pas « sans conditions ». Pour se marier, les futurs époux doivent remplir plusieurs conditions essentielles :
+Mais « ouvert à tous » ne veut pas dire « sans conditions ». Les futurs époux doivent remplir plusieurs exigences :
 
--   **Âge.** Les deux époux doivent être majeurs, c'est-à-dire avoir atteint l'âge de 18 ans. Les exceptions concernant les mineurs sont extrêmement rares et nécessitent une autorisation spéciale du procureur.
+-   **L’âge.** Vous devez tous deux être majeurs, c’est-à-dire avoir au moins 18 ans. Les dérogations pour les mineurs sont rarissimes et nécessitent l’autorisation du procureur.
+-   **L’absence de mariage en cours.** La France ne reconnaît que la monogamie. Si vous avez déjà été marié, il faut fournir la preuve du divorce ou l’acte de décès de votre ancien conjoint.
+-   **L’absence de lien de parenté proche.** Le mariage est interdit entre parents et enfants ainsi qu’entre frères et sœurs.
+-   **Un consentement libre et réel.** Vous devez tous deux vous marier volontairement et en connaissance de cause. C’est sur cette condition que repose la lutte contre les mariages de complaisance.
 
--   **Absence de mariage en cours.** La France ne reconnaît que la monogamie. Si vous avez déjà été marié(e), vous devrez fournir un justificatif de divorce ou un acte de décès de votre conjoint.
+La situation administrative du conjoint étranger est une question à part. En France, la liberté de se marier est un droit fondamental, protégé par la Constitution. Concrètement, même une personne présente avec un visa de tourisme peut se marier officiellement, à condition que l’union soit sincère et non fictive (« mariage blanc » ou « mariage gris »). Une réserve importante : le mariage ne donne pas automatiquement le droit de séjourner en France, et un visa de tourisme ne permet pas de s’y installer. Pour cela, il faut demander séparément, après le mariage, un visa de long séjour ou un titre de séjour « vie privée et familiale ».
 
--   **Absence de lien de parenté proche.** Le mariage entre parents en ligne directe (parents et enfants) et entre frères et sœurs est interdit.
+![Couple international se mariant en France](/media/202608-1h2a3845-1280.webp)
 
--   **Un consentement libre et éclairé.** Les deux parties doivent se marier de leur plein gré et en toute connaissance de cause. C'est précisément cette condition qui est au cœur de la lutte contre les mariages blancs.
+## Faut-il habiter en France ? Domicile, résidence et exceptions
 
-Le statut migratoire du conjoint étranger constitue une question à part. Il est important de comprendre ici que le droit au mariage est considéré en France comme un droit constitutionnel fondamental. Concrètement, cela signifie que même une personne séjournant dans le pays avec un visa touristique peut se marier officiellement, à condition que l’union soit sincère et non fictive (« mariage blanc » ou « mariage gris »). Une précision importante : le mariage en lui-même ne confère pas automatiquement un droit de séjour, et un visa touristique ne permet pas de s’installer durablement en France. Pour cela, il faudra, après le mariage, faire une demande distincte de visa de longue durée ou de titre de séjour (titre « vie privée et familiale »).
+C’est l’une des questions les plus fréquentes des couples internationaux. La réponse est oui, au moins formellement, mais la règle est moins stricte qu’on ne le craint.
 
-![](/media/202608-1h2a3845-1280.webp)
+Selon la loi, un **mariage en France** est célébré dans la commune où l’un des futurs époux au moins a son **domicile** ou sa **résidence**. Condition essentielle : cette résidence doit être établie par **au moins un mois d’habitation continue** à la date de publication des bans.
 
-## Quand faut-il disposer d'un enregistrement (domicile ou résidence) — et quelles sont les exceptions ?
+La différence entre les deux notions est importante :
 
-L'une des questions les plus fréquentes chez les couples internationaux est la suivante : faut-il nécessairement résider en France pour s'y marier ? La réponse est oui, du moins d'un point de vue formel — mais ce n'est pas aussi contraignant que beaucoup le craignent.
+-   Le **domicile** est votre lieu de vie principal et permanent, votre adresse officielle.
+-   La **résidence** est l’endroit où vous vivez réellement et de façon stable, même si ce n’est pas votre logement principal. C’est elle qui aide les couples internationaux : il suffit d’avoir vraiment habité un mois dans la commune, par exemple en location, pour pouvoir s’y marier.
 
-Conformément à la loi **le mariage en France** est célébré dans la commune (mairie) où au moins l'un des futurs époux réside **domicile (domicile)** ou **résidence**. Exigence essentielle : cette résidence doit être installée **au moins un mois de résidence ininterrompue** à la date de publication des interdictions.
+**Exceptions et assouplissements :**
 
-La distinction entre ces deux notions est importante :
+-   Vous pouvez choisir la mairie du lieu où habite l’un de vous, mais aussi **celle où habite l’un de vos parents**. La loi le permet, et beaucoup de couples en profitent pour se marier dans la ville de leur famille.
+-   Si vous vivez tous deux à l’étranger et qu’aucun de vous n’a de résidence en France, la cérémonie officielle en mairie ne sera pas possible. Vous pouvez toutefois vous marier à l’étranger (dans un consulat, par exemple, ou selon la loi locale), puis faire transcrire l’acte à l’état civil français. Pour un mariage entièrement organisé en France, cette solution est moins pratique.
 
--   **Domicile** — il s'agit de votre lieu de résidence principal et permanent (là où vous êtes officiellement « inscrit », pour employer un terme courant).
+La résidence se prouve par des documents courants : bail, factures d’électricité ou d’eau, attestation bancaire, etc. Chaque mairie peut interpréter la liste un peu différemment. Le premier réflexe est donc toujours le même : contacter la mairie concernée et demander ses exigences. Les règles générales sont détaillées sur le [site du ministère de la Justice](https://www.justice.fr/themes/mariage).
 
--   **Résidence** — il s'agit du lieu où une personne réside effectivement et de manière stable, même s'il ne s'agit pas de son domicile principal. C'est précisément cette disposition qui vient en aide aux couples internationaux : il suffit de résider effectivement dans une commune pendant un mois (par exemple, en louant un logement) pour obtenir le droit de s'y marier.
+## Les documents nécessaires
 
-**Quelles sont les exceptions et les dérogations :**
+Passons à la partie la plus laborieuse. Il y a une liste de base, identique pour tous, et une liste complémentaire dès qu’une nationalité étrangère entre en jeu.
 
--   Vous pouvez choisir la mairie non seulement en fonction du lieu de résidence de l'un des conjoints, mais aussi **au lieu de résidence de l'un des parents** des futurs époux (le père ou la mère). Il s'agit d'une possibilité prévue par la loi, à laquelle ont recours les couples souhaitant se marier à l'église dans la ville d'origine de la famille.
+**Le dossier de base, pour chacun des époux :**
 
--   Si les deux conjoints vivent à l'étranger et qu'aucun d'entre eux n'a de résidence en France, il n'est pas possible d'organiser une cérémonie officielle à la mairie — mais il reste la possibilité de se marier à l'étranger (par exemple, au consulat ou selon la législation locale), avec une transcription ultérieure dans le registre français. Pour un mariage 100 % français « clé en main », cette solution est moins pratique.
+-   Une pièce d’identité en cours de validité (passeport ou carte d’identité).
+-   Une copie récente de l’acte de naissance : de moins de 3 mois s’il est délivré en France ; en général de moins de 6 mois s’il est délivré à l’étranger, avec traduction et apostille ou légalisation.
+-   Un justificatif de domicile ou de résidence (factures, bail).
+-   Les informations sur les témoins, de 2 à 4 personnes : nom, prénoms, profession, adresse, date et lieu de naissance, copie de la pièce d’identité.
 
-La résidence est justifiée par des documents courants : contrat de location, factures d'électricité ou d'eau, attestation bancaire, etc. Chaque mairie peut interpréter cette liste à sa manière ; c’est pourquoi la première démarche concrète est toujours la même : contacter la mairie concernée pour vérifier ses exigences. Les règles générales relatives au choix de la commune et aux conditions du mariage sont détaillées sur le site officiel [sur le portail du ministère français de la Justice](https://www.justice.fr/themes/mariage).
+**En complément, selon votre situation :**
 
-## Documents nécessaires pour se marier en France
+-   Si vous avez déjà été marié : le jugement de divorce ou l’acte de décès de l’ancien conjoint.
+-   Si vous avez signé un contrat de mariage : l’attestation du notaire.
+-   Pour le conjoint étranger : des documents spécifiques, détaillés dans la partie suivante.
 
-Passons maintenant à la partie la plus fastidieuse. La liste des documents se divise en deux catégories : les « documents de base », identiques pour tous, et les « documents supplémentaires », qui s'ajoutent lorsque la nationalité étrangère entre en jeu.
+Il ne suffit pas d’apporter à la mairie un acte de naissance étranger. Le système français de vérification des actes (COMEDEC) ne traite pas les documents étrangers. La mairie contrôle donc elle-même l’apostille ou la légalisation et la traduction certifiée, ce qui allonge la procédure. Nous y revenons plus bas.
 
-**Formule de base pour chacun des conjoints :**
+Si vous cherchez déjà un lieu, réfléchissez dès maintenant à la place de la partie officielle dans votre journée, et à l’aide précieuse d’un professionnel pour un mariage international. Nous en parlons en détail dans notre article [Pourquoi faire appel à un organisateur de mariage](/fr/blog/info/pourquoi-faire-appel-a-un-organisateur-de-mariage/) : il gère la logistique pour que les papiers ne prennent pas le pas sur la romance.
 
--   Une pièce d'identité en cours de validité (passeport ou carte d'identité).
-
--   Une copie récente de l'acte de naissance : pour un document délivré en France, datant de moins de 3 mois ; pour un document délivré à l'étranger, datant en règle générale de moins de 6 mois, accompagné d'une traduction et d'un apostille/d'une légalisation.
-
--   Justificatif de domicile ou de résidence (factures, contrat de location).
-
--   Informations concernant les témoins : entre 2 et 4 personnes, leurs noms et prénoms, professions, adresses, dates et lieux de naissance, copies de leurs pièces d'identité.
-
-**De plus, selon la situation :**
-
--   Pour les personnes ayant déjà été mariées : décision de divorce ou acte de décès de l'ancien conjoint.
-
--   En cas de contrat de mariage enregistré chez un notaire : une attestation correspondante.
-
--   Pour le conjoint étranger, certains documents spécifiques sont requis ; nous en parlerons dans la section suivante.
-
-Il n'est pas possible de simplement apporter un acte de naissance étranger à la mairie : le système français de vérification interadministrative des actes (COMEDEC) ne prend pas en charge les documents étrangers. La mairie doit donc vérifier manuellement l'apostille ou la légalisation ainsi que la traduction certifiée, ce qui allonge la procédure. Vous trouverez plus de détails à ce sujet ci-dessous.
-
-Si vous êtes déjà à la recherche d'un lieu, il est utile de savoir à l'avance comment la partie officielle s'intégrera dans le programme général de la journée — et pourquoi, lors d'un mariage international, un organisateur professionnel peut s'avérer d'une aide précieuse. Nous abordons ce sujet en détail dans cet article [Pourquoi avez-vous besoin d'un organisateur de mariage ?](/fr/blog/info/pourquoi-faire-appel-a-un-organisateur-de-mariage/): il permet d'organiser la logistique de manière à ce que les formalités administratives ne viennent pas gâcher le romantisme.
-
-![](/media/202608-1h2a8112-1280.webp)
+![Jeunes mariés après leur mariage en France](/media/202608-1h2a8112-1280.webp)
 
 ## Apostille, traduction, certificat de coutume et certificat de célibat
 
-C'est le cœur de la partie « internationale » du dossier et la principale source de retards. Examinons chaque élément.
+C’est le cœur de la partie « internationale » du dossier, et la principale cause de retard. Voyons chaque élément.
 
-**Apostille ou légalisation.** Tout document officiel étranger (notamment un acte de naissance) doit être légalisé pour pouvoir être utilisé en France. Il existe deux procédures :
+**Apostille ou légalisation.** Tout document officiel étranger, à commencer par l’acte de naissance, doit être authentifié pour être utilisé en France. Il existe deux voies :
 
--   **Apostille** — une procédure simplifiée pour les pays signataires de la Convention de La Haye de 1961. Il s'agit d'un cachet spécial apposé dans le pays d'origine du document, qui certifie l'authenticité de la signature et du cachet (mais pas le contenu du document).
+-   **L’apostille** est une procédure simplifiée pour les pays signataires de la convention de La Haye de 1961. C’est un cachet spécial, apposé dans le pays d’origine du document, qui certifie l’authenticité de la signature et du sceau (mais non le contenu).
+-   **La légalisation** est une procédure plus longue, pour les pays qui n’ont pas adhéré à la convention. Elle passe par la voie diplomatique.
 
--   **Légalisation** — une procédure plus longue pour les pays non signataires de la Convention de La Haye. Elle s'effectue par la voie diplomatique.
+La voie à suivre dépend uniquement du pays qui a délivré le document.
 
-La procédure à suivre dépend exclusivement du pays qui a délivré le document.
+**Traduction certifiée.** Les documents en langue étrangère doivent être traduits en français par un **traducteur assermenté**, agréé auprès d’une cour d’appel française. La mairie n’acceptera ni une traduction maison, ni celle d’un service en ligne.
 
-**Traduction certifiée conforme.** Un document rédigé dans une langue étrangère doit être traduit en français **traducteur assermenté**, agréé auprès de la cour d'appel française. La mairie n'acceptera pas les traductions « à la main » ni celles réalisées via un service en ligne.
+**Certificat de coutume.** Il atteste que le conjoint étranger a le droit de se marier selon la loi de son pays et expose les règles applicables du droit de la famille. Il est délivré par le consulat du pays d’origine en France ou par un avocat spécialisé en droit international. Il n’est pas toujours exigé, mais son absence peut bloquer le dossier dans certaines communes : mieux vaut se renseigner à l’avance.
 
-**Certificat de coutume (certificat attestant d'une coutume).** Ce document atteste que le conjoint étranger est habilité à se marier conformément à la législation de son pays et expose les dispositions applicables du droit de la famille de son État. Il est délivré par le consulat du pays d'origine en France ou par un avocat spécialisé en droit international. Il n'est pas toujours exigé, mais son absence peut bloquer le dossier dans certaines communes ; il est donc préférable de se renseigner à l'avance.
+**Certificat de célibat.** Il confirme que la personne n’est pas mariée dans son pays. Il est souvent délivré par le même consulat ou la même ambassade. Dans certains pays, les deux certificats (coutume et célibat) ne font qu’un.
 
-**Certificat de célibat (attestation de célibat).** Atteste que la personne n'est pas liée par un mariage en vigueur dans son pays. Il est souvent délivré par le même consulat ou la même ambassade. Dans certains pays, ces deux certificats (de coutume et de célibat) sont regroupés en un seul document.
+Notre principal conseil : demandez le certificat de coutume et le certificat de célibat au moins 3 mois avant la date prévue. Certains consulats mettent des semaines, voire des mois, à les délivrer, et ce sont eux qui font le plus souvent déraper le calendrier.
 
-Le conseil principal concernant cette étape : demandez le certificat de coutume et le certificat de célibat au moins trois mois avant la date prévue. Certains consulats mettent des semaines, voire des mois, à les délivrer, et ce sont justement ces documents qui, le plus souvent, font dérailler le calendrier.
+## La publication des bans
 
-## Publication des interdictions : annonce de mariage
+Une fois le dossier complet et accepté vient une étape obligatoire : la **publication des bans**, l’annonce officielle du futur mariage, affichée à la mairie.
 
-Une fois le dossier constitué et accepté, vient l'étape obligatoire — **publication des bans**. Il s'agit de l'avis officiel de mariage à venir, affiché sur les portes de la mairie.
+L’essentiel à savoir :
 
-Faits marquants :
+-   L’annonce mentionne vos noms, prénoms, professions et lieux de résidence, ainsi que le lieu prévu de la cérémonie.
+-   Elle reste affichée **au moins 10 jours**, à compter du lendemain de l’affichage. Si les bans sont publiés le 1ᵉʳ juin, le mariage peut avoir lieu au plus tôt le 11 juin.
+-   Les bans sont publiés à la mairie du lieu de la cérémonie **et** à la mairie du domicile de chacun des époux. S’il s’agit de trois communes différentes, l’annonce est affichée dans les trois.
+-   Après la publication, vous avez un an pour vous marier.
 
--   L'annonce mentionne les prénoms, noms, professions et lieux de résidence des futurs époux, ainsi que la date et le lieu de la cérémonie.
+Le but de cette procédure est historique : permettre à toute personne ayant connaissance d’un empêchement de le signaler.
 
--   Il est affiché **au moins 10 jours**. Le délai commence à courir le lendemain de la publication. Si les bans sont publiés le 1er juin, la date la plus proche pour le mariage est le 11 juin.
+**L’audition préalable.** Pour les couples internationaux, il y a presque toujours une étape de plus. L’officier d’état civil peut vous entendre, ensemble ou séparément, pour s’assurer que votre intention de vous marier est sincère. Cette mesure, instaurée par une loi de 2003, est particulièrement fréquente pour les mariages mixtes. Elle n’a pas lieu si elle est manifestement inutile. En cas de soupçon de mariage fictif, le dossier peut être transmis au procureur de la République, qui peut suspendre la procédure de 15 jours à un mois, avec prolongation possible. Un dossier honnête et complet est donc dans votre intérêt.
 
--   Les publications sont affichées à la mairie du lieu où se tiendra la cérémonie **et** à la mairie du lieu de résidence de chacun des époux. Si le futur marié, la future mariée et le lieu du mariage se trouvent dans trois communes différentes, les avis sont affichés dans les trois mairies.
+![Cérémonie de mariage civil en France](/media/202608-001340-1280.webp)
 
--   Une fois publié, l'acte de mariage est valable pour la conclusion d'un mariage pendant un an.
+## Un interprète à la cérémonie
 
-Cette procédure revêt une importance historique : elle permet à toute personne ayant connaissance d'un obstacle au mariage de le signaler.
-
-**Audition préliminaire.** Pour les couples internationaux, une étape supplémentaire est presque toujours prévue : l’officier d’état civil est habilité à mener un entretien — conjoint ou séparé — afin de s’assurer de la sincérité et de la réalité de l’intention de se marier. Cette mesure, introduite par la loi de 2003, s’applique particulièrement souvent aux mariages mixtes. L’entretien n’a pas lieu s’il n’est manifestement pas nécessaire. Si l’administration soupçonne un mariage blanc, le dossier peut être transmis au procureur de la République, qui est habilité à suspendre la procédure pour une durée de 15 jours à un mois (renouvelable). Il est donc dans votre intérêt de veiller à l’honnêteté et à l’exhaustivité de votre dossier.
-
-![](/media/202608-001340-1280.webp)
-
-## Un interprète lors de la cérémonie
-
-Si l'un des époux ou l'un des témoins ne maîtrise pas suffisamment le français, il faudra, lors de la cérémonie à la mairie, **traducteur**. Ce n'est pas une simple formalité : l'officier d'état civil est tenu de s'assurer que chaque partie comprend le sens des mots prononcés et le caractère volontaire de son consentement.
+Si l’un de vous ou l’un des témoins ne maîtrise pas assez le français, il faudra un **interprète** à la mairie. Ce n’est pas une simple formalité : l’officier d’état civil doit s’assurer que chacun comprend les paroles prononcées et ce à quoi il consent.
 
 Quelques points pratiques :
 
--   Un traducteur doit généralement être **indépendant et assermenté (traducteur-interprète assermenté)** — Il est déconseillé de désigner l'un des témoins ou un proche parent pour remplir ce rôle, afin d'éviter tout conflit d'intérêts.
+-   L’interprète doit en principe être **indépendant et assermenté**. Mieux vaut ne pas confier ce rôle à un témoin ou à un proche, afin d’éviter tout conflit d’intérêts.
+-   Les exigences varient : certaines mairies tiennent à un interprète assermenté, d’autres sont plus souples. Renseignez-vous à l’avance.
+-   L’interprète peut aussi être nécessaire lors de l’audition préalable.
 
--   Les mairies ont des positions différentes quant à ces exigences : certaines exigent expressément un interprète assermenté, tandis que d'autres acceptent des solutions plus souples. Renseignez-vous à l'avance.
+Cela concerne tout particulièrement les couples russophones : les interprètes assermentés russe-français sont très demandés, et il faut réserver tôt. Si vous prévoyez un mariage bilingue, pensez-y suffisamment à l’avance pour que les invités russophones et francophones se sentent tous de la fête.
 
--   Un interprète peut s'avérer nécessaire non seulement lors de la cérémonie, mais aussi lors de l'entretien préliminaire.
+## Combien de temps faut-il ?
 
-Cela vaut tout particulièrement pour les couples russophones : les services d’un traducteur assermenté russe-français sont très demandés, et il est conseillé de réserver un bon professionnel à l’avance. Si vous prévoyez un mariage bilingue, il est important d’y réfléchir à l’avance, afin que les deux parties, tant la russe que la française, se sentent pleinement intégrées à la fête.
+Il faut distinguer le **délai légal** du **délai réel**.
 
-## Combien de temps dure la procédure ?
+-   Le **minimum légal**, ce sont les 10 jours de publication des bans. En théorie, si le dossier était accepté sur-le-champ, vous pourriez vous marier en un peu plus d’une semaine et demie.
+-   Le **délai réel** est une tout autre histoire. La plupart des mairies demandent le dossier complet 1 à 3 mois avant la cérémonie. Il faut y ajouter le temps d’obtenir les documents étrangers, l’apostille, les traductions, le certificat de coutume, une éventuelle audition et la publication des bans.
 
-Il est important ici de faire la distinction entre **délai légal** et **durée effective**.
-
--   **Notions juridiques de base** — ce sont justement ces 10 jours de publication des interdictions. En théorie, si les dossiers étaient traités instantanément, le mariage pourrait être célébré un peu plus d'une semaine et demie plus tard.
-
--   **Durée réelle** — C’est une tout autre histoire. La plupart des mairies demandent de leur remettre un dossier complet entre 1 et 3 mois avant la cérémonie. À cela s’ajoute le temps nécessaire pour obtenir les documents étrangers, l’apostille, la traduction, le certificat de coutume, l’éventuel entretien et la publication des bans.
-
-Un repère réaliste pour un couple international — **de 2 à 4 mois** pour l'ensemble des démarches, voire davantage dans les cas complexes (lenteur du consulat, intervention du procureur). Notre conseil est simple : dès que la date du mariage est fixée, commencez immédiatement à rassembler les documents — n'attendez pas « un mois avant ».
+Pour un couple international, comptez de façon réaliste **2 à 4 mois** pour l’ensemble des démarches, et davantage dans les cas compliqués (consulat lent, intervention du procureur). Notre conseil est simple : dès que la date est fixée, commencez à réunir les documents. N’attendez pas le dernier mois.
 
 ## Combien coûte un mariage en France ?
 
-Bonne nouvelle : la cérémonie civile en elle-même est gratuite. Inscription **le mariage en France** À la mairie, il n'y a pas de frais à payer : l'État ne demande pas d'argent pour vous marier.
+Bonne nouvelle : la cérémonie civile est gratuite. La mairie ne perçoit aucun droit pour célébrer un **mariage en France**.
 
-Des frais sont liés à la préparation des documents :
+Les frais concernent la préparation des documents :
 
--   **Traductions certifiées conformes** par un traducteur assermenté — généralement à partir de quelques dizaines d'euros par document, en fonction du volume.
+-   **Les traductions certifiées** par un traducteur assermenté : en général à partir de quelques dizaines d’euros par document, selon la longueur.
+-   **L’apostille ou la légalisation :** le coût et les délais dépendent du pays d’origine du document.
+-   **Le certificat de coutume :** nettement plus cher s’il est établi par un avocat plutôt que par un consulat.
+-   **L’interprète assermenté à la cérémonie :** facturé à part.
 
--   **Apostille ou légalisation** — Le coût et les délais dépendent du pays où le document est délivré.
+Le total varie beaucoup selon votre nationalité et l’origine des documents, mais il faut généralement compter quelques centaines d’euros pour toute la partie administrative. Rien de comparable avec le coût de la fête elle-même, et c’est là que commence le plus agréable.
 
--   **Certificat de coutume** — si c'est un avocat qui le délivre, et non le consulat, cela peut coûter nettement plus cher.
+![Fête de mariage en France](/media/202608-4144-resized-1280.webp)
 
--   **Services d'un interprète assermenté lors d'une cérémonie** — sont facturés séparément.
+## Mariage officiel ou cérémonie symbolique : que choisir ?
 
-Le montant total varie considérablement en fonction de la nationalité et du pays d'origine des documents, mais en règle générale, il s'élève à plusieurs centaines d'euros pour l'ensemble des démarches administratives. Ce montant n'est en rien comparable au coût de la cérémonie et de la fête de mariage proprement dites — et c'est là que commence la partie la plus agréable de l'organisation.
+Beaucoup de couples internationaux sont surpris d’apprendre que la cérémonie civile française est assez courte et très formelle : quelques minutes, la lecture d’articles du Code civil, les signatures, et vous voilà mariés. C’est un acte juridique important, mais il ressemble rarement au mariage dont on rêve.
 
-![](/media/202608-4144-resized-1280.webp)
+C’est pourquoi tant de couples choisissent un **mariage en deux temps** :
 
-## Enregistrement officiel ou cérémonie symbolique : que choisir ?
+1.  **Le mariage officiel à la mairie**, la partie courte et obligatoire qui donne à votre **mariage en France** sa valeur légale.
+2.  **La cérémonie symbolique**, la fête personnelle et pleine d’émotion dans un beau cadre : un château, un jardin, le bord de mer. Ici, aucune des contraintes de la mairie. C’est vous qui écrivez le déroulé et choisissez l’officiant, les rituels, la musique, les vœux et la langue, ou même les deux langues à la fois.
 
-De nombreux couples internationaux sont surpris d'apprendre que la cérémonie civile française à la mairie est assez brève et strictement formelle : quelques minutes, la lecture des articles du Code civil, les signatures, et vous êtes officiellement mariés. Il s'agit d'un acte juridique important, mais il ressemble rarement au mariage de rêve que l'on imagine.
+Pour les couples internationaux, la cérémonie symbolique permet de refléter les deux cultures, de réunir les traditions des deux familles et de célébrer exactement comme on l’imagine. Juridiquement, vous êtes déjà mariés. Mais c’est là que l’émotion est à son comble.
 
-C'est précisément pour cette raison qu'un très grand nombre de couples choisissent **scénario en deux parties**:
+Chez Agence Chance, c’est précisément notre spécialité. Si vous rêvez d’un château, lisez notre guide du [mariage dans un château en France](/fr/blog/info/un-mariage-dans-un-chateau-francais/). Si vous êtes attirés par la côte et l’histoire normandes, découvrez notre article sur le [mariage en Normandie](/fr/blog/info/un-mariage-en-normandie/) et nos lieux préférés, comme le château de Bonnemare. Nous vous aiderons à organiser la journée pour que la partie officielle se passe en douceur et que la cérémonie symbolique devienne l’un des plus beaux souvenirs de votre vie.
 
-1.  **Enregistrement officiel à la mairie** — une partie concise et juridiquement contraignante qui rend votre **le mariage en France** légal.
+## Les erreurs les plus fréquentes
 
-1.  **Cérémonie symbolique (à l'extérieur)** — cette cérémonie si émouvante et intime, dans un cadre pittoresque : dans un château français, dans un jardin, au bord de la mer. Ici, aucune contrainte administrative de la mairie ne s'impose : c'est vous qui écrivez le scénario, choisissez l'animateur, les rituels, la musique, les vœux et la langue (ou deux langues à la fois).
+Après de nombreux mariages internationaux, nous connaissons bien les faux pas les plus courants. Évitez-les, et les préparatifs se dérouleront sereinement.
 
-Pour les couples internationaux, une cérémonie symbolique est l'occasion de mettre en valeur les deux cultures, de réunir les traditions des deux familles et d'organiser une fête telle que vous l'imaginez vraiment. Légalement, vous êtes déjà mariés (après le mariage civil), mais sur le plan émotionnel, c'est lors de la cérémonie symbolique que vous vivez le moment fort de cette journée.
+-   **S’y prendre trop tard.** Les consulats et les services d’apostille sont lents. Demandez le certificat de coutume et le certificat de célibat 3 mois à l’avance, pas 3 semaines.
+-   **Sous-estimer la condition de résidence.** Certains couples ne découvrent l’obligation d’un mois de résidence qu’après avoir choisi leur mairie. Vérifiez ce point en premier.
+-   **Ne pas se renseigner auprès de la mairie concernée.** Les listes de documents et leur interprétation varient d’une commune à l’autre. Ce qui a été accepté pour vos amis dans une ville peut être refusé dans une autre.
+-   **Apporter des documents non traduits ou non certifiés.** La traduction doit être faite par un traducteur assermenté, et l’apostille est obligatoire pour les pays de la convention de La Haye.
+-   **Oublier l’interprète.** Si l’un de vous ou l’un des témoins ne parle pas français, il faut un interprète indépendant et assermenté, réservé à l’avance.
+-   **Confondre délai légal et délai réel.** Les 10 jours des bans ne représentent pas la durée de toute la procédure. Prévoyez 2 à 4 mois.
+-   **Croire que le mariage donne automatiquement un titre de séjour.** C’est faux : la demande de titre « vie privée et familiale » se fait séparément, après le mariage.
+-   **Se concentrer sur les formalités et oublier la fête.** La partie officielle n’est que le socle. Le vrai mariage commence là où s’arrête la bureaucratie.
 
-Chez Agence Chance, nous sommes justement spécialisés dans ce type d'événements. Si vous rêvez d'un mariage dans un château français, consultez notre guide sur [un mariage dans un château en France](/fr/blog/info/un-mariage-dans-un-chateau-francais/), et pour ceux qui sont attirés par le littoral et l'histoire de la Normandie, un article sur [un mariage en Normandie](/fr/blog/info/un-mariage-en-normandie/) et dans nos lieux préférés, comme le Château de Bonnemare. Nous vous aiderons à organiser votre journée de manière à ce que la partie officielle se déroule sans accroc et que la cérémonie symbolique devienne le plus beau souvenir de votre vie.
+## En résumé
 
-## Erreurs courantes commises par les couples étrangers
+**Se marier en France** quand on est étranger est tout à fait possible, à condition de procéder avec méthode : comprendre les conditions, réunir les documents à temps, s’occuper de l’apostille, des traductions et des certificats, faire publier les bans et prévoir un délai réaliste de 2 à 4 mois. La partie administrative demande de la patience, mais elle a une fin. Et ensuite vient tout ce qui compte vraiment : votre journée, votre cérémonie, votre histoire.
 
-Grâce à notre expérience acquise lors de centaines de mariages internationaux, nous pouvons vous indiquer les erreurs les plus courantes : évitez-les, et vos préparatifs se dérouleront sans encombre.
-
--   **Ils commencent à rassembler les documents trop tard.** Les consulats et les services d'apostille sont lents. Il faut prévoir trois mois, et non trois semaines, pour obtenir un certificat de coutume et un certificat de célibat.
-
--   **On sous-estime l'exigence de résidence.** Il arrive parfois que les couples ne découvrent la nécessité de résider un mois dans la commune qu’après avoir choisi leur mairie. Vérifiez ce point en priorité.
-
--   **Les exigences de cette mairie en particulier ne sont pas précisées.** Les listes de documents requis et les interprétations varient d'une commune à l'autre. Ce qui a été accepté chez des connaissances dans une ville peut ne pas l'être dans une autre.
-
--   **Ils apportent des documents non traduits ou non certifiés conformes.** La traduction doit être effectuée par un traducteur assermenté ; l'apostille est obligatoire pour les pays signataires de la Convention de La Haye.
-
--   **On oublie l'interprète lors de la cérémonie.** Si l'un des époux ou des témoins ne parle pas français, la présence d'un interprète assermenté indépendant est obligatoire — et il faut le réserver à l'avance.
-
--   **On confond les délais juridiques et les délais réels.** « 10 jours de suspension » ne correspond pas à la durée totale de la procédure. Prévoyez entre 2 et 4 mois.
-
--   **On considère que le mariage donne automatiquement droit à un titre de séjour.** Ce n'est pas le cas : le statut est établi séparément, et la demande de titre « vie privée et familiale » est déposée après le mariage.
-
--   **Ils réduisent tout à des formalités et en oublient la fête elle-même.** La cérémonie officielle n'est qu'un point de départ. Le véritable mariage commence là où s'achève la formalité administrative.
-
-## Conclusion
-
-**Le mariage en France** Pour les étrangers, c’est une tâche tout à fait réalisable si l’on s’y prend de manière méthodique : comprendre les conditions, rassembler les documents à temps, s’occuper de l’apostille, des traductions et des certificats, faire publier les annonces de mariage et prévoir un délai réaliste de 2 à 4 mois pour la préparation. Les démarches administratives demandent de la patience, mais elles ont une fin — et ce qui vous attend ensuite, c’est la raison même pour laquelle vous vous êtes lancés dans cette aventure : votre grand jour, votre cérémonie, votre histoire.
-
-Et si l'enregistrement officiel relève de la loi, la cérémonie symbolique, elle, ne concerne que vous deux. L'équipe de l'Agence Chance se fera un plaisir d'organiser la fête de vos rêves dans un château français, pour que vous n'ayez plus qu'à dire « oui ». [Contactez-nous](#contact), et nous vous aiderons à transformer ce qui est formel **le mariage en France** une fête inoubliable.
+Le mariage officiel, c’est la loi. La cérémonie symbolique, c’est vous deux. L’équipe d’Agence Chance sera ravie d’organiser la fête de vos rêves dans un château français : il ne vous restera plus qu’à dire « oui ». [Contactez-nous](#contact), et nous vous aiderons à transformer un **mariage en France** officiel en une fête inoubliable.

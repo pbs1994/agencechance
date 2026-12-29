@@ -175,7 +175,6 @@ legacyUrl: "/ru/blog/info/mashina-na-svadbu/"
 
 ## Работа с компанией по аренде: на что обратить внимание
 
-### 
 
 ![Машина на свадьбу. Agence Chance](/media/202510-polnoe-soprovozhdenie-verhnyaya-1280.webp)
 
