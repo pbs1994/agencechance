@@ -85,8 +85,6 @@ The regional tourist board, [Normandy Tourism](https://en.normandie-tourisme.fr/
 
 ## Planning a wedding in Normandy from abroad
 
-![Tatiana Chance, wedding planner at Agence Chance, on a château terrace](/media/wedding-normandy-planner-1280.webp)
-
 A château in the countryside offers great freedom, and it calls for careful organisation. The caterer, the florist, the musicians and the coaches all have to arrive at the right time, sometimes along narrow lanes. A plan for rain has to be as beautiful as the original one. And your guests need clear information in their own language.
 
 This is our work. With [full wedding planning](/en/full-wedding-planning/), we help you:

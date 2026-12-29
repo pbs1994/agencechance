@@ -5,7 +5,7 @@ metaTitle: "Зачем нужен организатор свадьбы?"
 description: "Организатор свадьбы - кто это и почему его услуги необходимы современным парам? Узнайте о преимуществах профессиональной помощи в планировании свадьбы."
 date: "2025-05-06"
 updated: "2025-10-27"
-cover: "202509-nz7-0160-1"
+cover: "wedding-planner-cover"
 legacyUrl: "/ru/blog/info/zachem-nuzhen-organizator-svadby/"
 ---
 

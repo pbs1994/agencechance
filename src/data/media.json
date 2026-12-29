@@ -4547,16 +4547,6 @@
    1536
   ]
  },
- "local:wedding-normandy-planner": {
-  "base": "wedding-normandy-planner",
-  "w": 1920,
-  "h": 1280,
-  "widths": [
-   640,
-   1280,
-   1920
-  ]
- },
  "local:wedding-normandy-chateau": {
   "base": "wedding-normandy-chateau",
   "w": 1920,
@@ -4589,6 +4579,17 @@
  },
  "local:wedding-normandy-table": {
   "base": "wedding-normandy-table",
+  "w": 1920,
+  "h": 1280,
+  "widths": [
+   640,
+   1280,
+   1920
+  ]
+ },
+ "local:wedding-planner-cover": {
+  "base": "wedding-planner-cover",
+  "focus": "52% 28%",
   "w": 1920,
   "h": 1280,
   "widths": [

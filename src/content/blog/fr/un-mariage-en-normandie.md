@@ -85,8 +85,6 @@ Le site de [Normandie Tourisme](https://www.normandie-tourisme.fr/) regorge d’
 
 ## Organiser votre mariage en Normandie à distance
 
-![Tatiana Chance, organisatrice de mariages chez Agence Chance, sur la terrasse d’un château](/media/wedding-normandy-planner-1280.webp)
-
 Un château à la campagne offre une grande liberté et demande une organisation précise. Le traiteur, le fleuriste, les musiciens et les autocars doivent arriver au bon moment, parfois par de petites routes. Le plan B en cas de pluie doit être aussi beau que le plan A. Et vos invités ont besoin d’informations claires, dans leur langue.
 
 C’est notre métier. Avec [l’organisation complète de votre mariage](/fr/organisation-complete-dun-mariage/), nous vous aidons à :

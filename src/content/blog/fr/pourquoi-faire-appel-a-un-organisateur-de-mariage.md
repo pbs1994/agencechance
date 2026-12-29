@@ -5,7 +5,7 @@ metaTitle: "Pourquoi faire appel à un organisateur de mariage ?"
 description: "Que fait un wedding planner, quand faire appel à lui, comment le choisir et à quel prix ? Les formules, les idées reçues et nos conseils pratiques."
 date: "2025-05-06"
 updated: "2025-10-27"
-cover: "202509-nz7-0160-1"
+cover: "wedding-planner-cover"
 legacyUrl: "/fr/blog/info/pourquoi-faire-appel-a-un-organisateur-de-mariage/"
 ---
 
