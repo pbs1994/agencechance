@@ -24,6 +24,94 @@ type Couple = {
 
 const couples: Couple[] = [
   {
+    key: 'clara',
+    cover: 'portfolio-hero-clara-kevin',
+    position: '57% 35%',
+    name: { fr: 'Clara & Kevin', en: 'Clara & Kevin', ru: 'Клара и Кевин' },
+    place: { fr: 'Château Bouffémont – Paris', en: 'Château Bouffémont – Paris', ru: 'Château Bouffémont – Париж' },
+    heroLine: { fr: 'Elopement en France', en: 'French elopement', ru: 'Elopement во Франции' },
+    story: {
+      fr: ['Un mariage intimiste au château, inspiré par l’élégance et les traditions des célébrations à la française.'],
+      en: ['An intimate château wedding, inspired by the elegance and traditions of French celebrations.'],
+      ru: ['Камерная свадьба в замке, вдохновлённая элегантностью и традициями французских торжеств.'],
+    },
+    credit: { fr: 'Photos : Xenchik Wed', en: 'Photos: Xenchik Wed', ru: 'Фото: Xenchik Wed' },
+    meta: {
+      fr: { title: 'Mariage de Clara et Kevin | Agence Chance', description: 'L’elopement de Clara et Kevin : un mariage intimiste dans un château en France, inspiré par l’élégance et les traditions des célébrations à la française.' },
+      en: { title: 'Clara and Kevin’s wedding | Agence Chance', description: 'Clara and Kevin’s French elopement: an intimate château wedding inspired by the elegance and traditions of French celebrations.' },
+      ru: { title: 'Свадьба Клары и Кевина | Agence Chance', description: 'Elopement Клары и Кевина: камерная свадьба во французском замке, вдохновлённая элегантностью и традициями французских торжеств.' },
+    },
+  },
+  {
+    key: 'alla',
+    cover: 'alla-kirill-cover',
+    position: '54% 40%',
+    name: { fr: 'Alla & Kirill', en: 'Alla & Kirill', ru: 'Алла и Кирилл' },
+    place: { fr: 'Château de Bonnemare – Normandie', en: 'Château de Bonnemare – Normandy', ru: 'Château de Bonnemare – Нормандия' },
+    heroLine: { fr: 'Destination wedding russe', en: 'Russian destination wedding', ru: 'Русская destination wedding' },
+    story: {
+      fr: ['Un mariage intimiste au château, qui a réuni amis et famille venus d’Amsterdam et de toute l’Europe pour trois jours de célébration chaleureuse, au cœur de l’élégance et des traditions du mariage à la française.'],
+      en: ['An intimate château wedding bringing together friends and family travelling from Amsterdam and across Europe for three days of warm celebration, immersed in the elegance and traditions of French weddings.'],
+      ru: ['Камерная свадьба в замке собрала друзей и близких из Амстердама и со всей Европы на три дня тёплого праздника в атмосфере элегантности и традиций французской свадьбы.'],
+    },
+    credit: { fr: 'Photos : Fox Slav', en: 'Photos: Fox Slav', ru: 'Фото: Fox Slav' },
+    meta: {
+      fr: { title: 'Mariage d’Alla et Kirill | Agence Chance', description: 'Le mariage d’Alla et Kirill : trois jours de célébration intimiste dans un château en France, avec des proches venus d’Amsterdam et de toute l’Europe.' },
+      en: { title: 'Alla and Kirill’s wedding | Agence Chance', description: 'Alla and Kirill’s Russian destination wedding: three days of intimate château celebration in France with guests from Amsterdam and across Europe.' },
+      ru: { title: 'Свадьба Аллы и Кирилла | Agence Chance', description: 'Свадьба Аллы и Кирилла: три дня камерного праздника во французском замке с друзьями и близкими из Амстердама и со всей Европы.' },
+    },
+  },
+  {
+    key: 'jasmine',
+    cover: '202510-1h2a5475',
+    hero: 'jasmine-ramil-cover',
+    position: '48% 35%',
+    name: { fr: 'Jasmine & Ramil', en: 'Jasmine & Ramil', ru: 'Жасмин и Рамиль' },
+    place: { fr: 'Paris – Plaza Athénée', en: 'Paris – Plaza Athénée', ru: 'Париж – Plaza Athénée' },
+    story: {
+      fr: [
+        'Jasmine et Ramil rêvaient d’un mariage à thème à Paris, dans le luxe et l’art des Années folles.',
+        'Un voyage dans le temps, de 2025 à 1925 : un salon artistique dans l’esprit du Paris des années 20, puis un dîner dans un restaurant gastronomique.',
+      ],
+      en: [
+        'Jasmine and Ramil dreamt of a themed wedding in Paris, in the luxury and artistry of the Roaring Twenties.',
+        'A journey back in time, from 2025 to 1925: an artistic salon in the spirit of 1920s Paris, followed by dinner in a fine-dining restaurant.',
+      ],
+      ru: [
+        'Жасмин и Рамиль мечтали о тематической свадьбе в Париже — в атмосфере роскоши и артистизма «безумных двадцатых».',
+        'Путешествие во времени из 2025 года в 1925-й: артистический салон в духе Парижа эпохи Les Années Folles и ужин в гастрономическом ресторане.',
+      ],
+    },
+    credit: {
+      fr: 'Vidéo : Natalya Bogdanovska · Photos : Xenchik Wed',
+      en: 'Video: Natalya Bogdanovska · Photos: Xenchik Wed',
+      ru: 'Видео: Natalya Bogdanovska · Фото: Xenchik Wed',
+    },
+  },
+  {
+    key: 'ekaterina',
+    cover: 'ekaterina-christoph-cover',
+    // the couple sits right of centre: keep them in frame on phones
+    position: '70% 35%',
+    name: { fr: 'Ekaterina & Christoph', en: 'Ekaterina & Christoph', ru: 'Екатерина и Кристоф' },
+    place: { fr: 'Château de la Tour – Paris', en: 'Château de la Tour – Paris', ru: 'Château de la Tour – Париж' },
+    story: {
+      fr: [
+        'Un mariage multiculturel dans l’intimité d’un château aux portes de Paris, avec des invités venus de huit pays.',
+        'Le défi : que les convives anglophones, francophones et russophones se sentent chacun à leur place — et impliqués du premier toast à la dernière danse.',
+      ],
+      en: [
+        'A multicultural wedding in the intimacy of a château near Paris, with guests from eight countries.',
+        'The challenge: making English, French and Russian-speaking guests each feel at home — and involved from the first toast to the last dance.',
+      ],
+      ru: [
+        'Мультикультурная свадьба в камерном шато недалеко от Парижа — гости из восьми стран мира.',
+        'Главная задача: чтобы англо-, франко- и русскоязычные гости чувствовали себя комфортно и были вовлечены от первого тоста до последнего танца.',
+      ],
+    },
+    credit: { fr: 'Photo : Xenchik Wed', en: 'Photo: Xenchik Wed', ru: 'Фото: Xenchik Wed' },
+  },
+  {
     key: 'galina',
     cover: 'galina-leo-cover',
     position: '70% 60%',
@@ -80,86 +168,6 @@ const couples: Couple[] = [
     },
   },
   {
-    key: 'clara',
-    cover: 'portfolio-hero-clara-kevin',
-    position: '57% 35%',
-    name: { fr: 'Clara & Kevin', en: 'Clara & Kevin', ru: 'Клара и Кевин' },
-    place: { fr: 'Château Bouffémont – Paris', en: 'Château Bouffémont – Paris', ru: 'Château Bouffémont – Париж' },
-    heroLine: { fr: 'Elopement en France', en: 'French elopement', ru: 'Elopement во Франции' },
-    story: {
-      fr: ['Un mariage intimiste au château, inspiré par l’élégance et les traditions des célébrations à la française.'],
-      en: ['An intimate château wedding, inspired by the elegance and traditions of French celebrations.'],
-      ru: ['Камерная свадьба в замке, вдохновлённая элегантностью и традициями французских торжеств.'],
-    },
-    credit: { fr: 'Photos : Xenchik Wed', en: 'Photos: Xenchik Wed', ru: 'Фото: Xenchik Wed' },
-    meta: {
-      fr: { title: 'Mariage de Clara et Kevin | Agence Chance', description: 'L’elopement de Clara et Kevin : un mariage intimiste dans un château en France, inspiré par l’élégance et les traditions des célébrations à la française.' },
-      en: { title: 'Clara and Kevin’s wedding | Agence Chance', description: 'Clara and Kevin’s French elopement: an intimate château wedding inspired by the elegance and traditions of French celebrations.' },
-      ru: { title: 'Свадьба Клары и Кевина | Agence Chance', description: 'Elopement Клары и Кевина: камерная свадьба во французском замке, вдохновлённая элегантностью и традициями французских торжеств.' },
-    },
-  },
-  {
-    key: 'alla',
-    cover: 'alla-kirill-cover',
-    position: '54% 40%',
-    name: { fr: 'Alla & Kirill', en: 'Alla & Kirill', ru: 'Алла и Кирилл' },
-    place: { fr: 'Château de Bonnemare – Normandie', en: 'Château de Bonnemare – Normandy', ru: 'Château de Bonnemare – Нормандия' },
-    heroLine: { fr: 'Destination wedding russe', en: 'Russian destination wedding', ru: 'Русская destination wedding' },
-    story: {
-      fr: ['Un mariage intimiste au château, qui a réuni amis et famille venus d’Amsterdam et de toute l’Europe pour trois jours de célébration chaleureuse, au cœur de l’élégance et des traditions du mariage à la française.'],
-      en: ['An intimate château wedding bringing together friends and family travelling from Amsterdam and across Europe for three days of warm celebration, immersed in the elegance and traditions of French weddings.'],
-      ru: ['Камерная свадьба в замке собрала друзей и близких из Амстердама и со всей Европы на три дня тёплого праздника в атмосфере элегантности и традиций французской свадьбы.'],
-    },
-    credit: { fr: 'Photos : Fox Slav', en: 'Photos: Fox Slav', ru: 'Фото: Fox Slav' },
-    meta: {
-      fr: { title: 'Mariage d’Alla et Kirill | Agence Chance', description: 'Le mariage d’Alla et Kirill : trois jours de célébration intimiste dans un château en France, avec des proches venus d’Amsterdam et de toute l’Europe.' },
-      en: { title: 'Alla and Kirill’s wedding | Agence Chance', description: 'Alla and Kirill’s Russian destination wedding: three days of intimate château celebration in France with guests from Amsterdam and across Europe.' },
-      ru: { title: 'Свадьба Аллы и Кирилла | Agence Chance', description: 'Свадьба Аллы и Кирилла: три дня камерного праздника во французском замке с друзьями и близкими из Амстердама и со всей Европы.' },
-    },
-  },
-  {
-    key: 'valeriia',
-    cover: 'valeriia-david-cover',
-    position: '60% 40%',
-    name: { fr: 'Valeriia & David', en: 'Valeriia & David', ru: 'Валерия и Давид' },
-    place: { fr: 'Paris – Manoir privé', en: 'Paris – Private manor', ru: 'Париж – Частный особняк' },
-    heroLine: { fr: 'Mariage juif-ukrainien', en: 'Jewish-Ukrainian wedding', ru: 'Еврейско-украинская свадьба' },
-    story: {
-      fr: ['Une joyeuse célébration d’une journée près de Paris, qui marie l’élégance des traditions du mariage à la française à des éléments forts des cultures ukrainienne et juive.'],
-      en: ['A joyful one-day celebration near Paris, blending the elegance of French wedding traditions with meaningful Ukrainian and Jewish cultural elements.'],
-      ru: ['Радостный однодневный праздник под Парижем, в котором элегантность французских свадебных традиций соединилась со значимыми элементами украинской и еврейской культур.'],
-    },
-    credit: { fr: 'Vidéo : Volodymyr Gerashchenko · Photos : Mila Shoot', en: 'Video: Volodymyr Gerashchenko · Photos: Mila Shoot', ru: 'Видео: Volodymyr Gerashchenko · Фото: Mila Shoot' },
-    meta: {
-      fr: { title: 'Mariage de Valeriia et David | Agence Chance', description: 'Le mariage juif-ukrainien de Valeriia et David : une joyeuse journée près de Paris, entre traditions françaises, ukrainiennes et juives.' },
-      en: { title: 'Valeriia and David’s wedding | Agence Chance', description: 'Valeriia and David’s Jewish-Ukrainian wedding: a joyful one-day celebration near Paris blending French, Ukrainian and Jewish traditions.' },
-      ru: { title: 'Свадьба Валерии и Давида | Agence Chance', description: 'Еврейско-украинская свадьба Валерии и Давида: радостный праздник под Парижем, где встретились французские, украинские и еврейские традиции.' },
-    },
-  },
-  {
-    key: 'ekaterina',
-    cover: 'ekaterina-christoph-cover',
-    // the couple sits right of centre: keep them in frame on phones
-    position: '70% 35%',
-    name: { fr: 'Ekaterina & Christoph', en: 'Ekaterina & Christoph', ru: 'Екатерина и Кристоф' },
-    place: { fr: 'Château de la Tour – Paris', en: 'Château de la Tour – Paris', ru: 'Château de la Tour – Париж' },
-    story: {
-      fr: [
-        'Un mariage multiculturel dans l’intimité d’un château aux portes de Paris, avec des invités venus de huit pays.',
-        'Le défi : que les convives anglophones, francophones et russophones se sentent chacun à leur place — et impliqués du premier toast à la dernière danse.',
-      ],
-      en: [
-        'A multicultural wedding in the intimacy of a château near Paris, with guests from eight countries.',
-        'The challenge: making English, French and Russian-speaking guests each feel at home — and involved from the first toast to the last dance.',
-      ],
-      ru: [
-        'Мультикультурная свадьба в камерном шато недалеко от Парижа — гости из восьми стран мира.',
-        'Главная задача: чтобы англо-, франко- и русскоязычные гости чувствовали себя комфортно и были вовлечены от первого тоста до последнего танца.',
-      ],
-    },
-    credit: { fr: 'Photo : Xenchik Wed', en: 'Photo: Xenchik Wed', ru: 'Фото: Xenchik Wed' },
-  },
-  {
     key: 'maria',
     cover: '202601-9p4a9802-resized',
     name: { fr: 'Maria & André', en: 'Maria & André', ru: 'Мария и Андрэ' },
@@ -181,33 +189,6 @@ const couples: Couple[] = [
     credit: { fr: 'Vidéo : Volodymyr Gerashchenko · Photos : Fox Slav', en: 'Video: Volodymyr Gerashchenko · Photos: Fox Slav', ru: 'Видео: Volodymyr Gerashchenko · Фото: Fox Slav' },
   },
   {
-    key: 'jasmine',
-    cover: '202510-1h2a5475',
-    hero: 'jasmine-ramil-cover',
-    position: '48% 35%',
-    name: { fr: 'Jasmine & Ramil', en: 'Jasmine & Ramil', ru: 'Жасмин и Рамиль' },
-    place: { fr: 'Paris – Plaza Athénée', en: 'Paris – Plaza Athénée', ru: 'Париж – Plaza Athénée' },
-    story: {
-      fr: [
-        'Jasmine et Ramil rêvaient d’un mariage à thème à Paris, dans le luxe et l’art des Années folles.',
-        'Un voyage dans le temps, de 2025 à 1925 : un salon artistique dans l’esprit du Paris des années 20, puis un dîner dans un restaurant gastronomique.',
-      ],
-      en: [
-        'Jasmine and Ramil dreamt of a themed wedding in Paris, in the luxury and artistry of the Roaring Twenties.',
-        'A journey back in time, from 2025 to 1925: an artistic salon in the spirit of 1920s Paris, followed by dinner in a fine-dining restaurant.',
-      ],
-      ru: [
-        'Жасмин и Рамиль мечтали о тематической свадьбе в Париже — в атмосфере роскоши и артистизма «безумных двадцатых».',
-        'Путешествие во времени из 2025 года в 1925-й: артистический салон в духе Парижа эпохи Les Années Folles и ужин в гастрономическом ресторане.',
-      ],
-    },
-    credit: {
-      fr: 'Vidéo : Natalya Bogdanovska · Photos : Xenchik Wed',
-      en: 'Video: Natalya Bogdanovska · Photos: Xenchik Wed',
-      ru: 'Видео: Natalya Bogdanovska · Фото: Xenchik Wed',
-    },
-  },
-  {
     key: 'veronica',
     cover: '202510-verhnyaya-2-1',
     position: '33% 50%',
@@ -220,6 +201,25 @@ const couples: Couple[] = [
       ru: ['Мультикультурный праздник, в котором французские, марокканские и украинские традиции соединились в одну гармоничную свадьбу.'],
     },
     credit: { fr: 'Vidéo : Julien Frame · Photos : Mila Shoot', en: 'Video: Julien Frame · Photos: Mila Shoot', ru: 'Видео: Julien Frame · Фото: Mila Shoot' },
+  },
+  {
+    key: 'valeriia',
+    cover: 'valeriia-david-cover',
+    position: '60% 40%',
+    name: { fr: 'Valeriia & David', en: 'Valeriia & David', ru: 'Валерия и Давид' },
+    place: { fr: 'Paris – Manoir privé', en: 'Paris – Private manor', ru: 'Париж – Частный особняк' },
+    heroLine: { fr: 'Mariage juif-ukrainien', en: 'Jewish-Ukrainian wedding', ru: 'Еврейско-украинская свадьба' },
+    story: {
+      fr: ['Une joyeuse célébration d’une journée près de Paris, qui marie l’élégance des traditions du mariage à la française à des éléments forts des cultures ukrainienne et juive.'],
+      en: ['A joyful one-day celebration near Paris, blending the elegance of French wedding traditions with meaningful Ukrainian and Jewish cultural elements.'],
+      ru: ['Радостный однодневный праздник под Парижем, в котором элегантность французских свадебных традиций соединилась со значимыми элементами украинской и еврейской культур.'],
+    },
+    credit: { fr: 'Vidéo : Volodymyr Gerashchenko · Photos : Mila Shoot', en: 'Video: Volodymyr Gerashchenko · Photos: Mila Shoot', ru: 'Видео: Volodymyr Gerashchenko · Фото: Mila Shoot' },
+    meta: {
+      fr: { title: 'Mariage de Valeriia et David | Agence Chance', description: 'Le mariage juif-ukrainien de Valeriia et David : une joyeuse journée près de Paris, entre traditions françaises, ukrainiennes et juives.' },
+      en: { title: 'Valeriia and David’s wedding | Agence Chance', description: 'Valeriia and David’s Jewish-Ukrainian wedding: a joyful one-day celebration near Paris blending French, Ukrainian and Jewish traditions.' },
+      ru: { title: 'Свадьба Валерии и Давида | Agence Chance', description: 'Еврейско-украинская свадьба Валерии и Давида: радостный праздник под Парижем, где встретились французские, украинские и еврейские традиции.' },
+    },
   },
 ];
 
