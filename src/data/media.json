@@ -4383,5 +4383,77 @@
    1920,
    2556
   ]
+ },
+ "local:chateau-wedding-facade": {
+  "base": "chateau-wedding-facade",
+  "w": 1920,
+  "h": 1281,
+  "widths": [
+   640,
+   1280,
+   1920
+  ]
+ },
+ "local:chateau-wedding-marquee": {
+  "base": "chateau-wedding-marquee",
+  "w": 1920,
+  "h": 1280,
+  "widths": [
+   640,
+   1280,
+   1920
+  ]
+ },
+ "local:chateau-wedding-groom": {
+  "base": "chateau-wedding-groom",
+  "w": 1920,
+  "h": 1280,
+  "widths": [
+   640,
+   1280,
+   1920
+  ]
+ },
+ "local:chateau-wedding-salon": {
+  "base": "chateau-wedding-salon",
+  "w": 1920,
+  "h": 1280,
+  "widths": [
+   640,
+   1280,
+   1920
+  ]
+ },
+ "local:chateau-wedding-couple": {
+  "base": "chateau-wedding-couple",
+  "w": 1920,
+  "h": 1280,
+  "widths": [
+   640,
+   1280,
+   1920
+  ]
+ },
+ "local:chateau-wedding-park": {
+  "base": "chateau-wedding-park",
+  "w": 1920,
+  "h": 1280,
+  "widths": [
+   640,
+   1280,
+   1920
+  ]
+ },
+ "local:chateau-wedding-cover": {
+  "base": "chateau-wedding-cover",
+  "focus": "82% 100%",
+  "w": 2200,
+  "h": 1707,
+  "widths": [
+   640,
+   1280,
+   1920,
+   2200
+  ]
  }
 }
