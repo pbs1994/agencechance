@@ -129,3 +129,13 @@ export const UI = {
 } as const;
 
 export const path = (key: RouteKey, lang: Lang) => ROUTES[key][lang];
+
+/** Main menu: shared by the header menu and the footer so that both always match. */
+export const MENU_FEATURED = ['destination', 'francoRussian'] as const;
+export const MENU_MAIN = ['about', 'planning', 'venues', 'portfolio', 'blog'] as const;
+export type MenuKey = (typeof MENU_FEATURED)[number] | (typeof MENU_MAIN)[number];
+export const MENU_LABELS: Record<Lang, Record<MenuKey, string>> = {
+  en: { destination: 'Destination Wedding Weekend', francoRussian: 'Franco-Russian Weddings', about: 'About Us', planning: 'Services', venues: 'Venues', portfolio: 'Portfolio', blog: 'Blog' },
+  fr: { destination: 'Destination Wedding Weekend', francoRussian: 'Mariages franco-russes', about: 'À propos', planning: 'Services', venues: 'Lieux', portfolio: 'Portfolio', blog: 'Blog' },
+  ru: { destination: 'Destination Wedding Weekend', francoRussian: 'Франко-русские свадьбы', about: 'О нас', planning: 'Услуги', venues: 'Площадки', portfolio: 'Портфолио', blog: 'Блог' },
+};

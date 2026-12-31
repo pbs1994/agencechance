@@ -1,15 +1,14 @@
 ---
-import { ROUTES, UI, CONTACT, type Lang } from '../i18n';
+import { MENU_FEATURED, MENU_LABELS, MENU_MAIN, ROUTES, UI, CONTACT, type Lang } from '../i18n';
 interface Props { lang: Lang }
 const { lang } = Astro.props;
-const n = UI.nav[lang];
 const f = UI.footer[lang];
 const r = (k: keyof typeof ROUTES) => ROUTES[k][lang];
 const year = new Date().getFullYear();
 const cols = {
-  fr: { agency: 'Agence', services: 'Services', contact: 'Contact' },
-  en: { agency: 'Agency', services: 'Services', contact: 'Contact' },
-  ru: { agency: 'Агентство', services: 'Услуги', contact: 'Контакты' },
+  fr: { menu: 'Menu', services: 'Services', contact: 'Contact' },
+  en: { menu: 'Menu', services: 'Services', contact: 'Contact' },
+  ru: { menu: 'Меню', services: 'Услуги', contact: 'Контакты' },
 }[lang];
 const svc = {
   fr: [['planning', 'Organisation clé en main'], ['host', 'Maître de cérémonie'], ['coordination', 'Coordination du jour J'], ['vendors', 'Prestataires'], ['forTwo', 'Mariage à deux'], ['proposal', 'Demande en mariage'], ['weekend', 'Week-end à Paris'], ['anniversary', 'Anniversaire de mariage']],
@@ -29,13 +28,8 @@ const svc = {
 
     <div class="ftr__grid">
       <div>
-        <p class="ftr__h">{cols.agency}</p>
-        <ul>
-          <li><a href={r('about')}>{n.about}</a></li>
-          <li><a href={r('venues')}>{n.venues}</a></li>
-          <li><a href={r('portfolio')}>{n.portfolio}</a></li>
-          <li><a href={r('blog')}>{n.blog}</a></li>
-        </ul>
+        <p class="ftr__h">{cols.menu}</p>
+        <ul>{[...MENU_FEATURED, ...MENU_MAIN].map((k) => <li><a href={r(k)}>{MENU_LABELS[lang][k]}</a></li>)}</ul>
       </div>
       <div>
         <p class="ftr__h">{cols.services}</p>

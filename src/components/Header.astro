@@ -1,5 +1,5 @@
 ---
-import { LANGS, LANG_NAME, ROUTES, UI, type Lang, type T } from '../i18n';
+import { LANGS, LANG_NAME, MENU_FEATURED, MENU_LABELS, MENU_MAIN, ROUTES, UI, type MenuKey, type Lang, type T } from '../i18n';
 import Flag from './Flag.astro';
 interface Props { lang: Lang; alternates: Partial<T>; overHero: boolean }
 const { lang, alternates, overHero } = Astro.props;
@@ -8,13 +8,9 @@ const r = (k: keyof typeof ROUTES) => ROUTES[k][lang];
 const current = Astro.url.pathname;
 
 // Menu (Louis Vuitton style): two featured pages in plum, then the main sections
-const menuLabels = {
-  en: { destination: 'Destination Wedding Weekend', francoRussian: 'Franco-Russian Weddings', about: 'About Us', planning: 'Services', venues: 'Venues', portfolio: 'Portfolio', blog: 'Blog' },
-  fr: { destination: 'Destination Wedding Weekend', francoRussian: 'Mariages franco-russes', about: 'À propos', planning: 'Services', venues: 'Lieux', portfolio: 'Portfolio', blog: 'Blog' },
-  ru: { destination: 'Destination Wedding Weekend', francoRussian: 'Франко-русские свадьбы', about: 'О нас', planning: 'Услуги', venues: 'Площадки', portfolio: 'Портфолио', blog: 'Блог' },
-}[lang];
-const featured = (['destination', 'francoRussian'] as const).map((k) => [k, menuLabels[k]] as const);
-const main = (['about', 'planning', 'venues', 'portfolio', 'blog'] as const).map((k) => [k, menuLabels[k]] as const);
+const label = (k: MenuKey) => [k, MENU_LABELS[lang][k]] as const;
+const featured = MENU_FEATURED.map(label);
+const main = MENU_MAIN.map(label);
 ---
 <header class:list={['hdr', { 'hdr--over': overHero }]} data-header>
   <div class="hdr__bar">
