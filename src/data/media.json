@@ -4597,5 +4597,38 @@
    1280,
    1920
   ]
+ },
+ "https://agencechance.com/wp-content/uploads/2026/11/1H2A9384-scaled.jpg": {
+  "base": "202611-1h2a9384",
+  "focus": "84% 30%",
+  "w": 2560,
+  "h": 1708,
+  "widths": [
+   640,
+   1280,
+   1920
+  ]
+ },
+ "https://agencechance.com/wp-content/uploads/2026/12/9P4A0244_resized.jpg": {
+  "base": "202612-9p4a0244-resized",
+  "focus": "50% 45%",
+  "w": 2560,
+  "h": 1707,
+  "widths": [
+   640,
+   1280,
+   1920
+  ]
+ },
+ "https://agencechance.com/wp-content/uploads/2026/12/1H2A9633-scaled.jpg": {
+  "base": "202612-1h2a9633",
+  "focus": "50% 55%",
+  "w": 2560,
+  "h": 1708,
+  "widths": [
+   640,
+   1280,
+   1920
+  ]
  }
 }

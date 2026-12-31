@@ -466,3 +466,6 @@ RewriteRule ^wp-content/uploads/2026/08/1H2A8112(-scaled|-e\d+|-\d+x\d+)*\.jpg$ 
 RewriteRule ^wp-content/uploads/2026/08/2-2(-scaled|-e\d+|-\d+x\d+)*\.jpg$ https://agencechance.com/media/202608-2-2-1920.webp [R=301,L,NC]
 RewriteRule ^wp-content/uploads/2026/08/2-2(-scaled|-e\d+|-\d+x\d+)*\.jpg$ https://agencechance.com/media/202608-2-2-x-1920.webp [R=301,L,NC]
 RewriteRule ^wp-content/uploads/2026/08/4144_resized(-scaled|-e\d+|-\d+x\d+)*\.jpg$ https://agencechance.com/media/202608-4144-resized-1920.webp [R=301,L,NC]
+RewriteRule ^wp-content/uploads/2026/11/1H2A9384(-scaled|-e\d+|-\d+x\d+)*\.jpg$ https://agencechance.com/media/202611-1h2a9384-1920.webp [R=301,L,NC]
+RewriteRule ^wp-content/uploads/2026/12/9P4A0244_resized(-scaled|-e\d+|-\d+x\d+)*\.jpg$ https://agencechance.com/media/202612-9p4a0244-resized-1920.webp [R=301,L,NC]
+RewriteRule ^wp-content/uploads/2026/12/1H2A9633(-scaled|-e\d+|-\d+x\d+)*\.jpg$ https://agencechance.com/media/202612-1h2a9633-1920.webp [R=301,L,NC]
