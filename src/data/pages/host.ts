@@ -11,7 +11,7 @@ const t = {
     why: [
       ['Translation of Speeches', 'Making speeches and important moments accessible to guests who speak different languages.'],
       ['Guest Comfort', 'Helping international family members and guests feel welcome, included and comfortable throughout the celebration.'],
-      ['Entertainment', 'Setting the tone for the reception, encouraging interaction between guests from different countries and bringing Slavic traditions into the celebration.'],
+      ['Entertainment', 'Setting the tone for the reception, creating animations and bringing Slavic traditions into the celebration.'],
     ],
     name: 'Tatiana Chance',
     role: 'Your wedding host',
@@ -31,7 +31,7 @@ const t = {
     why: [
       ['Traduction des discours', 'Rendre les discours et les moments importants accessibles aux invités qui parlent des langues différentes.'],
       ['Confort des invités', 'Aider la famille et les invités venus de l’étranger à se sentir bienvenus, inclus et à l’aise tout au long de la célébration.'],
-      ['Animation', 'Donner le ton de la réception, créer des liens entre des invités venus de différents pays et intégrer les traditions slaves à la fête.'],
+      ['Animation', 'Donner le ton de la réception, proposer des animations et intégrer les traditions slaves à la fête.'],
     ],
     name: 'Tatiana Chance',
     role: 'Votre maître de cérémonie',
@@ -50,8 +50,8 @@ const t = {
     whyEyebrow: 'Зачем нужен ведущий?',
     why: [
       ['Перевод речей', 'Речи и важные моменты праздника становятся понятны гостям, говорящим на разных языках.'],
-      ['Комфорт гостей', 'Родственники и гости из разных стран весь праздник чувствуют себя желанными гостями и легко включаются в происходящее.'],
-      ['Программа вечера', 'Ведущая задаёт тон банкету, знакомит и объединяет гостей из разных стран и вплетает в праздник славянские традиции.'],
+      ['Комфорт гостей', 'Родственники и гости из разных стран чувствуют себя как дома и легко включаются в праздник.'],
+      ['Программа вечера', 'Ведущая задаёт тон банкету, проводит интерактивы и вплетает в праздник славянские традиции.'],
     ],
     name: 'Татьяна Шанс',
     role: 'Ваша ведущая',
