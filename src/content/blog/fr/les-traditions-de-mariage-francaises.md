@@ -49,13 +49,13 @@ En France, les fiançailles sont un moment important, mais moins formel que dans
 
 La bague de fiançailles se porte en général à l’annulaire de la main gauche. Après le mariage, l’alliance vient la rejoindre au même doigt. Beaucoup de couples renoncent toutefois à la bague de fiançailles et ne portent que leurs alliances.
 
-Les [demandes en mariage à Paris](/fr/proposition-a-paris/) sont bien sûr très prisées : au pied de la tour Eiffel, sur un pont de la Seine ou dans l’un des parcs romantiques de la ville.
+Les demandes en mariage à Paris sont bien sûr très prisées : au pied de la tour Eiffel, sur un pont de la Seine ou dans l’un des parcs romantiques de la ville.
 
 ### Enterrement de vie de jeune fille et de garçon
 
 « Enterrer sa vie de jeune fille » ou « de garçon » : l’expression paraît dramatique, mais il s’agit de moments joyeux entre amis.
 
-Ils sont en général plus sobres et plus élégants que dans la tradition américaine. On choisit volontiers un [week-end romantique à Paris](/fr/week-end-a-paris/), une escapade dans une région viticole, une journée au spa ou un bon restaurant plutôt qu’une nuit bruyante en discothèque.
+Ils sont en général plus sobres et plus élégants que dans la tradition américaine. On choisit volontiers un week-end romantique à Paris, une escapade dans une région viticole, une journée au spa ou un bon restaurant plutôt qu’une nuit bruyante en discothèque.
 
 ### La liste de mariage
 
@@ -207,7 +207,7 @@ Le [budget d’un mariage en France](/fr/blog/info/budget-dun-mariage-en-france/
 
 ### Les prestataires
 
-Les [prestataires de mariage](/fr/prestataires-de-mariage/) français attachent une grande importance au professionnalisme et à la ponctualité. En France, le [photographe de mariage](/fr/blog/info/photographe-de-mariage/) travaille plutôt dans un style reportage, avec des images naturelles et vivantes. Notre [organisation complète de mariage](/fr/organisation-complete-dun-mariage/) est particulièrement utile si vous ne connaissez pas les usages locaux.
+Les prestataires de mariage français attachent une grande importance au professionnalisme et à la ponctualité. En France, le [photographe de mariage](/fr/blog/info/photographe-de-mariage/) travaille plutôt dans un style reportage, avec des images naturelles et vivantes. Notre [organisation complète de mariage](/fr/organisation-complete-dun-mariage/) est particulièrement utile si vous ne connaissez pas les usages locaux.
 
 ## En résumé
 

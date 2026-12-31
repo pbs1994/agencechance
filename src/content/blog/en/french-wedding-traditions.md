@@ -49,13 +49,13 @@ In France, the engagement (*fiançailles*) is important but less formal than in 
 
 The engagement ring (*bague de fiançailles*) is usually worn on the ring finger of the left hand. After the wedding, the wedding ring goes on the same finger and the two are worn together. Many modern couples, however, skip the engagement ring altogether.
 
-[Proposals in Paris](/en/proposal-in-paris/) are very popular, of course: by the Eiffel Tower, on a bridge over the Seine or in one of the city’s romantic parks.
+Proposals in Paris are very popular, of course: by the Eiffel Tower, on a bridge over the Seine or in one of the city’s romantic parks.
 
 ### Hen and stag parties
 
 The French call the hen party *enterrement de vie de jeune fille* (literally, “burial of life as a young girl”) and the stag party *enterrement de vie de garçon* (“burial of life as a bachelor”). It sounds dramatic, but in fact they are cheerful get-togethers with friends.
 
-They tend to be more restrained and elegant than their American equivalents. Popular choices include [romantic weekends in Paris](/en/weekend-in-paris/), trips to wine regions, spa days and restaurant dinners rather than noisy nights in clubs.
+They tend to be more restrained and elegant than their American equivalents. Popular choices include romantic weekends in Paris, trips to wine regions, spa days and restaurant dinners rather than noisy nights in clubs.
 
 ### The liste de mariage
 
@@ -207,7 +207,7 @@ A [wedding budget in France](/en/blog/information/wedding-budget-in-france/) is 
 
 ### Working with vendors
 
-French [wedding vendors](/en/wedding-vendors/) value professionalism and punctuality. A [wedding photographer](/en/blog/information/wedding-photographer/) in France usually works in a more documentary style than in Russia, creating natural, lively pictures. Our [full wedding planning service](/en/full-wedding-planning/) is especially helpful if you are not familiar with the way things work locally.
+French wedding vendors value professionalism and punctuality. A [wedding photographer](/en/blog/information/wedding-photographer/) in France usually works in a more documentary style than in Russia, creating natural, lively pictures. Our [full wedding planning service](/en/full-wedding-planning/) is especially helpful if you are not familiar with the way things work locally.
 
 ## In short
 

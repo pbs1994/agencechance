@@ -27,7 +27,7 @@ Professional DJs bring their own equipment: good speakers, a mixing desk, microp
 
 ### Experience of private events
 
-A DJ who knows weddings also knows the pitfalls: how to please guests of all ages, how to handle the cultural side of a French-Russian wedding, how to work with the [wedding planner](/en/blog/information/why-is-a-wedding-planner-needed/) and the other [vendors](/en/wedding-vendors/), and how to fit into the [wedding day timeline](/en/blog/information/wedding-day-timing/).
+A DJ who knows weddings also knows the pitfalls: how to please guests of all ages, how to handle the cultural side of a French-Russian wedding, how to work with the [wedding planner](/en/blog/information/why-is-a-wedding-planner-needed/) and the other vendors, and how to fit into the [wedding day timeline](/en/blog/information/wedding-day-timing/).
 
 ![DJ at the mixing desk on a boat on the Seine, near the Eiffel Tower](/media/wedding-dj-boat-1280.webp)
 
@@ -117,7 +117,7 @@ Some DJs even create special mixes that blend the two cultures and give a French
 
 ### Making it personal
 
-The best DJs help couples create a truly personal soundtrack: the song that was playing when you met, or during your [proposal in Paris](/en/proposal-in-paris/); the tracks from your [romantic weekend in Paris](/en/weekend-in-paris/); music that matters to your families; remixes of popular songs with your names or your wedding date.
+The best DJs help couples create a truly personal soundtrack: the song that was playing when you met, or during your proposal in Paris; the tracks from your romantic weekend in Paris; music that matters to your families; remixes of popular songs with your names or your wedding date.
 
 ![Wedding team on a boat in front of the Eiffel Tower](/media/wedding-dj-team-1280.webp)
 
@@ -163,7 +163,7 @@ If your venue has noise restrictions, as many parks and historic buildings do, w
 
 A good DJ is not a luxury but one of the keys to a memorable evening. The right one will get everyone dancing and create the kind of magical moments you remember for life.
 
-From choosing someone with a strong portfolio to creating a personal playlist, from coordinating with the [host](/en/wedding-host/) to working with the other [vendors](/en/wedding-vendors/), every step counts.
+From choosing someone with a strong portfolio to creating a personal playlist, from coordinating with the [host](/en/wedding-host/) to working with the other vendors, every step counts.
 
 Don’t cut corners here: guests remember the atmosphere for a long time. Book early, as the best DJs are taken 6 to 12 months ahead, and choose someone with real wedding experience, especially for a French-Russian celebration.
 

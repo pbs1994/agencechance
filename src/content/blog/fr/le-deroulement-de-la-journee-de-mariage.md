@@ -136,7 +136,7 @@ Et si vous préférez ne penser à rien, optez pour notre [organisation complèt
 Prévenez le photographe et le vidéaste de la durée réelle de la journée. Un mariage franco-russe dure en général 12 à 14 heures, contre 10 habituellement. Cela signifie :
 
 -   Que les tarifs peuvent être revus
--   Que vous devrez peut-être payer l’hôtel de vos [prestataires](/fr/prestataires-de-mariage/), ce qui est une pratique courante
+-   Que vous devrez peut-être payer l’hôtel de vos prestataires, ce qui est une pratique courante
 -   Qu’il faut prévoir leurs repas
 
 Intégrez ces frais dès le départ dans votre budget pour éviter les mauvaises surprises.

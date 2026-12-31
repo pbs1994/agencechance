@@ -13,13 +13,7 @@ export const ROUTES = {
   home: { fr: '/fr/', en: '/en/', ru: '/ru/' },
   about: { fr: '/fr/a-propos-de-nous/', en: '/en/about-us/', ru: '/ru/about-us/' },
   planning: { fr: '/fr/organisation-complete-dun-mariage/', en: '/en/full-wedding-planning/', ru: '/ru/full-wedding-planning/' },
-  coordination: { fr: '/fr/organisation-de-mariages/', en: '/en/wedding-coordination/', ru: '/ru/wedding-coordination/' },
   host: { fr: '/fr/animateur-de-mariage/', en: '/en/wedding-host/', ru: '/ru/wedding-host/' },
-  vendors: { fr: '/fr/prestataires-de-mariage/', en: '/en/wedding-vendors/', ru: '/ru/wedding-vendors/' },
-  proposal: { fr: '/fr/proposition-a-paris/', en: '/en/proposal-in-paris/', ru: '/ru/proposal-in-paris/' },
-  forTwo: { fr: '/fr/un-mariage-a-deux/', en: '/en/wedding-for-two/', ru: '/ru/wedding-for-two/' },
-  weekend: { fr: '/fr/week-end-a-paris/', en: '/en/weekend-in-paris/', ru: '/ru/weekend-paris/' },
-  anniversary: { fr: '/fr/anniversaire-de-mariage/', en: '/en/wedding-anniversary/', ru: '/ru/wedding-anniversary/' },
   venues: { fr: '/fr/lieux-de-mariage-en-france/', en: '/en/wedding-venues-france/', ru: '/ru/wedding-venues-france/' },
   bonnemare: {
     fr: '/fr/lieux-de-mariage-en-france/chateau-de-bonnemare/',

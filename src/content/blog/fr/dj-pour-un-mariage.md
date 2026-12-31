@@ -27,7 +27,7 @@ Un professionnel vient avec son matériel : bonnes enceintes, table de mixage, m
 
 ### L’expérience des fêtes privées
 
-Un DJ habitué aux mariages en connaît tous les pièges : comment plaire à toutes les générations, comment tenir compte des particularités culturelles d’un mariage franco-russe, comment se coordonner avec le [wedding planner](/fr/blog/info/pourquoi-faire-appel-a-un-organisateur-de-mariage/) et les autres [prestataires](/fr/prestataires-de-mariage/), et comment s’insérer dans le [planning du jour J](/fr/blog/info/le-deroulement-de-la-journee-de-mariage/).
+Un DJ habitué aux mariages en connaît tous les pièges : comment plaire à toutes les générations, comment tenir compte des particularités culturelles d’un mariage franco-russe, comment se coordonner avec le [wedding planner](/fr/blog/info/pourquoi-faire-appel-a-un-organisateur-de-mariage/) et les autres prestataires, et comment s’insérer dans le [planning du jour J](/fr/blog/info/le-deroulement-de-la-journee-de-mariage/).
 
 ![DJ à la table de mixage sur un bateau, près de la tour Eiffel](/media/wedding-dj-boat-1280.webp)
 
@@ -117,7 +117,7 @@ Certains DJ créent même des mix qui mêlent les deux cultures et donnent au ma
 
 ### Une bande-son personnelle
 
-Les meilleurs DJ aident les couples à créer une bande-son vraiment personnelle : la chanson de votre rencontre ou celle de votre [demande en mariage à Paris](/fr/proposition-a-paris/), les titres de votre [week-end romantique à Paris](/fr/week-end-a-paris/), les morceaux qui comptent pour vos familles, des remix de tubes avec vos prénoms ou la date du mariage.
+Les meilleurs DJ aident les couples à créer une bande-son vraiment personnelle : la chanson de votre rencontre ou celle de votre demande en mariage à Paris, les titres de votre week-end romantique à Paris, les morceaux qui comptent pour vos familles, des remix de tubes avec vos prénoms ou la date du mariage.
 
 ![Équipe de prestataires de mariage sur un bateau devant la tour Eiffel](/media/wedding-dj-team-1280.webp)
 
@@ -163,7 +163,7 @@ Si le bruit est limité, comme dans beaucoup de parcs et de bâtiments historiqu
 
 Un bon DJ n’est pas un luxe, mais l’une des clés d’une soirée mémorable. Bien choisi, il fera danser tous vos invités et créera ces instants magiques dont on se souvient toute sa vie.
 
-Choisir un DJ aux références solides, créer une playlist personnelle, se coordonner avec l’[animateur](/fr/animateur-de-mariage/) et les autres [prestataires](/fr/prestataires-de-mariage/) : chaque étape compte.
+Choisir un DJ aux références solides, créer une playlist personnelle, se coordonner avec l’[animateur](/fr/animateur-de-mariage/) et les autres prestataires : chaque étape compte.
 
 Ne lésinez pas sur ce poste, car les invités se souviennent longtemps de l’ambiance. Réservez tôt : les meilleurs DJ sont pris 6 à 12 mois à l’avance. Et choisissez quelqu’un qui a l’expérience des mariages, surtout pour une fête franco-russe.
 

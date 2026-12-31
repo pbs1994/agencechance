@@ -27,7 +27,7 @@ Pour les couples qui vivent dans des pays différents ou dont les invités vienn
 
 Se marier à Paris, c’est entrer dans un film romantique. La vue sur la tour Eiffel, les ponts de la Seine illuminés le soir, les ruelles pavées, les cafés et leurs terrasses : ce décor se passe d’ornements. Pour un [photographe de mariage](/fr/blog/info/photographe-de-mariage/), c’est un cadre de rêve, avec les plus célèbres symboles du romantisme en arrière-plan.
 
-Beaucoup de couples y commencent leur histoire par une [demande en mariage](/fr/proposition-a-paris/), puis reviennent s’y marier. La fête n’en a que plus de sens.
+Beaucoup de couples y commencent leur histoire par une demande en mariage, puis reviennent s’y marier. La fête n’en a que plus de sens.
 
 ### Des lieux pour toutes les envies
 
@@ -47,7 +47,7 @@ Un mariage à Paris demande une préparation soignée, surtout si vous ne vivez 
 
 Quel mariage souhaitez-vous ? Une cérémonie intime à deux ou une grande fête de cent personnes ? Une journée ou tout un week-end ? Un mariage officiel à la mairie ou une cérémonie symbolique ? Tout le reste dépend de vos réponses.
 
-Beaucoup de couples choisissent un [week-end romantique à Paris](/fr/week-end-a-paris/) avec un petit mariage entre proches. D’autres préfèrent une grande fête avec des invités de plusieurs pays. Les deux sont magnifiques. L’essentiel est de savoir ce dont vous avez vraiment envie.
+Beaucoup de couples choisissent un week-end romantique à Paris avec un petit mariage entre proches. D’autres préfèrent une grande fête avec des invités de plusieurs pays. Les deux sont magnifiques. L’essentiel est de savoir ce dont vous avez vraiment envie.
 
 ### Fixez votre budget
 
@@ -59,7 +59,7 @@ Paris est une ville chère, mais il existe des solutions pour tous les budgets. 
 
 Paris est belle toute l’année, mais chaque saison a ses particularités. Le printemps (avril-mai) et l’automne (septembre-octobre) sont idéaux : temps agréable, parcs en fleurs ou parés d’or, moins de touristes qu’en été. L’été (juin-août) est la haute saison, avec de longues et chaudes journées, mais aussi le plus de visiteurs et les prix les plus élevés. L’hiver (décembre-février) est romantique mais imprévisible, avec ses illuminations de Noël et ses rues plus calmes.
 
-Réservez le lieu et les [prestataires](/fr/prestataires-de-mariage/) longtemps à l’avance, au moins 6 à 12 mois avant la date, surtout pour un mariage entre mai et septembre.
+Réservez le lieu et les prestataires longtemps à l’avance, au moins 6 à 12 mois avant la date, surtout pour un mariage entre mai et septembre.
 
 ### Pensez au wedding planner
 
@@ -185,7 +185,7 @@ En France, il est d’usage d’offrir un petit cadeau aux invités : dragées, 
 
 Se marier à Paris, c’est bien plus qu’une fête : c’est vivre une histoire magique dans la ville la plus romantique du monde. La vue sur la tour Eiffel, les bateaux sur la Seine, les grandes tables et les salons élégants créent une atmosphère idéale, et la ville est facile d’accès pour des invités de tous les pays.
 
-Paris est sublime le soir, quand elle s’illumine et devient un conte de fées. Beaucoup de couples y commencent leur histoire par une [demande en mariage à Paris](/fr/proposition-a-paris/) et y reviennent pour se marier : la boucle est bouclée.
+Paris est sublime le soir, quand elle s’illumine et devient un conte de fées. Beaucoup de couples y commencent leur histoire par une demande en mariage à Paris et y reviennent pour se marier : la boucle est bouclée.
 
 Un tel projet demande le sens du détail, une bonne connaissance du terrain et une approche professionnelle. Mais le résultat en vaut la peine : des souvenirs et des photos que vous garderez toute votre vie, une atmosphère impossible à recréer ailleurs et le début de votre vie à deux dans l’un des lieux les plus romantiques au monde.
 

@@ -103,7 +103,7 @@ In your [wedding budget in France](/en/blog/information/wedding-budget-in-france
 
 Popular models, especially vintage cars, are booked 6–12 months ahead, so don’t leave it to the last minute. When you book, confirm all the details: the exact time and route, what is included and what costs extra, the cancellation and refund policy, whether there is a backup car in case of breakdown, and how much experience the driver has of weddings.
 
-Professional [wedding vendors](/en/wedding-vendors/) usually have reliable contacts among car hire companies.
+Professional wedding vendors usually have reliable contacts among car hire companies.
 
 ### Step 5: Talk to your photographer
 

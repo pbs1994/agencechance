@@ -103,7 +103,7 @@ Dans votre [budget de mariage en France](/fr/blog/info/budget-dun-mariage-en-fra
 
 Les modèles les plus demandés, surtout les voitures anciennes, sont réservés 6 à 12 mois à l’avance. N’attendez pas le dernier moment. Lors de la réservation, précisez tout : l’heure exacte et l’itinéraire, ce qui est compris et ce qui est en supplément, les conditions d’annulation et de remboursement, la présence d’un véhicule de remplacement en cas de panne et l’expérience du chauffeur en matière de mariages.
 
-Les [prestataires de mariage](/fr/prestataires-de-mariage/) professionnels ont en général de bons contacts parmi les loueurs.
+Les prestataires de mariage professionnels ont en général de bons contacts parmi les loueurs.
 
 ### Étape 5 : en parler au photographe
 

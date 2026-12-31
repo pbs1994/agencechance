@@ -36,7 +36,7 @@ Most wedding venues in Normandy are between an hour and a half and two and a hal
 - **By train:** direct trains run from Paris Saint-Lazare to Rouen, Caen and other towns in the region, where a transfer can meet your guests.
 - **By ferry:** guests from the UK can sail straight to Normandy, from [Newhaven to Dieppe](https://www.dfds.com/en-gb/passenger-ferries/ferry-crossings/ferries-to-france/newhaven-dieppe), or from Portsmouth to Caen and Cherbourg with [Brittany Ferries](https://www.brittany-ferries.co.uk/). Timetables change with the season, so check them before you send your invitations.
 
-The location also makes it easy to extend the trip. Many couples and guests add a [weekend in Paris](/en/weekend-in-paris/), or continue to the Loire Valley or Brittany. If your families are travelling from several countries, our page on [destination weddings in France](/en/destination-wedding-france/) shows how we organise this kind of journey.
+The location also makes it easy to extend the trip. Many couples and guests add a weekend in Paris, or continue to the Loire Valley or Brittany. If your families are travelling from several countries, our page on [destination weddings in France](/en/destination-wedding-france/) shows how we organise this kind of journey.
 
 ![Newlyweds sharing a toast at a table set on a château terrace](/media/wedding-normandy-table-1280.webp)
 

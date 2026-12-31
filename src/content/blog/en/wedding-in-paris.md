@@ -27,7 +27,7 @@ For couples who live in different countries or have guests from several places, 
 
 A wedding in Paris feels like stepping into a romantic film. Views of the Eiffel Tower, bridges over the Seine lit up at night, narrow cobbled streets, cosy cafés with terraces: this is a setting that needs no extra decoration. It is also a dream for a [wedding photographer](/en/blog/information/wedding-photographer/), who can capture you against some of the most recognisable symbols of romance.
 
-Many couples begin their story here with a [marriage proposal](/en/proposal-in-paris/) and come back to celebrate their wedding, which gives the day a special meaning.
+Many couples begin their story here with a marriage proposal and come back to celebrate their wedding, which gives the day a special meaning.
 
 ### Venues of every kind
 
@@ -47,7 +47,7 @@ A wedding in Paris takes careful planning, especially if you don’t live in Fra
 
 What kind of wedding do you want? An intimate ceremony for two or a big celebration for a hundred? A single day or a whole weekend? A legal marriage at a French town hall or a symbolic ceremony? Everything else depends on your answers.
 
-Many couples opt for a [romantic weekend in Paris](/en/weekend-in-paris/) with a small wedding among those closest to them. Others prefer a large celebration with guests from different countries. Both are wonderful. What matters is being honest about what you really want.
+Many couples opt for a romantic weekend in Paris with a small wedding among those closest to them. Others prefer a large celebration with guests from different countries. Both are wonderful. What matters is being honest about what you really want.
 
 ### Set your budget
 
@@ -59,7 +59,7 @@ Paris is an expensive city, but there are options for every budget. Just don’t
 
 Paris is beautiful all year round, but each season has its own character. Spring (April–May) and autumn (September–October) are ideal, with pleasant weather, parks in bloom or in golden colours, and fewer tourists than in summer. Summer (June–August) is high season, with long, warm days but also the most visitors and the highest prices. Winter (December–February) is romantic but unpredictable, with Christmas lights and fewer people.
 
-Book your venue and [vendors](/en/wedding-vendors/) well ahead, at least 6–12 months before the date, especially for a wedding between May and September.
+Book your venue and vendors well ahead, at least 6–12 months before the date, especially for a wedding between May and September.
 
 ### Consider a wedding planner
 
@@ -185,7 +185,7 @@ In France, it is customary to give guests a small present: *dragées* (sugared a
 
 A wedding in Paris is more than a celebration. It is a magical story set in the most romantic city in the world. Views of the Eiffel Tower, boats on the Seine, fine restaurants and elegant reception rooms create the perfect atmosphere, and the city is easy to reach for guests from different countries.
 
-Paris is at its most beautiful for an evening reception, when it lights up and turns into a fairy tale. Many couples begin their story with a [proposal in Paris](/en/proposal-in-paris/) and come back here for the wedding, bringing it full circle.
+Paris is at its most beautiful for an evening reception, when it lights up and turns into a fairy tale. Many couples begin their story with a proposal in Paris and come back here for the wedding, bringing it full circle.
 
 It takes attention to detail, local knowledge and a professional approach. But the result is worth it: memories and photos you will treasure all your life, an atmosphere you cannot recreate anywhere else, and the start of your life together in one of the most romantic places on earth.
 

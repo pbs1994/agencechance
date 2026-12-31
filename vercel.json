@@ -509,7 +509,7 @@
     },
     {
       "source": "/proposal-in-paris/",
-      "destination": "/ru/proposal-in-paris/",
+      "destination": "/ru/blog/info/svadba-v-parizhe/",
       "permanent": true
     },
     {
@@ -674,7 +674,7 @@
     },
     {
       "source": "/wedding-vendors/",
-      "destination": "/ru/wedding-vendors/",
+      "destination": "/ru/full-wedding-planning/",
       "permanent": true
     },
     {
@@ -699,7 +699,97 @@
     },
     {
       "source": "/weekend-paris/",
-      "destination": "/ru/weekend-paris/",
+      "destination": "/ru/blog/info/svadba-v-parizhe/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/organisation-de-mariages/",
+      "destination": "/fr/organisation-complete-dun-mariage/",
+      "permanent": true
+    },
+    {
+      "source": "/en/wedding-coordination/",
+      "destination": "/en/full-wedding-planning/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/wedding-coordination/",
+      "destination": "/ru/full-wedding-planning/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/prestataires-de-mariage/",
+      "destination": "/fr/organisation-complete-dun-mariage/",
+      "permanent": true
+    },
+    {
+      "source": "/en/wedding-vendors/",
+      "destination": "/en/full-wedding-planning/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/wedding-vendors/",
+      "destination": "/ru/full-wedding-planning/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/proposition-a-paris/",
+      "destination": "/fr/blog/info/un-mariage-a-paris/",
+      "permanent": true
+    },
+    {
+      "source": "/en/proposal-in-paris/",
+      "destination": "/en/blog/information/wedding-in-paris/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/proposal-in-paris/",
+      "destination": "/ru/blog/info/svadba-v-parizhe/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/un-mariage-a-deux/",
+      "destination": "/fr/blog/info/un-mariage-a-paris/",
+      "permanent": true
+    },
+    {
+      "source": "/en/wedding-for-two/",
+      "destination": "/en/blog/information/wedding-in-paris/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/wedding-for-two/",
+      "destination": "/ru/blog/info/svadba-v-parizhe/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/week-end-a-paris/",
+      "destination": "/fr/blog/info/un-mariage-a-paris/",
+      "permanent": true
+    },
+    {
+      "source": "/en/weekend-in-paris/",
+      "destination": "/en/blog/information/wedding-in-paris/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/weekend-paris/",
+      "destination": "/ru/blog/info/svadba-v-parizhe/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/anniversaire-de-mariage/",
+      "destination": "/fr/blog/info/anniversaires-de-mariage/",
+      "permanent": true
+    },
+    {
+      "source": "/en/wedding-anniversary/",
+      "destination": "/en/blog/information/wedding-anniversaries/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/wedding-anniversary/",
+      "destination": "/ru/blog/info/godovschiny-svadeb/",
       "permanent": true
     }
   ],

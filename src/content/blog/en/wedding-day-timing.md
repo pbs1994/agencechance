@@ -136,7 +136,7 @@ If you would rather not think about logistics at all, choose our [full wedding p
 Tell your photographer and videographer how long the day will really last. French-Russian weddings usually run for 12–14 hours rather than the standard 10. This means that:
 
 -   Prices may need to be adjusted
--   You may have to pay for a hotel for your [wedding vendors](/en/wedding-vendors/), which is normal practice
+-   You may have to pay for a hotel for your wedding vendors, which is normal practice
 -   Meals should be provided for them
 
 Include these costs in your budget from the start to avoid unpleasant surprises.

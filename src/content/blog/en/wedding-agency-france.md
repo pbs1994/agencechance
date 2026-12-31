@@ -62,7 +62,7 @@ This is a good option if you have already started but feel the details are getti
 
 The coordinator comes on board one to two months before the wedding. They go through all the arrangements, write a detailed running order, contact the vendors and take charge on the day.
 
-[Day-of coordination](/en/wedding-coordination/) is for couples who have organised everything themselves but want to enjoy the day in peace. It is sometimes combined with a [wedding host](/en/wedding-host/), especially at multicultural weddings.
+Day-of coordination is for couples who have organised everything themselves but want to enjoy the day in peace. It is sometimes combined with a [wedding host](/en/wedding-host/), especially at multicultural weddings.
 
 ![Bride getting ready before her wedding while two people help with the final touches](/media/wedding-agency-coordination-1280.webp)
 

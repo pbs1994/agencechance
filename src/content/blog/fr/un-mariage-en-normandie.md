@@ -36,7 +36,7 @@ La plupart des lieux de réception normands se trouvent à une distance de 1 h 3
 - **En train :** des liaisons directes partent de Paris-Saint-Lazare vers Rouen, Caen et d’autres villes de la région, où une navette peut les attendre.
 - **En ferry :** depuis le Royaume-Uni, on rejoint directement la Normandie par la ligne [Newhaven–Dieppe](https://www.dfds.com/en-gb/passenger-ferries/ferry-crossings/ferries-to-france/newhaven-dieppe), ou au départ de Portsmouth vers Caen et Cherbourg avec [Brittany Ferries](https://www.brittany-ferries.fr/). Les horaires varient selon la saison : consultez-les avant d’envoyer vos invitations.
 
-Cette situation permet aussi de prolonger le voyage. Beaucoup de couples et d’invités ajoutent un [week-end à Paris](/fr/week-end-a-paris/) ou poursuivent vers la vallée de la Loire ou la Bretagne. Si vos familles viennent de plusieurs pays, notre page consacrée au [destination wedding en France](/fr/destination-wedding-france/) explique comment nous organisons ce type de séjour.
+Cette situation permet aussi de prolonger le voyage. Beaucoup de couples et d’invités ajoutent un week-end à Paris ou poursuivent vers la vallée de la Loire ou la Bretagne. Si vos familles viennent de plusieurs pays, notre page consacrée au [destination wedding en France](/fr/destination-wedding-france/) explique comment nous organisons ce type de séjour.
 
 ![Mariés trinquant à une table dressée sur la terrasse d’un château](/media/wedding-normandy-table-1280.webp)
 

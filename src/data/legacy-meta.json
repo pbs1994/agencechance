@@ -41,20 +41,6 @@
    "description": "Бюджет, площадка, подрядчики, гости и сам день свадьбы: организуем вашу свадьбу во Франции от начала до конца на русском, французском и английском."
   }
  },
- "coordination": {
-  "fr": {
-   "title": "Coordination du jour J | Agence Chance",
-   "description": "Tout est prêt ? Nous prenons le relais le jour J : planning à la minute, prestataires et invités. Vous profitez pleinement de votre mariage."
-  },
-  "en": {
-   "title": "Day-of wedding coordination | Agence Chance",
-   "description": "Everything planned? We take over on the day, from the minute-by-minute timeline to vendors and guests, so that you can simply enjoy your wedding."
-  },
-  "ru": {
-   "title": "Координация дня свадьбы | Agence Chance",
-   "description": "Всё готово? В день свадьбы мы берём на себя тайминг, подрядчиков и гостей, а вы просто наслаждаетесь праздником."
-  }
- },
  "host": {
   "fr": {
    "title": "Tatiana Chance — Animateur de mariage en France",
@@ -67,76 +53,6 @@
   "ru": {
    "title": "Татьяна Шанс — ведущая свадеб во Франции",
    "description": "Татьяна Шанс ведёт свадьбы на русском, французском и английском: переводит речи, объясняет традиции и объединяет гостей из разных стран."
-  }
- },
- "vendors": {
-  "fr": {
-   "title": "Prestataires de mariage | Agence Chance",
-   "description": "Photographes, fleuristes, traiteurs, musiciens : des prestataires de mariage que nous connaissons personnellement et qui parlent français, anglais ou russe."
-  },
-  "en": {
-   "title": "Wedding vendors | Agence Chance",
-   "description": "Photographers, florists, caterers, musicians: wedding vendors we know personally, who speak English, French or Russian."
-  },
-  "ru": {
-   "title": "Свадебные подрядчики | Agence Chance",
-   "description": "Фотографы, флористы, кейтеринг, музыканты: подрядчики, которых мы знаем лично и которые говорят по-русски, по-французски или по-английски."
-  }
- },
- "proposal": {
-  "fr": {
-   "title": "Demande en mariage à Paris | Agence Chance",
-   "description": "Une promenade photo dans Paris, une violoniste au coin de la rue et votre demande en mariage : nous préparons la surprise, vous n’avez plus qu’à la vivre."
-  },
-  "en": {
-   "title": "Marriage proposal in Paris | Agence Chance",
-   "description": "A photo walk through Paris, a violinist around the corner and the big question: we plan your surprise proposal down to the last detail."
-  },
-  "ru": {
-   "title": "Предложение руки и сердца в Париже | Agence Chance",
-   "description": "Фотопрогулка по Парижу, скрипачка за углом и главный вопрос: мы подготовим предложение руки и сердца до мельчайших деталей."
-  }
- },
- "forTwo": {
-  "fr": {
-   "title": "Mariage à deux à Paris | Agence Chance",
-   "description": "Une cérémonie symbolique en plein air, un photographe, un violon et Paris en toile de fond : un mariage intime à deux, avec jusqu’à dix proches."
-  },
-  "en": {
-   "title": "Wedding for two in Paris | Agence Chance",
-   "description": "An outdoor symbolic ceremony, a photographer, a violin and Paris as the backdrop: an intimate wedding for two, with up to ten loved ones."
-  },
-  "ru": {
-   "title": "Свадьба для двоих в Париже | Agence Chance",
-   "description": "Церемония под открытым небом, фотограф, скрипка и Париж вокруг: камерная свадьба для двоих и до десяти близких."
-  }
- },
- "weekend": {
-  "fr": {
-   "title": "Week-end romantique à Paris | Agence Chance",
-   "description": "Trois jours à Saint-Germain-des-Prés : boutique-hôtel, promenade photo façon cinéma français, dîners à deux et soirée parisienne."
-  },
-  "en": {
-   "title": "Romantic weekend in Paris | Agence Chance",
-   "description": "Three days in Saint-Germain-des-Prés: a boutique hotel, a photo walk in the style of French cinema, dinners for two and a Parisian night out."
-  },
-  "ru": {
-   "title": "Романтические выходные в Париже | Agence Chance",
-   "description": "Три дня в Сен-Жермен-де-Пре: бутик-отель, фотопрогулка в стиле французского кино, ужины вдвоём и ночной Париж."
-  }
- },
- "anniversary": {
-  "fr": {
-   "title": "Anniversaire de mariage à Paris | Agence Chance",
-   "description": "Renouvelez vos vœux à Paris : préparatifs à l’hôtel, cérémonie en plein air, séance photo et dîner avec vue sur la tour Eiffel."
-  },
-  "en": {
-   "title": "Wedding anniversary in Paris | Agence Chance",
-   "description": "Renew your vows in Paris: getting ready at the hotel, an outdoor ceremony, a photo session and dinner with a view of the Eiffel Tower."
-  },
-  "ru": {
-   "title": "Годовщина свадьбы в Париже | Agence Chance",
-   "description": "Обновите клятвы в Париже: сборы в отеле, церемония под открытым небом, фотосессия и ужин с видом на Эйфелеву башню."
   }
  },
  "venues": {

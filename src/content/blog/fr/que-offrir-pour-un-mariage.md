@@ -107,7 +107,7 @@ Coordonnez-vous par l’intermédiaire du [wedding planner](/fr/blog/info/pourqu
 
 ## Les cadeaux des professionnels du mariage
 
-Si vous travaillez dans le secteur ou faites partie des [prestataires](/fr/prestataires-de-mariage/) du mariage, votre cadeau peut s’inspirer de votre métier. Un [animateur](/fr/animateur-de-mariage/) peut offrir une vidéo de vœux des invités, un photographe une séance supplémentaire, un fleuriste une composition pour la maison, un coiffeur une consultation beauté et [coiffure de mariage](/fr/blog/info/coiffures-de-mariage/).
+Si vous travaillez dans le secteur ou faites partie des prestataires du mariage, votre cadeau peut s’inspirer de votre métier. Un [animateur](/fr/animateur-de-mariage/) peut offrir une vidéo de vœux des invités, un photographe une séance supplémentaire, un fleuriste une composition pour la maison, un coiffeur une consultation beauté et [coiffure de mariage](/fr/blog/info/coiffures-de-mariage/).
 
 ## Quand et comment offrir son cadeau ?
 

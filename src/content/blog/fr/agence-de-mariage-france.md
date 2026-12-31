@@ -62,7 +62,7 @@ C’est une bonne solution si vous avez déjà commencé, mais que les détails 
 
 La coordinatrice intervient un à deux mois avant le mariage. Elle reprend tout ce qui a été convenu, rédige un déroulé détaillé, contacte les prestataires et dirige les opérations le jour même.
 
-La [coordination du jour J](/fr/organisation-de-mariages/) s’adresse aux couples qui ont tout organisé eux-mêmes, mais veulent vivre leur journée l’esprit tranquille. Elle est parfois associée à la prestation d’un [maître de cérémonie](/fr/animateur-de-mariage/), surtout pour les mariages multiculturels.
+La coordination du jour J s’adresse aux couples qui ont tout organisé eux-mêmes, mais veulent vivre leur journée l’esprit tranquille. Elle est parfois associée à la prestation d’un [maître de cérémonie](/fr/animateur-de-mariage/), surtout pour les mariages multiculturels.
 
 ![Préparatifs de la mariée avant la cérémonie, avec deux personnes à ses côtés pour les dernières retouches](/media/wedding-agency-coordination-1280.webp)
 

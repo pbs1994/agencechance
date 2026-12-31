@@ -107,7 +107,7 @@ Coordinate with the others through the [wedding planner](/en/blog/information/wh
 
 ## Gifts from wedding professionals
 
-If you work in the industry or are one of the couple’s [wedding vendors](/en/wedding-vendors/), your gift can reflect what you do. A [wedding host](/en/wedding-host/) might offer a video message from the guests, a photographer an extra session, a florist an arrangement for the couple’s home, and a stylist a consultation on beauty and [wedding hairstyles](/en/blog/information/wedding-hairstyles/).
+If you work in the industry or are one of the couple’s wedding vendors, your gift can reflect what you do. A [wedding host](/en/wedding-host/) might offer a video message from the guests, a photographer an extra session, a florist an arrangement for the couple’s home, and a stylist a consultation on beauty and [wedding hairstyles](/en/blog/information/wedding-hairstyles/).
 
 ## When and how to give your gift
 
