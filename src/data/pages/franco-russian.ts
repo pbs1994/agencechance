@@ -56,7 +56,7 @@ const t = {
 const ids = ['art-de-vivre', 'slavic-traditions', 'wedding-host', 'multilingual-vendors'];
 const hostLink = { en: 'Discover our wedding host service', fr: 'Découvrir notre maître de cérémonie', ru: 'Подробнее о ведущем на свадьбу' } as const;
 const images = ['fr-ru-art-de-vivre-2', 'fr-ru-slavic-traditions-3', 'fr-ru-wedding-host-3', 'fr-ru-multilingual-vendors-3'];
-const offer = { en: 'Discover our <em>special offer</em>', fr: 'Découvrez notre <em>offre spéciale</em>', ru: 'Узнайте о нашем <em>специальном предложении</em>' } as const;
+const video = { en: 'Video presentation', fr: 'Présentation vidéo', ru: 'Видеопрезентация' } as const;
 
 export const francoRussian: PageData = {
   meta: {
@@ -81,7 +81,7 @@ export const francoRussian: PageData = {
         t: 'pillars', eyebrow: c.mustEyebrow, title: c.mustTitle, tone: 'ivory',
         items: c.items.map(([label, title, text], i) => ({ id: ids[i], label, title, text: `<p>${text}</p>`, image: images[i], cta: ids[i] === 'wedding-host' ? { label: hostLink[l], href: ROUTES.host[l] } : undefined })),
       },
-      { t: 'video', youtube: 'https://www.youtube.com/watch?v=nDkbvONIVek', poster: 'video-franco-russian-2', title: offer[l], tone: 'sand' },
+      { t: 'video', youtube: 'https://www.youtube.com/watch?v=nDkbvONIVek', poster: 'video-franco-russian-2', eyebrow: video[l], tone: 'sand' },
     ];
   },
 };
