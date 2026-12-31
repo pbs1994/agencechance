@@ -103,7 +103,7 @@ Here is a rough guide:
 
 If you want a legal marriage, start on the paperwork at the same time as the venue search. Gathering certificates, apostilles and translations can take several months.
 
-![Wedding planner Tatiana Chance at a window while the bride gets ready behind her](/media/wedding-abroad-planner-1280.webp)
+![Smiling woman in a white suit at a window while the bride gets ready behind her](/media/wedding-abroad-planner-1280.webp)
 
 ## The main challenges and how to handle them
 

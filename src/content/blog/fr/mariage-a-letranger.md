@@ -103,7 +103,7 @@ Voici les grandes étapes :
 
 Si vous prévoyez un mariage civil, lancez les démarches en même temps que la recherche du lieu. Réunir les actes, les apostilles et les traductions peut prendre plusieurs mois.
 
-![Tatiana Chance, organisatrice de mariage, à la fenêtre pendant les préparatifs de la mariée](/media/wedding-abroad-planner-1280.webp)
+![Femme souriante en tailleur blanc à la fenêtre pendant les préparatifs de la mariée](/media/wedding-abroad-planner-1280.webp)
 
 ## Les principales difficultés et comment les surmonter
 

@@ -64,6 +64,8 @@ La coordinatrice intervient un à deux mois avant le mariage. Elle reprend tout 
 
 La [coordination du jour J](/fr/organisation-de-mariages/) s’adresse aux couples qui ont tout organisé eux-mêmes, mais veulent vivre leur journée l’esprit tranquille. Elle est parfois associée à la prestation d’un [maître de cérémonie](/fr/animateur-de-mariage/), surtout pour les mariages multiculturels.
 
+![Préparatifs de la mariée avant la cérémonie, avec deux personnes à ses côtés pour les dernières retouches](/media/wedding-agency-coordination-1280.webp)
+
 ## Combien coûte une agence de mariage en France ?
 
 Les honoraires se calculent en général de trois façons : un forfait, un pourcentage du budget du mariage ou une combinaison des deux.
@@ -129,6 +131,8 @@ Regardez aussi sa spécialité. Certaines agences se consacrent aux mariages de 
 ### Le premier rendez-vous
 
 Le premier échange en dit long sur la suite. Une bonne organisatrice pose des questions, écoute attentivement et vous dit franchement ce que votre budget permet.
+
+![Femme souriante prenant des notes sur un canapé dans un salon élégant, un ordinateur portable à côté d’elle](/media/wedding-agency-meeting-1280.webp)
 
 ## Les questions à poser au premier rendez-vous
 

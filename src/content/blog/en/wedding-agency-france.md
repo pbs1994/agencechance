@@ -64,6 +64,8 @@ The coordinator comes on board one to two months before the wedding. They go thr
 
 [Day-of coordination](/en/wedding-coordination/) is for couples who have organised everything themselves but want to enjoy the day in peace. It is sometimes combined with a [wedding host](/en/wedding-host/), especially at multicultural weddings.
 
+![Bride getting ready before her wedding while two people help with the final touches](/media/wedding-agency-coordination-1280.webp)
+
 ## How much does a wedding agency in France cost?
 
 Agencies in France usually charge in one of three ways: a fixed fee, a percentage of the wedding budget or a combination of the two.
@@ -129,6 +131,8 @@ Consider what the agency specialises in as well. Some focus on luxury château w
 ### Pay attention to the first meeting
 
 A first meeting tells you a lot about what working together will be like. A good planner asks questions, listens carefully and is honest about what your budget allows.
+
+![Smiling woman taking notes on a sofa in an elegant salon, with a laptop beside her](/media/wedding-agency-meeting-1280.webp)
 
 ## Questions to ask at the first meeting
 
