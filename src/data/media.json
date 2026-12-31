@@ -4700,5 +4700,16 @@
    1280,
    1920
   ]
+ },
+ "local:cta-destination-balloon": {
+  "base": "cta-destination-balloon",
+  "w": 2560,
+  "h": 1707,
+  "widths": [
+   640,
+   1280,
+   1920,
+   2560
+  ]
  }
 }

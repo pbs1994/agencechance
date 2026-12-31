@@ -1,6 +1,5 @@
 import type { Lang } from '../../i18n';
 import type { Block, PageData } from '../../lib/blocks';
-import { feeBlock } from './home';
 
 /** Destination wedding weekends in French châteaux: intro, three clickable days, then the day-by-day programme. */
 const ul = (items: readonly string[]) => `<ul>${items.map((i) => `<li>${i}</li>`).join('')}</ul>`;
@@ -64,6 +63,12 @@ const alts = {
   ru: ['Накрытый стол на террасе шато с колоннадой', 'Поцелуй молодожёнов под дождём из лепестков у шато', 'Шампанское и лаунж-зона на лужайке у шато'],
 } as const;
 
+const cta = {
+  en: { title: 'Let’s imagine <em>yours</em>', btn: 'Book a consultation' },
+  fr: { title: 'Imaginons <em>le vôtre</em>', btn: 'Réserver une consultation' },
+  ru: { title: 'Представим <em>вашу свадьбу</em>', btn: 'Записаться на консультацию' },
+} as const;
+
 export const destination: PageData = {
   meta: {
     en: { title: 'Destination wedding weekend in a French château | Agence Chance', description: 'Destination wedding weekends in France: historic châteaux that host your guests on site, a three-day programme from welcome dinner to farewell brunch, French art de vivre and your own traditions.' },
@@ -87,7 +92,7 @@ export const destination: PageData = {
         t: 'pillars', eyebrow: c.daysEyebrow, title: c.daysTitle, tone: 'ivory', cols: 3, listTitle: c.programTitle,
         items: c.days.map(([label, sub, n, title, list], i) => ({ id: ids[i], label, sub, n, title, text: ul(list), image: images[i], alt: alts[l][i] })),
       },
-      { ...feeBlock(l), tone: 'sand' } as Block,
+      { t: 'cta', image: 'cta-destination-balloon', position: '18% 60%', title: cta[l].title, button: { label: cta[l].btn, href: '#contact' } },
     ];
   },
 };
