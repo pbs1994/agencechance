@@ -46,6 +46,8 @@ May opens the wedding season. Daytime temperatures are usually between 18 and 22
 
 The thing to watch in May is the public holidays: 1 May, 8 May, Ascension Day and, some years, Whit Monday. The French often turn them into long weekends, so hotels and trains are busier than usual.
 
+![Bride with an orange hat and groom in a blue suit laughing on the lawn of a half-timbered manor](/media/wedding-season-may-1280.webp)
+
 ### June
 
 June is one of the most popular months for a wedding in France. The days are the longest of the year, and in Paris the sun sets at around 10 pm. That means plenty of natural light for photos and long, warm evenings, usually without the intense heat of midsummer.
@@ -57,6 +59,8 @@ Not surprisingly, June Saturdays are the first to go, often a year and a half in
 July is high summer, warm and sunny. Heatwaves have become more frequent in France in recent years, and temperatures in the south can climb above 35°C.
 
 If you choose July, plan ahead for shade, drinking water for your guests and the time of the ceremony. Many couples move it to the late afternoon, when the heat eases and the light becomes softer.
+
+![Bride in a lace gown and groom in a cream suit walking hand in hand through a summer park](/media/wedding-season-july-1280.webp)
 
 ### August
 
@@ -70,6 +74,8 @@ Many people consider September the best month for a wedding in France. The summe
 
 It is also harvest time in the wine regions. The atmosphere is wonderful, but wine estates may be partly taken up with work, so check the details in advance. September Saturdays are almost as much in demand as those in June.
 
+![Bride and groom holding hands in château gardens as the leaves begin to turn](/media/wedding-season-september-1280.webp)
+
 ### October
 
 October suits couples who love autumn, with its warm colours, harvest produce and wine tastings. The weather can be anything from sunny and 20°C to days of steady rain, so a wet-weather plan is a must.
@@ -81,6 +87,8 @@ Venues and vendors have more availability, and terms are often better than in su
 Winter weddings are rarer, but they can be extremely elegant. In December Paris is dressed for Christmas, and châteaux with open fires create an intimate setting that works beautifully for a small wedding with those closest to you.
 
 The main constraint is the short day. In December it gets dark at around 5 pm, so schedule your photo session for the first half of the day.
+
+![Winter wedding in France: bride in a white fur jacket and veil embracing the groom in front of a château](/media/202512-01039-1280.webp)
 
 ## The weather in France depends on the region
 

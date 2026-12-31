@@ -46,6 +46,8 @@ Mai ouvre la saison. Il fait en général entre 18 et 22 °C en journée et la n
 
 La particularité du mois, ce sont les jours fériés : le 1er mai, le 8 mai, l’Ascension et, certaines années, le lundi de Pentecôte. Beaucoup de Français font le pont, et les hôtels comme les trains sont plus chargés que d’habitude.
 
+![Mariée au chapeau orange et marié en costume bleu, complices sur la pelouse d’un manoir à colombages](/media/wedding-season-may-1280.webp)
+
 ### Juin
 
 Juin est l’un des mois préférés des futurs mariés. Les journées sont les plus longues de l’année et, à Paris, le soleil se couche vers 22 heures. Vous profitez d’une belle lumière naturelle pour les photos et de longues soirées douces, le plus souvent sans chaleur accablante.
@@ -57,6 +59,8 @@ Les samedis de juin sont donc les premiers réservés, souvent un an et demi à 
 Juillet, c’est le plein été, chaud et ensoleillé. Ces dernières années, les épisodes de forte chaleur se multiplient et, dans le Sud, le thermomètre peut dépasser 35 °C.
 
 Si vous choisissez juillet, prévoyez de l’ombre, de l’eau pour vos invités et une heure de cérémonie adaptée. Beaucoup de couples la fixent en fin d’après-midi, quand la chaleur retombe et que la lumière s’adoucit.
+
+![Mariée en robe de dentelle et marié en costume crème, main dans la main dans un parc en été](/media/wedding-season-july-1280.webp)
 
 ### Août
 
@@ -70,6 +74,8 @@ Pour beaucoup, septembre est le plus beau mois pour se marier en France. Les gro
 
 Dans les régions viticoles, c’est aussi le temps des vendanges. L’ambiance est superbe, mais les domaines peuvent être en partie mobilisés par la récolte : renseignez-vous à l’avance. Les samedis de septembre sont presque aussi demandés que ceux de juin.
 
+![Les mariés main dans la main dans les jardins d’un château aux premières couleurs d’automne](/media/wedding-season-september-1280.webp)
+
 ### Octobre
 
 Octobre plaira aux couples qui aiment l’automne, ses couleurs chaudes, ses récoltes et ses dégustations de vin. On peut avoir 20 °C et du soleil comme plusieurs jours de pluie : un plan B est indispensable.
@@ -81,6 +87,8 @@ Les lieux et les prestataires sont plus disponibles, et les conditions souvent p
 Les mariages d’hiver sont plus rares, mais ils peuvent être d’une grande élégance. En décembre, Paris est paré pour Noël, et les châteaux avec cheminée offrent un cadre intime, idéal pour une petite réception entre proches.
 
 La principale contrainte est la durée du jour. En décembre, la nuit tombe vers 17 heures : mieux vaut prévoir la séance photo en première partie de journée.
+
+![Mariage d’hiver en France : la mariée en veste de fourrure blanche et voile enlace le marié devant un château](/media/202512-01039-1280.webp)
 
 ## Une météo qui dépend de la région
 
