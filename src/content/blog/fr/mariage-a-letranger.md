@@ -34,6 +34,8 @@ Un mariage officiel est célébré selon les lois du pays où il a lieu. De nomb
 
 Les conditions imposées aux étrangers varient beaucoup. En France, par exemple, l’un des futurs époux doit habiter la commune depuis au moins un mois, ou y avoir un parent. Il faut aussi des documents apostillés, des traductions et la publication des bans. Toutes les étapes figurent dans notre guide du [mariage en France pour les étrangers](/fr/blog/info/le-mariage-en-france-pour-les-etrangers/).
 
+![Les mariés face à l’officiante lors d’une cérémonie symbolique devant un château français](/media/wedding-abroad-ceremony-1280.webp)
+
 ### La cérémonie symbolique
 
 La cérémonie symbolique n’a pas de valeur juridique. Le couple se marie officiellement dans son pays, puis célèbre à l’étranger une belle cérémonie, avec vœux, échange des alliances et invités.
@@ -100,6 +102,8 @@ Voici les grandes étapes :
 - **Le dernier mois :** finaliser le planning, le plan de table et la logistique.
 
 Si vous prévoyez un mariage civil, lancez les démarches en même temps que la recherche du lieu. Réunir les actes, les apostilles et les traductions peut prendre plusieurs mois.
+
+![Tatiana Chance, organisatrice de mariage, à la fenêtre pendant les préparatifs de la mariée](/media/wedding-abroad-planner-1280.webp)
 
 ## Les principales difficultés et comment les surmonter
 

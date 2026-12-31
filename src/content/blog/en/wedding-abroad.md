@@ -34,6 +34,8 @@ A legal ceremony means that you marry under the laws of the country where the we
 
 The requirements for foreign nationals vary widely. In France, for example, one of you must have lived in the commune for at least a month, or have a parent who lives there. You also need apostilled documents, translations and the publication of the banns. We explain each step in our guide to [marriage in France for foreigners](/en/blog/information/marriage-in-france-for-foreigners/).
 
+![Bride and groom with their celebrant at a symbolic wedding ceremony in front of a French château](/media/wedding-abroad-ceremony-1280.webp)
+
 ### A symbolic ceremony
 
 A symbolic ceremony has no legal force. You marry officially at home, then hold a beautiful ceremony abroad, with vows, rings and all your guests.
@@ -100,6 +102,8 @@ Here is a rough guide:
 - **The final month:** confirm the timeline, seating plan and logistics.
 
 If you want a legal marriage, start on the paperwork at the same time as the venue search. Gathering certificates, apostilles and translations can take several months.
+
+![Wedding planner Tatiana Chance at a window while the bride gets ready behind her](/media/wedding-abroad-planner-1280.webp)
 
 ## The main challenges and how to handle them
 

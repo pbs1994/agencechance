@@ -4630,5 +4630,25 @@
    1280,
    1920
   ]
+ },
+ "local:wedding-abroad-planner": {
+  "base": "wedding-abroad-planner",
+  "w": 1920,
+  "h": 1281,
+  "widths": [
+   640,
+   1280,
+   1920
+  ]
+ },
+ "local:wedding-abroad-ceremony": {
+  "base": "wedding-abroad-ceremony",
+  "w": 1920,
+  "h": 1281,
+  "widths": [
+   640,
+   1280,
+   1920
+  ]
  }
 }
