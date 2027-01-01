@@ -13,7 +13,6 @@ export type Block =
       heading?: string;
       title?: string;
       subtitle?: string;
-      lead?: string;
       /** tinted note under the list */
       badge?: string;
       text?: string[];

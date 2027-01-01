@@ -72,7 +72,6 @@ const playLabel = { fr: 'Lire la vidéo', en: 'Play video', ru: 'Смотрет�
               {b.eyebrow && <p class="eyebrow eyebrow--rule">{b.eyebrow}</p>}
               {b.title && <h2 class="h2" set:html={b.title} />}
               {b.subtitle && <p class="blk-split__sub">{b.subtitle}</p>}
-              {b.lead && <p class="blk-split__lead">{b.lead}</p>}
               <div class="blk-split__body">
                 {b.text?.map((p) => <p set:html={p} />)}
                 {b.list && <ul class="dash">{b.list.map((li) => <li set:html={li} />)}</ul>}
@@ -560,9 +559,7 @@ const playLabel = { fr: 'Lire la vidéo', en: 'Play video', ru: 'Смотрет�
   .blk-split__media { margin: 0; }
   .blk-split__text { max-width: 32rem; }
   .blk-split__body { margin-top: 2rem; color: var(--ink-80); }
-  .blk-split__lead { font-size: clamp(1.3rem, 1.9vw, 1.6rem); line-height: 1.45; font-weight: 300; text-wrap: pretty; }
-  .blk-split__lead + .blk-split__body { margin-top: 1.6rem; }
-  .blk-split__lead + .blk-split__body :global(.dash) { margin-top: 0; }
+  .blk-split__body:first-child, .blk-split__body:first-child :global(.dash) { margin-top: 0; }
   .blk-split__badge { margin-top: 2rem; padding: 0.9rem 1.3rem; background: color-mix(in srgb, var(--plum) 8%, #fff); color: var(--plum-deep); font-size: 0.75rem; line-height: 1.6; letter-spacing: 0.12em; text-transform: uppercase; text-align: center; text-wrap: balance; }
   .section--ink .blk-split__body { color: rgba(255,255,255,.82); }
   @media (max-width: 860px) {

@@ -19,8 +19,7 @@ const t = {
     ],
     creative: {
       title: 'Creative direction',
-      text: 'A distinctive creative vision for your wedding, developed and translated into a cohesive visual and experiential concept.',
-      list: ['Personalised wedding concept', 'Moodboard and visual references', 'Floor plans and spatial layouts', 'Design and styling (décor, rentals, florals, etc.)', 'Event storyline and scenography'],
+      list: ['Personalised wedding concept', 'Moodboard and visual references', 'Floor plans and spatial layouts', 'Design and styling', 'Event storyline and scenography'],
       badge: 'Included in the full wedding planning service',
       alt: 'Couple playing chess in an elegant salon',
     },
@@ -52,8 +51,7 @@ const t = {
     ],
     creative: {
       title: 'Direction créative',
-      text: 'Une vision créative singulière pour votre mariage, déclinée en un concept cohérent, aussi bien visuel que vécu.',
-      list: ['Concept de mariage personnalisé', 'Moodboard et références visuelles', 'Plans d’implantation et aménagement des espaces', 'Design et stylisme (décor, location de mobilier, fleurs, etc.)', 'Fil conducteur et scénographie de l’événement'],
+      list: ['Concept de mariage personnalisé', 'Moodboard et références visuelles', 'Plans d’implantation et aménagement des espaces', 'Design et stylisme', 'Fil conducteur et scénographie de l’événement'],
       badge: 'Inclus dans l’organisation complète du mariage',
       alt: 'Couple jouant aux échecs dans un salon élégant',
     },
@@ -85,8 +83,7 @@ const t = {
     ],
     creative: {
       title: 'Креативная концепция',
-      text: 'Неповторимый творческий замысел вашей свадьбы, воплощённый в цельной концепции: от визуального образа до впечатлений гостей.',
-      list: ['Индивидуальная концепция свадьбы', 'Мудборд и визуальные референсы', 'Планы рассадки и зонирование пространства', 'Дизайн и стилистика (декор, аренда мебели и посуды, флористика и т. д.)', 'Сценарий и сценография праздника'],
+      list: ['Индивидуальная концепция свадьбы', 'Мудборд и визуальные референсы', 'Планы рассадки и зонирование пространства', 'Дизайн и стилистика', 'Сценарий и сценография праздника'],
       badge: 'Входит в организацию свадьбы под ключ',
       alt: 'Пара играет в шахматы в элегантном салоне',
     },
@@ -125,7 +122,7 @@ export const planning: PageData = {
     return [
       { t: 'intro', text: `<p>${c.intro}</p>` },
       { t: 'icons', eyebrow: c.planEyebrow, tone: 'ivory', items: c.plan.map(([title, text], i) => ({ icon: planIcons[i], title, text })) },
-      { t: 'split', heading: c.creative.title, image: 'planning-creative-chess', alt: c.creative.alt, ratio: 'land', lead: c.creative.text, list: c.creative.list, badge: c.creative.badge, tone: 'paper' },
+      { t: 'split', heading: c.creative.title, image: 'planning-creative-chess', alt: c.creative.alt, ratio: 'land', list: c.creative.list, badge: c.creative.badge, tone: 'paper' },
       { t: 'pricing', eyebrow, title, price, min, text: [c.feeNote], tone: 'sand' },
       { t: 'tiles', heading: c.inhouse.title, lead: c.inhouse.lead, tone: 'paper', items: c.inhouse.items.map(([title, text, alt], i) => ({ title, text, alt, image: inhouseImages[i] })) },
       { t: 'stats', title: c.budgetTitle, items: c.budget.map(([value, label]) => ({ value, label })), note: c.budgetNote, tone: 'sand' },
