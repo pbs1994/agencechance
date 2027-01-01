@@ -156,9 +156,9 @@ const venues: Venue[] = [
 ];
 
 const c = {
-  fr: { highlights: 'Les points forts', gallery: 'L’atmosphère', film: 'Le film', ask: 'Vous envisagez <em>ce lieu</em> ?', btn: 'Demander une consultation', other: 'Autres lieux', more: 'Découvrir' },
-  en: { highlights: 'Highlights', gallery: 'The atmosphere', film: 'The film', ask: 'Considering <em>this venue</em>?', btn: 'Request a consultation', other: 'Other venues', more: 'Discover' },
-  ru: { highlights: 'Главное', gallery: 'Атмосфера', film: 'Фильм', ask: 'Рассматриваете <em>эту площадку</em>?', btn: 'Записаться на консультацию', other: 'Другие площадки', more: 'Подробнее' },
+  fr: { highlights: 'Les points forts', gallery: 'L’atmosphère', film: 'Le film', btn: 'Demander une consultation', other: 'Autres lieux', more: 'Découvrir' },
+  en: { highlights: 'Highlights', gallery: 'The atmosphere', film: 'The film', btn: 'Request a consultation', other: 'Other venues', more: 'Discover' },
+  ru: { highlights: 'Главное', gallery: 'Атмосфера', film: 'Фильм', btn: 'Записаться на консультацию', other: 'Другие площадки', more: 'Подробнее' },
 };
 
 export const venuesHub = {
@@ -218,9 +218,8 @@ export const venuePages = Object.fromEntries(
         ...(v.split ? [{ t: 'split', image: v.split.image, title: v.split.title[l], text: v.split.text[l], reverse: true, ratio: 'land', tone: v.features ? undefined : 'ivory', cta: { label: c[l].btn, href: '#contact' } } as Block] : []),
         ...(g?.videos.length ? [{ t: 'video', youtube: g.videos[0], title: c[l].film } as Block] : []),
         ...(g?.gallery.length ? [{ t: 'gallery', eyebrow: c[l].gallery, images: g.gallery, alt: v.name, credit: v.credit?.[l] } as Block] : []),
-        // ivory, unless it would directly follow the ivory 'Why we recommend it' (no video or gallery in between)
-        { t: 'cards', eyebrow: c[l].other, layout: others.length === 3 ? 'three' : 'two', tone: g?.videos.length || g?.gallery.length || !v.split || v.features ? 'ivory' : undefined, items: others.map((o) => ({ image: o.card ?? o.cover, title: o.name, meta: o.tagline[l], href: r(o.key, l) })) },
-        { t: 'cta', image: v.cover, title: c[l].ask, button: { label: c[l].btn, href: '#contact' } },
+        // last block before the ivory footer: sand, or white when it directly follows the ivory 'Why we recommend it' (no video or gallery in between)
+        { t: 'cards', eyebrow: c[l].other, layout: others.length === 3 ? 'three' : 'two', tone: g?.videos.length || g?.gallery.length || !v.split || v.features ? 'sand' : undefined, items: others.map((o) => ({ image: o.card ?? o.cover, title: o.name, meta: o.tagline[l], href: r(o.key, l) })) },
       ],
     } as unknown as PageData;
     return [v.key, page];
