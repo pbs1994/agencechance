@@ -1,5 +1,6 @@
 import type { Lang } from '../../i18n';
 import type { Block, PageData } from '../../lib/blocks';
+import { budgetBlock } from './planning';
 
 /** Destination wedding weekends in French châteaux: intro, three clickable days, then the day-by-day programme. */
 const ul = (items: readonly string[]) => `<ul>${items.map((i) => `<li>${i}</li>`).join('')}</ul>`;
@@ -92,6 +93,7 @@ export const destination: PageData = {
         t: 'pillars', eyebrow: c.daysEyebrow, title: c.daysTitle, tone: 'ivory', cols: 3, listTitle: c.programTitle,
         items: c.days.map(([label, sub, n, title, list], i) => ({ id: ids[i], label, sub, n, title, text: ul(list), image: images[i], alt: alts[l][i] })),
       },
+      budgetBlock(l, true),
       { t: 'cta', image: 'cta-destination-balloon', position: '18% 60%', title: cta[l].title, button: { label: cta[l].btn, href: '#contact' } },
     ];
   },

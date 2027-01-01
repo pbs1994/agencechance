@@ -310,7 +310,7 @@ const playLabel = { fr: 'Lire la vidéo', en: 'Play video', ru: 'Смотрет�
               {b.title && <h2 class="h2" set:html={b.title} />}
             </header>
           )}
-          <ul class:list={['wrap', 'blk-stats', { 'blk-stats--2': b.items.length === 2 }]}>
+          <ul class:list={['wrap', 'blk-stats', { 'blk-stats--2': b.items.length === 2, 'blk-stats--1': b.items.length === 1 }]}>
             {b.items.map((s) => (
               <li class="reveal"><span class="blk-stats__value" set:html={s.value} /><span class="blk-stats__label">{s.label}</span></li>
             ))}
@@ -786,6 +786,7 @@ const playLabel = { fr: 'Lire la vidéo', en: 'Play video', ru: 'Смотрет�
   .blk-stats li + li { border-left: 1px solid var(--hairline); }
   .blk-stats__value { font-family: var(--font-display); font-size: clamp(2.6rem, 5vw, 4.2rem); font-weight: 300; line-height: 1; color: var(--plum); }
   .blk-stats__value :global(small) { margin-right: 0.35em; font-size: 0.42em; letter-spacing: 0.04em; color: var(--stone); }
+  .blk-stats.blk-stats--1 { grid-template-columns: 1fr; }
   .blk-stats--2 { grid-template-columns: 1fr 1fr; max-width: calc(56rem + 2 * var(--gutter)); margin-inline: auto; }
   @media (max-width: 600px) {
     .blk-stats.blk-stats--2 { grid-template-columns: 1fr; row-gap: 0; }

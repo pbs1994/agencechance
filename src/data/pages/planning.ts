@@ -65,7 +65,7 @@ const t = {
         ['Production & animation', 'Production technique, lumière, son, scène, musique et spectacles live.', 'Musiciens avec saxophone et guitare devant un château'],
       ],
     },
-    budgetTitle: 'Notre recommandation <em>de budget</em>',
+    budgetTitle: 'Notre recommandation <em>de budget</em>',
     budget: [['<small>À partir de</small> 60 000 €', 'pour un mariage d’une journée'], ['<small>À partir de</small> 100 000 €', 'pour un week-end de mariage']],
     budgetNote: 'Hors tenues et alliances',
   },
@@ -106,6 +106,12 @@ const t = {
 const planIcons = ['euro', 'pin', 'cloche', 'people', 'calendar', 'clipboard'] as const;
 const inhouseImages = ['planning-inhouse-stationery', 'planning-inhouse-floral', 'planning-inhouse-music'];
 
+/** Budget recommendation, shared with the destination page (which shows the weekend amount only). */
+export const budgetBlock = (l: Lang, weekendOnly = false): Block => ({
+  t: 'stats', title: t[l].budgetTitle, note: t[l].budgetNote, tone: 'sand',
+  items: t[l].budget.slice(weekendOnly ? 1 : 0).map(([value, label]) => ({ value, label })),
+});
+
 export const planning: PageData = {
   image: 'planning-hero',
   hero: {
@@ -125,7 +131,7 @@ export const planning: PageData = {
       { t: 'split', heading: c.creative.title, image: 'planning-creative-chess', alt: c.creative.alt, ratio: 'land', list: c.creative.list, badge: c.creative.badge, tone: 'paper' },
       { t: 'pricing', eyebrow, title, price, min, text: [c.feeNote], tone: 'sand' },
       { t: 'tiles', heading: c.inhouse.title, lead: c.inhouse.lead, tone: 'paper', items: c.inhouse.items.map(([title, text, alt], i) => ({ title, text, alt, image: inhouseImages[i] })) },
-      { t: 'stats', title: c.budgetTitle, items: c.budget.map(([value, label]) => ({ value, label })), note: c.budgetNote, tone: 'sand' },
+      budgetBlock(l),
     ];
   },
 };
