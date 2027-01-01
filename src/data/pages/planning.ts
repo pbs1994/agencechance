@@ -124,7 +124,7 @@ export const planning: PageData = {
       { t: 'icons', eyebrow: c.planEyebrow, tone: 'ivory', items: c.plan.map(([title, text], i) => ({ icon: planIcons[i], title, text })) },
       { t: 'split', heading: c.creative.title, image: 'planning-creative-chess', alt: c.creative.alt, ratio: 'land', lead: c.creative.text, list: c.creative.list, badge: c.creative.badge, tone: 'paper' },
       { t: 'pricing', eyebrow, title, price, tone: 'sand' },
-      { t: 'tiles', heading: c.inhouse.title, lead: c.inhouse.lead, tone: 'ivory', items: c.inhouse.items.map(([title, text, alt], i) => ({ title, text, alt, image: inhouseImages[i] })) },
+      { t: 'tiles', heading: c.inhouse.title, lead: c.inhouse.lead, tone: 'paper', items: c.inhouse.items.map(([title, text, alt], i) => ({ title, text, alt, image: inhouseImages[i] })) },
       { t: 'stats', title: c.budgetTitle, items: c.budget.map(([value, label]) => ({ value, label })), note: c.budgetNote, tone: 'sand' },
     ];
   },
