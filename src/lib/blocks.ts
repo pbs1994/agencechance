@@ -9,8 +9,13 @@ export type Block =
       image: string;
       alt?: string;
       eyebrow?: string;
-      title: string;
+      /** centred section heading with rules, above photo and text (instead of title) */
+      heading?: string;
+      title?: string;
       subtitle?: string;
+      lead?: string;
+      /** tinted note under the list */
+      badge?: string;
       text?: string[];
       list?: string[];
       cta?: Link;

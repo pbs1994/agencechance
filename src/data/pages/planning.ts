@@ -15,9 +15,16 @@ const t = {
       ['Venue', 'Venue research, selection, negotiations and booking.'],
       ['Vendors', 'Selection, booking and management of trusted wedding professionals.'],
       ['Guests', 'Guest arrangements, accommodation and transport logistics.'],
-      ['Coordination', 'Full on-site execution with a minimum of two coordinators on the wedding day.'],
       ['Timeline', 'Planning and structuring the wedding day / wedding weekend timeline, down to the finest detail.'],
+      ['Coordination', 'Full on-site execution with a minimum of two coordinators on the wedding day.'],
     ],
+    creative: {
+      title: 'Creative direction',
+      text: 'A distinctive creative vision for your wedding, developed and translated into a cohesive visual and experiential concept.',
+      list: ['Personalised wedding concept', 'Moodboard and visual references', 'Floor plans and spatial layouts', 'Design and styling (décor, rentals, florals, etc.)', 'Event storyline and scenography'],
+      badge: 'Included in the full wedding planning service',
+      alt: 'Couple playing chess in an elegant salon',
+    },
     extrasEyebrow: 'In-house additional services',
     extras: [
       ['Art Direction', 'From €1,000', ul(['Personalised concept creation', 'Event identity (logo visualisation and zoning)', 'Selection and supervision of decoration and floristry', 'Scenography and event production', 'Technical direction', 'Wedding stationery'])],
@@ -39,9 +46,16 @@ const t = {
       ['Lieu', 'Recherche et sélection du lieu, négociation et réservation.'],
       ['Prestataires', 'Sélection, réservation et suivi de professionnels du mariage de confiance.'],
       ['Invités', 'Accueil des invités, hébergement et logistique des transports.'],
-      ['Coordination', 'Une coordination complète sur place, avec au moins deux coordinateurs le jour du mariage.'],
       ['Planning', 'Élaboration du déroulé de la journée ou du week-end de mariage, dans les moindres détails.'],
+      ['Coordination', 'Une coordination complète sur place, avec au moins deux coordinateurs le jour du mariage.'],
     ],
+    creative: {
+      title: 'Direction créative',
+      text: 'Une vision créative singulière pour votre mariage, déclinée en un concept cohérent, aussi bien visuel que vécu.',
+      list: ['Concept de mariage personnalisé', 'Moodboard et références visuelles', 'Plans d’implantation et aménagement des espaces', 'Design et stylisme (décor, location de mobilier, fleurs, etc.)', 'Fil conducteur et scénographie de l’événement'],
+      badge: 'Inclus dans l’organisation complète du mariage',
+      alt: 'Couple jouant aux échecs dans un salon élégant',
+    },
     extrasEyebrow: 'Services complémentaires de l’agence',
     extras: [
       ['Direction artistique', 'À partir de 1 000 €', ul(['Création d’un concept personnalisé', 'Identité de l’événement (visualisation du logo et zoning)', 'Sélection et supervision de la décoration et de la floristerie', 'Scénographie et production événementielle', 'Direction technique', 'Papeterie de mariage'])],
@@ -63,9 +77,16 @@ const t = {
       ['Площадка', 'Поиск и выбор площадки, переговоры и бронирование.'],
       ['Подрядчики', 'Подбор, бронирование и координация проверенных свадебных специалистов.'],
       ['Гости', 'Приём гостей, проживание и организация трансферов.'],
-      ['Координация', 'Полная координация на месте: в день свадьбы работают минимум два координатора.'],
       ['Тайминг', 'Планирование свадебного дня или уикенда до мельчайших деталей.'],
+      ['Координация', 'Полная координация на месте: в день свадьбы работают минимум два координатора.'],
     ],
+    creative: {
+      title: 'Креативная концепция',
+      text: 'Неповторимый творческий замысел вашей свадьбы, воплощённый в цельной концепции: от визуального образа до впечатлений гостей.',
+      list: ['Индивидуальная концепция свадьбы', 'Мудборд и визуальные референсы', 'Планы рассадки и зонирование пространства', 'Дизайн и стилистика (декор, аренда мебели и посуды, флористика и т. д.)', 'Сценарий и сценография праздника'],
+      badge: 'Входит в организацию свадьбы под ключ',
+      alt: 'Пара играет в шахматы в элегантном салоне',
+    },
     extrasEyebrow: 'Дополнительные услуги агентства',
     extras: [
       ['Арт-дирекшн', 'от 1 000 €', ul(['Создание индивидуальной концепции', 'Айдентика события (визуализация логотипа и зонирование)', 'Подбор и контроль декора и флористики', 'Сценография и ивент-продакшн', 'Техническая режиссура', 'Свадебная полиграфия'])],
@@ -80,7 +101,7 @@ const t = {
   },
 } as const;
 
-const planIcons = ['euro', 'pin', 'cloche', 'people', 'clipboard', 'calendar'] as const;
+const planIcons = ['euro', 'pin', 'cloche', 'people', 'calendar', 'clipboard'] as const;
 const extraIds = ['art-direction', 'wedding-celebrant', 'wedding-host'];
 const extraImages = ['planning-art-direction', 'planning-celebrant', 'fr-ru-wedding-host-3'];
 
@@ -100,7 +121,8 @@ export const planning: PageData = {
     return [
       { t: 'intro', text: `<p>${c.intro}</p>` },
       { t: 'icons', eyebrow: c.planEyebrow, tone: 'ivory', items: c.plan.map(([title, text], i) => ({ icon: planIcons[i], title, text })) },
-      { t: 'pricing', eyebrow, title, price, tone: 'paper' },
+      { t: 'split', heading: c.creative.title, image: 'planning-creative-chess', alt: c.creative.alt, ratio: 'land', lead: c.creative.text, list: c.creative.list, badge: c.creative.badge, tone: 'paper' },
+      { t: 'pricing', eyebrow, title, price, tone: 'sand' },
       {
         t: 'pillars', eyebrow: c.extrasEyebrow, cols: 3, tone: 'ivory',
         items: c.extras.map(([label, from, text], i) => ({

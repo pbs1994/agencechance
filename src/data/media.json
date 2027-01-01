@@ -4721,5 +4721,15 @@
    1280,
    1920
   ]
+ },
+ "local:planning-creative-chess": {
+  "base": "planning-creative-chess",
+  "w": 1920,
+  "h": 1281,
+  "widths": [
+   640,
+   1280,
+   1920
+  ]
  }
 }
