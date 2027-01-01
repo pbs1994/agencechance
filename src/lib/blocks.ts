@@ -52,7 +52,7 @@ export type Block =
       t: 'why'; eyebrow?: string; title?: string; tone?: Tone; cta?: Link;
       items: { icon: 'globe' | 'chateau' | 'cloche' | 'mark'; title: string; text: string; tags?: string[]; stats?: { value: string; label: string }[]; image: string; alt?: string; position?: string }[];
     }
-  | { t: 'icons'; eyebrow?: string; title?: string; items: { icon: 'cloche' | 'fan' | 'mic' | 'clipboard' | 'pin' | 'people' | 'chat' | 'calendar'; title: string; text: string; href?: string }[]; tone?: Tone }
+  | { t: 'icons'; eyebrow?: string; title?: string; items: { icon: 'cloche' | 'fan' | 'mic' | 'clipboard' | 'pin' | 'people' | 'chat' | 'calendar' | 'euro'; title: string; text: string; href?: string }[]; tone?: Tone }
   | { t: 'faq'; eyebrow?: string; title?: string; items: { q: string; a: string }[]; tone?: Tone }
   | { t: 'prose'; eyebrow?: string; title?: string; html: string; tone?: Tone };
 

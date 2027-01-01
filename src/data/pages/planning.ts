@@ -8,15 +8,15 @@ const ul = (items: readonly string[]) => `<ul>${items.map((i) => `<li>${i}</li>`
 const t = {
   en: {
     hero: 'Full Wedding Planning',
-    intro: 'We take care of every detail, from the first idea to the final celebration.',
-    planEyebrow: 'Full wedding planning',
+    intro: 'Complete organisational and creative support for an exceptional wedding in France, thoughtfully rooted in French wedding traditions.',
+    planEyebrow: 'Wedding management',
     plan: [
-      ['Budget & Planning', 'Wedding budget development and management, planning strategy and overall project coordination.'],
-      ['Venue & Vendor Selection', 'Selection of the venue and trusted wedding professionals, proposal review, negotiations and booking.'],
-      ['Wedding Concept', 'Development of a wedding concept based on your references, reflecting your vision, priorities and budget.'],
-      ['Guest & Logistics Management', 'Guest arrangements, accommodation and transport coordination, wedding weekend planning and practical logistics.'],
-      ['Multilingual Coordination', 'Communication with vendors and guests in French, English and Russian, with multilingual support throughout the planning process.'],
-      ['Wedding Day Management', 'Detailed event timeline, vendor supervision, on-site coordination and management of every key moment of the celebration.'],
+      ['Budget', 'Wedding budget development, allocation and management.'],
+      ['Venue', 'Venue research, selection, negotiations and booking.'],
+      ['Vendors', 'Selection, booking and management of trusted wedding professionals.'],
+      ['Guests', 'Guest arrangements, accommodation and transport logistics.'],
+      ['Coordination', 'Full on-site execution with a minimum of two coordinators on the wedding day.'],
+      ['Timeline', 'Planning and structuring the wedding day / wedding weekend timeline, down to the finest detail.'],
     ],
     extrasEyebrow: 'In-house additional services',
     extras: [
@@ -32,15 +32,15 @@ const t = {
   },
   fr: {
     hero: 'Organisation de mariage clé en main',
-    intro: 'Nous prenons soin de chaque détail, de la première idée jusqu’à la célébration.',
-    planEyebrow: 'Organisation complète du mariage',
+    intro: 'Un accompagnement complet, de l’organisation à la création, pour un mariage d’exception en France, dans le respect des traditions françaises.',
+    planEyebrow: 'Gestion du mariage',
     plan: [
-      ['Budget & planification', 'Élaboration et gestion du budget, stratégie de planification et coordination globale du projet.'],
-      ['Lieu & prestataires', 'Sélection du lieu et de prestataires de confiance, analyse des devis, négociation et réservation.'],
-      ['Concept du mariage', 'Création d’un concept à partir de vos références, fidèle à votre vision, à vos priorités et à votre budget.'],
-      ['Invités & logistique', 'Accueil des invités, coordination de l’hébergement et des transports, organisation du week-end de mariage et logistique pratique.'],
-      ['Coordination multilingue', 'Échanges avec les prestataires et les invités en français, en anglais et en russe, avec un accompagnement multilingue tout au long de la préparation.'],
-      ['Gestion du jour J', 'Déroulé détaillé, supervision des prestataires, coordination sur place et pilotage de chaque moment clé de la célébration.'],
+      ['Budget', 'Élaboration, répartition et suivi du budget du mariage.'],
+      ['Lieu', 'Recherche et sélection du lieu, négociation et réservation.'],
+      ['Prestataires', 'Sélection, réservation et suivi de professionnels du mariage de confiance.'],
+      ['Invités', 'Accueil des invités, hébergement et logistique des transports.'],
+      ['Coordination', 'Une coordination complète sur place, avec au moins deux coordinateurs le jour du mariage.'],
+      ['Planning', 'Élaboration du déroulé de la journée ou du week-end de mariage, dans les moindres détails.'],
     ],
     extrasEyebrow: 'Services complémentaires de l’agence',
     extras: [
@@ -56,15 +56,15 @@ const t = {
   },
   ru: {
     hero: 'Свадьба под ключ',
-    intro: 'Мы берём на себя каждую деталь — от первой идеи до самого праздника.',
-    planEyebrow: 'Организация свадьбы под ключ',
+    intro: 'Полное организационное и творческое сопровождение исключительной свадьбы во Франции, с уважением к французским свадебным традициям.',
+    planEyebrow: 'Управление свадьбой',
     plan: [
-      ['Бюджет и планирование', 'Разработка и ведение бюджета, стратегия подготовки и общая координация проекта.'],
-      ['Выбор площадки и подрядчиков', 'Подбор площадки и проверенных свадебных специалистов, анализ предложений, переговоры и бронирование.'],
-      ['Концепция свадьбы', 'Разработка концепции на основе ваших референсов — с учётом вашего видения, приоритетов и бюджета.'],
-      ['Гости и логистика', 'Организация приёма гостей, координация проживания и трансферов, планирование свадебного уикенда и практическая логистика.'],
-      ['Многоязычная координация', 'Общение с подрядчиками и гостями на французском, английском и русском — многоязычная поддержка на всех этапах подготовки.'],
-      ['Управление днём свадьбы', 'Подробный тайминг, контроль подрядчиков, координация на месте и управление каждым ключевым моментом праздника.'],
+      ['Бюджет', 'Составление, распределение и контроль свадебного бюджета.'],
+      ['Площадка', 'Поиск и выбор площадки, переговоры и бронирование.'],
+      ['Подрядчики', 'Подбор, бронирование и координация проверенных свадебных специалистов.'],
+      ['Гости', 'Приём гостей, проживание и организация трансферов.'],
+      ['Координация', 'Полная координация на месте: в день свадьбы работают минимум два координатора.'],
+      ['Тайминг', 'Планирование свадебного дня или уикенда до мельчайших деталей.'],
     ],
     extrasEyebrow: 'Дополнительные услуги агентства',
     extras: [
@@ -80,7 +80,7 @@ const t = {
   },
 } as const;
 
-const planIcons = ['clipboard', 'pin', 'fan', 'people', 'chat', 'calendar'] as const;
+const planIcons = ['euro', 'pin', 'cloche', 'people', 'clipboard', 'calendar'] as const;
 const extraIds = ['art-direction', 'wedding-celebrant', 'wedding-host'];
 const extraImages = ['planning-art-direction', 'planning-celebrant', 'fr-ru-wedding-host-3'];
 
