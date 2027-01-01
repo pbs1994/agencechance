@@ -7,7 +7,7 @@ const ul = (items: readonly string[]) => `<ul>${items.map((i) => `<li>${i}</li>`
 
 const t = {
   en: {
-    hero: 'Wedding Services',
+    hero: 'Full Wedding Planning',
     intro: 'We take care of every detail, from the first idea to the final celebration.',
     planEyebrow: 'Full wedding planning',
     plan: [
@@ -31,7 +31,7 @@ const t = {
     budgetNote: 'Excluding attire and rings',
   },
   fr: {
-    hero: 'Nos services',
+    hero: 'Organisation de mariage clé en main',
     intro: 'Nous prenons soin de chaque détail, de la première idée jusqu’à la célébration.',
     planEyebrow: 'Organisation complète du mariage',
     plan: [
@@ -55,7 +55,7 @@ const t = {
     budgetNote: 'Hors tenues et alliances',
   },
   ru: {
-    hero: 'Свадебные услуги',
+    hero: 'Свадьба под ключ',
     intro: 'Мы берём на себя каждую деталь — от первой идеи до самого праздника.',
     planEyebrow: 'Организация свадьбы под ключ',
     plan: [
