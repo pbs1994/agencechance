@@ -186,6 +186,11 @@ export const venuesHub = {
       t: 'split', image: v.image, alt: v.name, eyebrow: v.tagline, title: v.name, text: [v.text], ratio: 'land',
       reverse: i % 2 === 1, tone: i % 2 === 0 ? 'ivory' : undefined, cta: { label: c[l].more, href: v.href },
     })),
+    {
+      t: 'cta', image: 'cta-tatiana', position: '70% 30%',
+      title: { fr: 'Trouvons votre lieu idéal', en: 'Let’s find your perfect venue', ru: 'Найдём вашу идеальную площадку' }[l],
+      button: { label: { fr: 'Réserver une consultation', en: 'Book a consultation', ru: 'Записаться на консультацию' }[l], href: '#contact' },
+    },
     ];
   },
 } as unknown as PageData;
