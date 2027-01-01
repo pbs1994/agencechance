@@ -1,6 +1,7 @@
 ---
 import { LANGS, LANG_NAME, MENU_FEATURED, MENU_LABELS, MENU_MAIN, ROUTES, UI, type MenuKey, type Lang, type T } from '../i18n';
 import Flag from './Flag.astro';
+import InstagramLinks from './InstagramLinks.astro';
 interface Props { lang: Lang; alternates: Partial<T>; overHero: boolean }
 const { lang, alternates, overHero } = Astro.props;
 const n = UI.nav[lang];
@@ -73,6 +74,7 @@ const main = MENU_MAIN.map(label);
         ))}
       </ul>
     </nav>
+    <div class="menu__ig"><InstagramLinks lang={lang} /></div>
     <nav class="menu__lang" aria-label={n.language}>
       {LANGS.map((l) => (
         <a href={alternates[l] ?? ROUTES.home[l]} hreflang={l} lang={l} aria-current={l === lang ? 'true' : undefined}><Flag lang={l} />{LANG_NAME[l]}</a>
@@ -222,6 +224,7 @@ const main = MENU_MAIN.map(label);
     transition: background-size 0.4s var(--ease);
   }
   .menu__group a:hover, .menu__group a[aria-current] { background-size: 100% 1px; }
+  .menu__ig { margin-top: 2.4rem; }
   .menu__lang { display: flex; flex-wrap: wrap; gap: 0.6rem 1.6rem; margin-top: 2.6rem; padding-top: 1.6rem; border-top: 1px solid var(--hairline); font-size: 0.85rem; }
   .menu__lang a { display: flex; align-items: center; gap: 0.5rem; color: var(--ink-60); transition: color 0.3s; }
   .menu__lang a:hover, .menu__lang a[aria-current] { color: var(--ink); }

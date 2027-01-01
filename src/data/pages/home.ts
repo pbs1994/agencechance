@@ -305,7 +305,7 @@ export const home = {
     }[l];
 
     return [
-      { t: 'intro', eyebrow: t.introEyebrow, accent: true, text: t.intro },
+      { t: 'intro', eyebrow: t.introEyebrow, accent: true, text: t.intro, cta: { label: ({ en: 'More about us', fr: 'En savoir plus sur nous', ru: 'Подробнее о нас' } as const)[l], href: r('about', l) } },
       {
         t: 'video', youtube: 'https://www.youtube.com/watch?v=PBzarYCaO1o', poster: 'video-presentation-2', tone: 'ivory',
         eyebrow: ({ en: 'Video presentation', fr: 'Présentation vidéo', ru: 'Видеопрезентация' } as const)[l],
@@ -315,7 +315,6 @@ export const home = {
         eyebrow: ({ en: 'Why choose', fr: 'Pourquoi choisir', ru: 'Почему выбирают' } as const)[l],
         title: 'Agence <em>Chance</em>',
         items: WHY[l].map((it, i) => ({ ...it, icon: WHY_ICONS[i], image: WHY_IMAGES[i] })),
-        cta: { label: ({ en: 'More about us', fr: 'En savoir plus sur nous', ru: 'Подробнее о нас' } as const)[l], href: r('about', l) },
       },
       feeBlock(l),
       {

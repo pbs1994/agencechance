@@ -1,4 +1,4 @@
-import { ROUTES, CONTACT, type Lang } from '../i18n';
+import { ROUTES, CONTACT, INSTAGRAM, type Lang } from '../i18n';
 
 const SITE = 'https://agencechance.com';
 
@@ -21,7 +21,7 @@ export const orgSchema = (lang: Lang) => ({
   areaServed: 'FR',
   knowsLanguage: ['fr', 'ru', 'en'],
   founder: { '@type': 'Person', name: 'Tatiana Chance' },
-  sameAs: [CONTACT.instagram],
+  sameAs: [INSTAGRAM.en.url, INSTAGRAM.ru.url],
 });
 
 export const breadcrumb = (items: [string, string][]) => ({

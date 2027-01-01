@@ -57,7 +57,6 @@ export const CONTACT = {
   whatsapp: 'https://wa.me/33757532491',
   telegram: 'https://t.me/agencechance',
   email: 'contact@agencechance.com',
-  instagram: 'https://instagram.com/agence.chance/',
   address: '231 rue Saint-Honoré, 75001 Paris',
 };
 
@@ -133,3 +132,9 @@ export const MENU_LABELS: Record<Lang, Record<MenuKey, string>> = {
   fr: { destination: 'Destination Wedding Weekend', francoRussian: 'Mariages franco-russes', about: 'À propos', planning: 'Services', venues: 'Lieux', portfolio: 'Portfolio', blog: 'Blog' },
   ru: { destination: 'Destination Wedding Weekend', francoRussian: 'Франко-русские свадьбы', about: 'О нас', planning: 'Услуги', venues: 'Площадки', portfolio: 'Портфолио', blog: 'Блог' },
 };
+
+/** Two Instagram accounts, shown together in the footer and in the menu. */
+export const INSTAGRAM = {
+  en: { tag: 'EN', handle: '@agencechance', url: 'https://www.instagram.com/agencechance' },
+  ru: { tag: 'RU', handle: '@agence.chance', url: 'https://www.instagram.com/agence.chance' },
+} as const;

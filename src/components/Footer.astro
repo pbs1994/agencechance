@@ -1,5 +1,6 @@
 ---
 import { MENU_FEATURED, MENU_LABELS, MENU_MAIN, ROUTES, UI, CONTACT, type Lang } from '../i18n';
+import InstagramLinks from './InstagramLinks.astro';
 interface Props { lang: Lang }
 const { lang } = Astro.props;
 const f = UI.footer[lang];
@@ -24,6 +25,7 @@ const svc = {
         <span>Agence Chance</span>
       </a>
       <p class="ftr__tagline">{f.tagline}<br /><em>{lang === 'fr' ? 'Paris · Normandie · France' : 'Paris · Normandy · France'}</em></p>
+      <div class="ftr__ig"><InstagramLinks lang={lang} /></div>
     </div>
 
     <div class="ftr__grid">
@@ -41,14 +43,6 @@ const svc = {
           <li><a href={CONTACT.phoneHref}>{CONTACT.phone}</a></li>
           <li><a href={`mailto:${CONTACT.email}`}>{CONTACT.email}</a></li>
           <li>{CONTACT.address}</li>
-        </ul>
-      </div>
-      <div>
-        <p class="ftr__h">{f.follow}</p>
-        <ul>
-          <li><a href={CONTACT.instagram} target="_blank" rel="noopener">Instagram</a></li>
-          <li><a href={CONTACT.whatsapp} target="_blank" rel="noopener">WhatsApp</a></li>
-          <li><a href={CONTACT.telegram} target="_blank" rel="noopener">Telegram</a></li>
         </ul>
       </div>
     </div>
@@ -73,7 +67,8 @@ const svc = {
   .ftr__brand span { font-family: var(--font-display); font-size: clamp(2rem, 4vw, 3rem); font-weight: 300; }
   .ftr__tagline { font-family: var(--font-display); font-size: 1.35rem; line-height: 1.4; text-align: right; margin: 0; }
   .ftr__tagline em { color: var(--plum); }
-  .ftr__grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 2.5rem; padding: 3.5rem 0; }
+  .ftr__ig { flex-basis: 100%; margin-top: 1rem; }
+  .ftr__grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2.5rem; padding: 3.5rem 0; }
   .ftr__h { font-size: 0.66rem; letter-spacing: 0.3em; text-transform: uppercase; color: var(--stone); margin-bottom: 1.3rem; }
   .ftr ul { list-style: none; display: grid; gap: 0.5rem; }
   .ftr a { transition: color 0.3s; }
