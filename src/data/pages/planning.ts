@@ -24,6 +24,7 @@ const t = {
       badge: 'Included in the full wedding planning service',
       alt: 'Couple playing chess in an elegant salon',
     },
+    feeNote: 'The fee applies only to the elements we plan and coordinate, such as the venue, catering, rentals, design and production. Personal expenses, including wedding attire and rings, are excluded.',
     inhouse: {
       title: 'In-house services',
       lead: 'Additional services available through our in-house team and trusted specialists.',
@@ -56,6 +57,7 @@ const t = {
       badge: 'Inclus dans l’organisation complète du mariage',
       alt: 'Couple jouant aux échecs dans un salon élégant',
     },
+    feeNote: 'Nos honoraires s’appliquent uniquement aux postes que nous organisons et coordonnons : lieu, traiteur, location de matériel, décoration, production, etc. Les dépenses personnelles, notamment les tenues et les alliances, ne sont pas prises en compte.',
     inhouse: {
       title: 'Nos services internes',
       lead: 'Des services complémentaires assurés par notre équipe et des spécialistes de confiance.',
@@ -88,6 +90,7 @@ const t = {
       badge: 'Входит в организацию свадьбы под ключ',
       alt: 'Пара играет в шахматы в элегантном салоне',
     },
+    feeNote: 'Гонорар рассчитывается только от того, что мы организуем и координируем: площадка, кейтеринг, аренда, декор, продакшн и т. д. Личные расходы, включая наряды и кольца, не учитываются.',
     inhouse: {
       title: 'Услуги команды',
       lead: 'Дополнительные услуги, которые выполняют наша команда и проверенные специалисты.',
@@ -123,7 +126,7 @@ export const planning: PageData = {
       { t: 'intro', text: `<p>${c.intro}</p>` },
       { t: 'icons', eyebrow: c.planEyebrow, tone: 'ivory', items: c.plan.map(([title, text], i) => ({ icon: planIcons[i], title, text })) },
       { t: 'split', heading: c.creative.title, image: 'planning-creative-chess', alt: c.creative.alt, ratio: 'land', lead: c.creative.text, list: c.creative.list, badge: c.creative.badge, tone: 'paper' },
-      { t: 'pricing', eyebrow, title, price, min, tone: 'sand' },
+      { t: 'pricing', eyebrow, title, price, min, text: [c.feeNote], tone: 'sand' },
       { t: 'tiles', heading: c.inhouse.title, lead: c.inhouse.lead, tone: 'paper', items: c.inhouse.items.map(([title, text, alt], i) => ({ title, text, alt, image: inhouseImages[i] })) },
       { t: 'stats', title: c.budgetTitle, items: c.budget.map(([value, label]) => ({ value, label })), note: c.budgetNote, tone: 'sand' },
     ];
