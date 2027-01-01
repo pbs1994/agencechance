@@ -118,12 +118,12 @@ export const planning: PageData = {
   },
   blocks: (l: Lang): Block[] => {
     const c = t[l];
-    const { eyebrow, title, price } = feeBlock(l) as Extract<Block, { t: 'pricing' }>;
+    const { eyebrow, title, price, min } = feeBlock(l) as Extract<Block, { t: 'pricing' }>;
     return [
       { t: 'intro', text: `<p>${c.intro}</p>` },
       { t: 'icons', eyebrow: c.planEyebrow, tone: 'ivory', items: c.plan.map(([title, text], i) => ({ icon: planIcons[i], title, text })) },
       { t: 'split', heading: c.creative.title, image: 'planning-creative-chess', alt: c.creative.alt, ratio: 'land', lead: c.creative.text, list: c.creative.list, badge: c.creative.badge, tone: 'paper' },
-      { t: 'pricing', eyebrow, title, price, tone: 'sand' },
+      { t: 'pricing', eyebrow, title, price, min, tone: 'sand' },
       { t: 'tiles', heading: c.inhouse.title, lead: c.inhouse.lead, tone: 'paper', items: c.inhouse.items.map(([title, text, alt], i) => ({ title, text, alt, image: inhouseImages[i] })) },
       { t: 'stats', title: c.budgetTitle, items: c.budget.map(([value, label]) => ({ value, label })), note: c.budgetNote, tone: 'sand' },
     ];

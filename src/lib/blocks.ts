@@ -35,6 +35,8 @@ export type Block =
       eyebrow?: string;
       title: string;
       price: string;
+      /** minimum fee, shown right under the price */
+      min?: string;
       note?: string;
       text?: string[];
       includes?: { title: string; items: string[] };
