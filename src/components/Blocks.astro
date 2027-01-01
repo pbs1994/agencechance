@@ -32,7 +32,7 @@ const playLabel = { fr: 'Lire la vidéo', en: 'Play video', ru: 'Смотрет�
         <section class:list={['section', tone(b.tone)]}>
           <div class="wrap wrap--text center reveal">
             <span class="ornament" aria-hidden="true"></span>
-            {b.eyebrow && <p class="eyebrow">{b.eyebrow}</p>}
+            {b.eyebrow && <p class:list={['eyebrow', { 'blk-intro__brand': b.accent }]}>{b.eyebrow}</p>}
             {b.title && <h2 class:list={['h2', 'blk-intro__title', { 'blk-intro__title--sub': b.sub }]} set:html={b.title} />}
             {b.sub && <p class="blk-intro__sub">{b.sub}</p>}
             <div class="lede blk-intro__lede" set:html={b.text} />
@@ -538,6 +538,7 @@ const playLabel = { fr: 'Lire la vidéo', en: 'Play video', ru: 'Смотрет�
   :global(.dash li) { position: relative; padding-left: 1.8rem; }
   :global(.dash em) { font-style: normal; color: var(--plum); }
   :global(.dash li)::before { content: ''; position: absolute; left: 0; top: 0.9em; width: 0.9rem; height: 1px; background: var(--plum); }
+  .eyebrow.blk-intro__brand { color: var(--plum); }
   .blk-intro__title { margin-bottom: 2rem; }
   .blk-intro__lede, .blk-quote p { text-wrap: balance; }
   .blk-intro__title--sub { margin-bottom: 0.9rem; }

@@ -130,7 +130,7 @@ export const home = {
     const t = {
       fr: {
         introEyebrow: 'Agence Chance',
-        intro: 'Agence de wedding planning pour les couples internationaux qui célèbrent leur mariage en France. Nous créons des mariages et des week-ends de destination wedding dans des châteaux d’exception et des lieux prestigieux, à Paris, en Normandie et au-delà, en anglais, en français et en russe.',
+        intro: 'Agence privée de wedding planning et de conciergerie pour les couples internationaux qui célèbrent leur mariage en France. Nous créons des mariages et des week-ends de destination wedding dans des châteaux d’exception et des lieux prestigieux, à Paris, en Normandie et au-delà, en anglais, en français et en russe.',
         founderEyebrow: 'La fondatrice',
         founderTitle: 'Tatiana <em>Chance</em>',
         founder: [
@@ -188,7 +188,7 @@ export const home = {
       },
       en: {
         introEyebrow: 'Agence Chance',
-        intro: 'A wedding planning agency for international couples celebrating in France. We create weddings and destination wedding weekends in exceptional châteaux and prestigious venues across Paris, Normandy and beyond, in English, French and Russian.',
+        intro: 'A private concierge wedding planning agency for international couples celebrating in France. We create weddings and destination wedding weekends in exceptional châteaux and prestigious venues across Paris, Normandy and beyond, in English, French and Russian.',
         founderEyebrow: 'The founder',
         founderTitle: 'Tatiana <em>Chance</em>',
         founder: [
@@ -246,7 +246,7 @@ export const home = {
       },
       ru: {
         introEyebrow: 'Agence Chance',
-        intro: 'Свадебное агентство для международных пар, которые празднуют свадьбу во Франции. Мы организуем свадьбы и свадебные выходные в формате destination wedding в великолепных замках и на престижных площадках Парижа, Нормандии и других регионов — на английском, французском и русском языках.',
+        intro: 'Частное свадебное агентство с консьерж-сервисом для международных пар, которые празднуют свадьбу во Франции. Мы организуем свадьбы и свадебные выходные в формате destination wedding в великолепных замках и на престижных площадках Парижа, Нормандии и других регионов — на английском, французском и русском языках.',
         founderEyebrow: 'Основательница',
         founderTitle: 'Татьяна <em>Шанс</em>',
         founder: [
@@ -305,7 +305,7 @@ export const home = {
     }[l];
 
     return [
-      { t: 'intro', eyebrow: t.introEyebrow, text: t.intro },
+      { t: 'intro', eyebrow: t.introEyebrow, accent: true, text: t.intro },
       {
         t: 'video', youtube: 'https://www.youtube.com/watch?v=PBzarYCaO1o', poster: 'video-presentation-2', tone: 'ivory',
         eyebrow: ({ en: 'Video presentation', fr: 'Présentation vidéo', ru: 'Видеопрезентация' } as const)[l],
