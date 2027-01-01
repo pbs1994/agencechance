@@ -22,7 +22,7 @@ In accordance with Article 6 of French Law No. 2004-575 of 21 June 2004 on confi
 Owner: AGENCE CHANCE, 231 rue Saint Honoré, 75001 Paris  
 Publisher: AGENCE CHANCE, agence.chance.france@gmail.com  
 The publisher is a natural person.  
-Web designer: Denis Tulumbasov – tulumbasov.denis00@mail.ru  
+Web designer: Celox Digital – [celoxdigital.com](https://celoxdigital.com/)  
 Data protection officer: AGENCE CHANCE – agence.chance.france@gmail.com
 
 ## 2\. Terms of use of the site and its services

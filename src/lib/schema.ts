@@ -1,4 +1,4 @@
-import { ROUTES, CONTACT, INSTAGRAM, type Lang } from '../i18n';
+import { ROUTES, CONTACT, INSTAGRAM, MENU_LABELS, type Lang, type RouteKey } from '../i18n';
 
 const SITE = 'https://agencechance.com';
 
@@ -29,3 +29,9 @@ export const breadcrumb = (items: [string, string][]) => ({
   '@type': 'BreadcrumbList',
   itemListElement: items.map(([name, url], i) => ({ '@type': 'ListItem', position: i + 1, name, item: SITE + url })),
 });
+
+/** Hub page between the home page and a wedding or a château, taken from the URL tree. */
+export const parentCrumb = (key: RouteKey, lang: Lang): [string, string][] =>
+  (['portfolio', 'venues'] as const)
+    .filter((hub) => hub !== key && ROUTES[key][lang].startsWith(ROUTES[hub][lang]))
+    .map((hub) => [MENU_LABELS[lang][hub], ROUTES[hub][lang]]);

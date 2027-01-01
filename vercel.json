@@ -791,6 +791,2396 @@
       "source": "/ru/wedding-anniversary/",
       "destination": "/ru/blog/info/godovschiny-svadeb/",
       "permanent": true
+    },
+    {
+      "source": "/fr/maria-et-andre/",
+      "destination": "/fr/portfolio/maria-et-andre/",
+      "permanent": true
+    },
+    {
+      "source": "/en/maria-and-andre/",
+      "destination": "/en/portfolio/maria-and-andre/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/maria-and-andre/",
+      "destination": "/ru/portfolio/maria-and-andre/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/jasmine-ramil/",
+      "destination": "/fr/portfolio/jasmine-et-ramil/",
+      "permanent": true
+    },
+    {
+      "source": "/en/jasmine-ramil/",
+      "destination": "/en/portfolio/jasmine-and-ramil/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/jasmine-ramil/",
+      "destination": "/ru/portfolio/jasmine-and-ramil/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/veronica-mohamed/",
+      "destination": "/fr/portfolio/veronika-et-mohammed/",
+      "permanent": true
+    },
+    {
+      "source": "/en/veronica-mohamed/",
+      "destination": "/en/portfolio/veronika-and-mohammed/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/veronica-mohamed/",
+      "destination": "/ru/portfolio/veronika-and-mohammed/",
+      "permanent": true
+    },
+    {
+      "source": "/about-us/",
+      "destination": "/ru/about-us/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/about-us/",
+      "destination": "/fr/a-propos-de-nous/",
+      "permanent": true
+    },
+    {
+      "source": "/en/a-propos-de-nous/",
+      "destination": "/en/about-us/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/a-propos-de-nous/",
+      "destination": "/ru/about-us/",
+      "permanent": true
+    },
+    {
+      "source": "/en/organisation-complete-dun-mariage/",
+      "destination": "/en/full-wedding-planning/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/organisation-complete-dun-mariage/",
+      "destination": "/ru/full-wedding-planning/",
+      "permanent": true
+    },
+    {
+      "source": "/en/animateur-de-mariage/",
+      "destination": "/en/wedding-host/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/animateur-de-mariage/",
+      "destination": "/ru/wedding-host/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/wedding-venues-france/",
+      "destination": "/fr/lieux-de-mariage-en-france/",
+      "permanent": true
+    },
+    {
+      "source": "/en/lieux-de-mariage-en-france/",
+      "destination": "/en/wedding-venues-france/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/lieux-de-mariage-en-france/",
+      "destination": "/ru/wedding-venues-france/",
+      "permanent": true
+    },
+    {
+      "source": "/wedding-venues-france/chateau-de-bonnemare/",
+      "destination": "/ru/wedding-venues-france/chateau-de-bonnemare/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/wedding-venues-france/chateau-de-bonnemare/",
+      "destination": "/fr/lieux-de-mariage-en-france/chateau-de-bonnemare/",
+      "permanent": true
+    },
+    {
+      "source": "/en/lieux-de-mariage-en-france/chateau-de-bonnemare/",
+      "destination": "/en/wedding-venues-france/chateau-de-bonnemare/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/lieux-de-mariage-en-france/chateau-de-bonnemare/",
+      "destination": "/ru/wedding-venues-france/chateau-de-bonnemare/",
+      "permanent": true
+    },
+    {
+      "source": "/wedding-venues-france/chateau-bouffemont/",
+      "destination": "/ru/wedding-venues-france/chateau-bouffemont/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/wedding-venues-france/chateau-bouffemont/",
+      "destination": "/fr/lieux-de-mariage-en-france/chateau-de-bouffemont/",
+      "permanent": true
+    },
+    {
+      "source": "/en/lieux-de-mariage-en-france/chateau-de-bouffemont/",
+      "destination": "/en/wedding-venues-france/chateau-bouffemont/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/lieux-de-mariage-en-france/chateau-de-bouffemont/",
+      "destination": "/ru/wedding-venues-france/chateau-bouffemont/",
+      "permanent": true
+    },
+    {
+      "source": "/wedding-venues-france/chateau-d-aveny/",
+      "destination": "/ru/wedding-venues-france/chateau-d-aveny/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/wedding-venues-france/chateau-d-aveny/",
+      "destination": "/fr/lieux-de-mariage-en-france/chateau-d-aveny/",
+      "permanent": true
+    },
+    {
+      "source": "/en/lieux-de-mariage-en-france/chateau-d-aveny/",
+      "destination": "/en/wedding-venues-france/chateau-d-aveny/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/lieux-de-mariage-en-france/chateau-d-aveny/",
+      "destination": "/ru/wedding-venues-france/chateau-d-aveny/",
+      "permanent": true
+    },
+    {
+      "source": "/destination-wedding-france/",
+      "destination": "/ru/destination-wedding-france/",
+      "permanent": true
+    },
+    {
+      "source": "/franco-russian-wedding/",
+      "destination": "/ru/franco-russian-wedding/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/franco-russian-wedding/",
+      "destination": "/fr/mariage-franco-russe/",
+      "permanent": true
+    },
+    {
+      "source": "/en/mariage-franco-russe/",
+      "destination": "/en/franco-russian-wedding/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/mariage-franco-russe/",
+      "destination": "/ru/franco-russian-wedding/",
+      "permanent": true
+    },
+    {
+      "source": "/portfolio/galina-and-leo/",
+      "destination": "/ru/portfolio/galina-and-leo/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/portfolio/galina-and-leo/",
+      "destination": "/fr/portfolio/galina-et-leo/",
+      "permanent": true
+    },
+    {
+      "source": "/en/portfolio/galina-et-leo/",
+      "destination": "/en/portfolio/galina-and-leo/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/portfolio/galina-et-leo/",
+      "destination": "/ru/portfolio/galina-and-leo/",
+      "permanent": true
+    },
+    {
+      "source": "/portfolio/boryslava-and-benjamin/",
+      "destination": "/ru/portfolio/boryslava-and-benjamin/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/portfolio/boryslava-and-benjamin/",
+      "destination": "/fr/portfolio/boryslava-et-benjamin/",
+      "permanent": true
+    },
+    {
+      "source": "/en/portfolio/boryslava-et-benjamin/",
+      "destination": "/en/portfolio/boryslava-and-benjamin/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/portfolio/boryslava-et-benjamin/",
+      "destination": "/ru/portfolio/boryslava-and-benjamin/",
+      "permanent": true
+    },
+    {
+      "source": "/portfolio/alla-and-kirill/",
+      "destination": "/ru/portfolio/alla-and-kirill/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/portfolio/alla-and-kirill/",
+      "destination": "/fr/portfolio/alla-et-kirill/",
+      "permanent": true
+    },
+    {
+      "source": "/en/portfolio/alla-et-kirill/",
+      "destination": "/en/portfolio/alla-and-kirill/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/portfolio/alla-et-kirill/",
+      "destination": "/ru/portfolio/alla-and-kirill/",
+      "permanent": true
+    },
+    {
+      "source": "/portfolio/clara-and-kevin/",
+      "destination": "/ru/portfolio/clara-and-kevin/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/portfolio/clara-and-kevin/",
+      "destination": "/fr/portfolio/clara-et-kevin/",
+      "permanent": true
+    },
+    {
+      "source": "/en/portfolio/clara-et-kevin/",
+      "destination": "/en/portfolio/clara-and-kevin/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/portfolio/clara-et-kevin/",
+      "destination": "/ru/portfolio/clara-and-kevin/",
+      "permanent": true
+    },
+    {
+      "source": "/portfolio/valeriia-and-david/",
+      "destination": "/ru/portfolio/valeriia-and-david/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/portfolio/valeriia-and-david/",
+      "destination": "/fr/portfolio/valeriia-et-david/",
+      "permanent": true
+    },
+    {
+      "source": "/en/portfolio/valeriia-et-david/",
+      "destination": "/en/portfolio/valeriia-and-david/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/portfolio/valeriia-et-david/",
+      "destination": "/ru/portfolio/valeriia-and-david/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/portfolio/ekaterina-and-christoph/",
+      "destination": "/fr/portfolio/ekaterina-et-christoph/",
+      "permanent": true
+    },
+    {
+      "source": "/en/portfolio/ekaterina-et-christoph/",
+      "destination": "/en/portfolio/ekaterina-and-christoph/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/portfolio/ekaterina-et-christoph/",
+      "destination": "/ru/portfolio/ekaterina-and-christoph/",
+      "permanent": true
+    },
+    {
+      "source": "/portfolio/maria-and-andre/",
+      "destination": "/ru/portfolio/maria-and-andre/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/portfolio/maria-and-andre/",
+      "destination": "/fr/portfolio/maria-et-andre/",
+      "permanent": true
+    },
+    {
+      "source": "/en/portfolio/maria-et-andre/",
+      "destination": "/en/portfolio/maria-and-andre/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/portfolio/maria-et-andre/",
+      "destination": "/ru/portfolio/maria-and-andre/",
+      "permanent": true
+    },
+    {
+      "source": "/portfolio/jasmine-and-ramil/",
+      "destination": "/ru/portfolio/jasmine-and-ramil/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/portfolio/jasmine-and-ramil/",
+      "destination": "/fr/portfolio/jasmine-et-ramil/",
+      "permanent": true
+    },
+    {
+      "source": "/en/portfolio/jasmine-et-ramil/",
+      "destination": "/en/portfolio/jasmine-and-ramil/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/portfolio/jasmine-et-ramil/",
+      "destination": "/ru/portfolio/jasmine-and-ramil/",
+      "permanent": true
+    },
+    {
+      "source": "/portfolio/veronika-and-mohammed/",
+      "destination": "/ru/portfolio/veronika-and-mohammed/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/portfolio/veronika-and-mohammed/",
+      "destination": "/fr/portfolio/veronika-et-mohammed/",
+      "permanent": true
+    },
+    {
+      "source": "/en/portfolio/veronika-et-mohammed/",
+      "destination": "/en/portfolio/veronika-and-mohammed/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/portfolio/veronika-et-mohammed/",
+      "destination": "/ru/portfolio/veronika-and-mohammed/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/",
+      "destination": "/ru/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/legal-notice/",
+      "destination": "/fr/mentions-legales/",
+      "permanent": true
+    },
+    {
+      "source": "/en/mentions-legales/",
+      "destination": "/en/legal-notice/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/legal-notice/",
+      "destination": "/ru/mentions-legales/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/gdpr/",
+      "destination": "/fr/rgpd/",
+      "permanent": true
+    },
+    {
+      "source": "/en/rgpd/",
+      "destination": "/en/gdpr/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/gdpr/",
+      "destination": "/ru/rgpd/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/info/chto-podarit-na-svadbu/",
+      "destination": "/ru/blog/info/chto-podarit-na-svadbu/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/blog/info/what-to-give-for-a-wedding/",
+      "destination": "/ru/blog/info/chto-podarit-na-svadbu/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/blog/information/chto-podarit-na-svadbu/",
+      "destination": "/ru/blog/info/chto-podarit-na-svadbu/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/blog/info/que-offrir-pour-un-mariage/",
+      "destination": "/ru/blog/info/chto-podarit-na-svadbu/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/blog/information/que-offrir-pour-un-mariage/",
+      "destination": "/ru/blog/info/chto-podarit-na-svadbu/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/blog/information/what-to-give-for-a-wedding/",
+      "destination": "/ru/blog/info/chto-podarit-na-svadbu/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/blog/info/what-to-give-for-a-wedding/",
+      "destination": "/fr/blog/info/que-offrir-pour-un-mariage/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/blog/information/chto-podarit-na-svadbu/",
+      "destination": "/fr/blog/info/que-offrir-pour-un-mariage/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/blog/info/chto-podarit-na-svadbu/",
+      "destination": "/fr/blog/info/que-offrir-pour-un-mariage/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/blog/information/que-offrir-pour-un-mariage/",
+      "destination": "/fr/blog/info/que-offrir-pour-un-mariage/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/blog/information/what-to-give-for-a-wedding/",
+      "destination": "/fr/blog/info/que-offrir-pour-un-mariage/",
+      "permanent": true
+    },
+    {
+      "source": "/en/blog/info/what-to-give-for-a-wedding/",
+      "destination": "/en/blog/information/what-to-give-for-a-wedding/",
+      "permanent": true
+    },
+    {
+      "source": "/en/blog/information/chto-podarit-na-svadbu/",
+      "destination": "/en/blog/information/what-to-give-for-a-wedding/",
+      "permanent": true
+    },
+    {
+      "source": "/en/blog/info/chto-podarit-na-svadbu/",
+      "destination": "/en/blog/information/what-to-give-for-a-wedding/",
+      "permanent": true
+    },
+    {
+      "source": "/en/blog/info/que-offrir-pour-un-mariage/",
+      "destination": "/en/blog/information/what-to-give-for-a-wedding/",
+      "permanent": true
+    },
+    {
+      "source": "/en/blog/information/que-offrir-pour-un-mariage/",
+      "destination": "/en/blog/information/what-to-give-for-a-wedding/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/blog/information/animateur-de-mariage-franco-russe/",
+      "destination": "/ru/blog/info/vedushchij-na-svadbu/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/blog/information/vedushchij-na-svadbu/",
+      "destination": "/ru/blog/info/vedushchij-na-svadbu/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/blog/info/wedding-host-guide/",
+      "destination": "/ru/blog/info/vedushchij-na-svadbu/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/blog/information/wedding-host-guide/",
+      "destination": "/ru/blog/info/vedushchij-na-svadbu/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/blog/info/animateur-de-mariage-franco-russe/",
+      "destination": "/ru/blog/info/vedushchij-na-svadbu/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/blog/information/animateur-de-mariage-franco-russe/",
+      "destination": "/fr/blog/info/animateur-de-mariage-franco-russe/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/blog/information/vedushchij-na-svadbu/",
+      "destination": "/fr/blog/info/animateur-de-mariage-franco-russe/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/blog/info/wedding-host-guide/",
+      "destination": "/fr/blog/info/animateur-de-mariage-franco-russe/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/blog/information/wedding-host-guide/",
+      "destination": "/fr/blog/info/animateur-de-mariage-franco-russe/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/blog/info/vedushchij-na-svadbu/",
+      "destination": "/fr/blog/info/animateur-de-mariage-franco-russe/",
+      "permanent": true
+    },
+    {
+      "source": "/en/blog/information/animateur-de-mariage-franco-russe/",
+      "destination": "/en/blog/information/wedding-host-guide/",
+      "permanent": true
+    },
+    {
+      "source": "/en/blog/information/vedushchij-na-svadbu/",
+      "destination": "/en/blog/information/wedding-host-guide/",
+      "permanent": true
+    },
+    {
+      "source": "/en/blog/info/wedding-host-guide/",
+      "destination": "/en/blog/information/wedding-host-guide/",
+      "permanent": true
+    },
+    {
+      "source": "/en/blog/info/vedushchij-na-svadbu/",
+      "destination": "/en/blog/information/wedding-host-guide/",
+      "permanent": true
+    },
+    {
+      "source": "/en/blog/info/animateur-de-mariage-franco-russe/",
+      "destination": "/en/blog/information/wedding-host-guide/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/info/mariage-avec-une-femme-russe/",
+      "destination": "/ru/blog/info/mariage-avec-une-femme-russe/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/blog/information/marriage-to-a-russian-woman/",
+      "destination": "/ru/blog/info/mariage-avec-une-femme-russe/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/blog/information/mariage-avec-une-femme-russe/",
+      "destination": "/ru/blog/info/mariage-avec-une-femme-russe/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/blog/info/marriage-to-a-russian-woman/",
+      "destination": "/ru/blog/info/mariage-avec-une-femme-russe/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/blog/information/marriage-to-a-russian-woman/",
+      "destination": "/fr/blog/info/mariage-avec-une-femme-russe/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/blog/information/mariage-avec-une-femme-russe/",
+      "destination": "/fr/blog/info/mariage-avec-une-femme-russe/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/blog/info/marriage-to-a-russian-woman/",
+      "destination": "/fr/blog/info/mariage-avec-une-femme-russe/",
+      "permanent": true
+    },
+    {
+      "source": "/en/blog/info/mariage-avec-une-femme-russe/",
+      "destination": "/en/blog/information/marriage-to-a-russian-woman/",
+      "permanent": true
+    },
+    {
+      "source": "/en/blog/information/mariage-avec-une-femme-russe/",
+      "destination": "/en/blog/information/marriage-to-a-russian-woman/",
+      "permanent": true
+    },
+    {
+      "source": "/en/blog/info/marriage-to-a-russian-woman/",
+      "destination": "/en/blog/information/marriage-to-a-russian-woman/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/blog/information/coiffures-de-mariage/",
+      "destination": "/ru/blog/info/svadebnye-pricheski/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/blog/info/coiffures-de-mariage/",
+      "destination": "/ru/blog/info/svadebnye-pricheski/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/blog/information/svadebnye-pricheski/",
+      "destination": "/ru/blog/info/svadebnye-pricheski/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/blog/info/wedding-hairstyles/",
+      "destination": "/ru/blog/info/svadebnye-pricheski/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/blog/information/wedding-hairstyles/",
+      "destination": "/ru/blog/info/svadebnye-pricheski/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/blog/information/coiffures-de-mariage/",
+      "destination": "/fr/blog/info/coiffures-de-mariage/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/blog/information/svadebnye-pricheski/",
+      "destination": "/fr/blog/info/coiffures-de-mariage/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/blog/info/wedding-hairstyles/",
+      "destination": "/fr/blog/info/coiffures-de-mariage/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/blog/information/wedding-hairstyles/",
+      "destination": "/fr/blog/info/coiffures-de-mariage/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/blog/info/svadebnye-pricheski/",
+      "destination": "/fr/blog/info/coiffures-de-mariage/",
+      "permanent": true
+    },
+    {
+      "source": "/en/blog/information/coiffures-de-mariage/",
+      "destination": "/en/blog/information/wedding-hairstyles/",
+      "permanent": true
+    },
+    {
+      "source": "/en/blog/info/coiffures-de-mariage/",
+      "destination": "/en/blog/information/wedding-hairstyles/",
+      "permanent": true
+    },
+    {
+      "source": "/en/blog/information/svadebnye-pricheski/",
+      "destination": "/en/blog/information/wedding-hairstyles/",
+      "permanent": true
+    },
+    {
+      "source": "/en/blog/info/wedding-hairstyles/",
+      "destination": "/en/blog/information/wedding-hairstyles/",
+      "permanent": true
+    },
+    {
+      "source": "/en/blog/info/svadebnye-pricheski/",
+      "destination": "/en/blog/information/wedding-hairstyles/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/blog/info/wedding-photographer/",
+      "destination": "/ru/blog/info/svadebnyj-fotograf/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/blog/information/svadebnyj-fotograf/",
+      "destination": "/ru/blog/info/svadebnyj-fotograf/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/blog/information/wedding-photographer/",
+      "destination": "/ru/blog/info/svadebnyj-fotograf/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/blog/info/photographe-de-mariage/",
+      "destination": "/ru/blog/info/svadebnyj-fotograf/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/blog/information/photographe-de-mariage/",
+      "destination": "/ru/blog/info/svadebnyj-fotograf/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/blog/info/wedding-photographer/",
+      "destination": "/fr/blog/info/photographe-de-mariage/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/blog/information/svadebnyj-fotograf/",
+      "destination": "/fr/blog/info/photographe-de-mariage/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/blog/information/wedding-photographer/",
+      "destination": "/fr/blog/info/photographe-de-mariage/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/blog/info/svadebnyj-fotograf/",
+      "destination": "/fr/blog/info/photographe-de-mariage/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/blog/information/photographe-de-mariage/",
+      "destination": "/fr/blog/info/photographe-de-mariage/",
+      "permanent": true
+    },
+    {
+      "source": "/en/blog/info/wedding-photographer/",
+      "destination": "/en/blog/information/wedding-photographer/",
+      "permanent": true
+    },
+    {
+      "source": "/en/blog/information/svadebnyj-fotograf/",
+      "destination": "/en/blog/information/wedding-photographer/",
+      "permanent": true
+    },
+    {
+      "source": "/en/blog/info/svadebnyj-fotograf/",
+      "destination": "/en/blog/information/wedding-photographer/",
+      "permanent": true
+    },
+    {
+      "source": "/en/blog/info/photographe-de-mariage/",
+      "destination": "/en/blog/information/wedding-photographer/",
+      "permanent": true
+    },
+    {
+      "source": "/en/blog/information/photographe-de-mariage/",
+      "destination": "/en/blog/information/wedding-photographer/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/info/wedding-abroad/",
+      "destination": "/ru/blog/info/wedding-abroad/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/blog/information/wedding-abroad/",
+      "destination": "/ru/blog/info/wedding-abroad/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/blog/information/mariage-a-letranger/",
+      "destination": "/ru/blog/info/wedding-abroad/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/blog/info/mariage-a-letranger/",
+      "destination": "/ru/blog/info/wedding-abroad/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/blog/info/wedding-abroad/",
+      "destination": "/fr/blog/info/mariage-a-letranger/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/blog/information/wedding-abroad/",
+      "destination": "/fr/blog/info/mariage-a-letranger/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/blog/information/mariage-a-letranger/",
+      "destination": "/fr/blog/info/mariage-a-letranger/",
+      "permanent": true
+    },
+    {
+      "source": "/en/blog/info/wedding-abroad/",
+      "destination": "/en/blog/information/wedding-abroad/",
+      "permanent": true
+    },
+    {
+      "source": "/en/blog/information/mariage-a-letranger/",
+      "destination": "/en/blog/information/wedding-abroad/",
+      "permanent": true
+    },
+    {
+      "source": "/en/blog/info/mariage-a-letranger/",
+      "destination": "/en/blog/information/wedding-abroad/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/blog/info/wedding-budget-in-france/",
+      "destination": "/ru/blog/info/byudzhet-svadby-vo-francii/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/blog/information/budget-dun-mariage-en-france/",
+      "destination": "/ru/blog/info/byudzhet-svadby-vo-francii/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/blog/information/byudzhet-svadby-vo-francii/",
+      "destination": "/ru/blog/info/byudzhet-svadby-vo-francii/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/blog/info/budget-dun-mariage-en-france/",
+      "destination": "/ru/blog/info/byudzhet-svadby-vo-francii/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/blog/information/wedding-budget-in-france/",
+      "destination": "/ru/blog/info/byudzhet-svadby-vo-francii/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/blog/info/wedding-budget-in-france/",
+      "destination": "/fr/blog/info/budget-dun-mariage-en-france/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/blog/info/byudzhet-svadby-vo-francii/",
+      "destination": "/fr/blog/info/budget-dun-mariage-en-france/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/blog/information/budget-dun-mariage-en-france/",
+      "destination": "/fr/blog/info/budget-dun-mariage-en-france/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/blog/information/byudzhet-svadby-vo-francii/",
+      "destination": "/fr/blog/info/budget-dun-mariage-en-france/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/blog/information/wedding-budget-in-france/",
+      "destination": "/fr/blog/info/budget-dun-mariage-en-france/",
+      "permanent": true
+    },
+    {
+      "source": "/en/blog/info/wedding-budget-in-france/",
+      "destination": "/en/blog/information/wedding-budget-in-france/",
+      "permanent": true
+    },
+    {
+      "source": "/en/blog/info/byudzhet-svadby-vo-francii/",
+      "destination": "/en/blog/information/wedding-budget-in-france/",
+      "permanent": true
+    },
+    {
+      "source": "/en/blog/information/budget-dun-mariage-en-france/",
+      "destination": "/en/blog/information/wedding-budget-in-france/",
+      "permanent": true
+    },
+    {
+      "source": "/en/blog/information/byudzhet-svadby-vo-francii/",
+      "destination": "/en/blog/information/wedding-budget-in-france/",
+      "permanent": true
+    },
+    {
+      "source": "/en/blog/info/budget-dun-mariage-en-france/",
+      "destination": "/en/blog/information/wedding-budget-in-france/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/blog/info/un-mariage-en-normandie/",
+      "destination": "/ru/blog/info/svadba-v-normandii/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/blog/info/wedding-in-normandy/",
+      "destination": "/ru/blog/info/svadba-v-normandii/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/blog/information/un-mariage-en-normandie/",
+      "destination": "/ru/blog/info/svadba-v-normandii/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/blog/information/wedding-in-normandy/",
+      "destination": "/ru/blog/info/svadba-v-normandii/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/blog/information/svadba-v-normandii/",
+      "destination": "/ru/blog/info/svadba-v-normandii/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/blog/info/wedding-in-normandy/",
+      "destination": "/fr/blog/info/un-mariage-en-normandie/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/blog/information/un-mariage-en-normandie/",
+      "destination": "/fr/blog/info/un-mariage-en-normandie/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/blog/information/wedding-in-normandy/",
+      "destination": "/fr/blog/info/un-mariage-en-normandie/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/blog/information/svadba-v-normandii/",
+      "destination": "/fr/blog/info/un-mariage-en-normandie/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/blog/info/svadba-v-normandii/",
+      "destination": "/fr/blog/info/un-mariage-en-normandie/",
+      "permanent": true
+    },
+    {
+      "source": "/en/blog/info/un-mariage-en-normandie/",
+      "destination": "/en/blog/information/wedding-in-normandy/",
+      "permanent": true
+    },
+    {
+      "source": "/en/blog/info/wedding-in-normandy/",
+      "destination": "/en/blog/information/wedding-in-normandy/",
+      "permanent": true
+    },
+    {
+      "source": "/en/blog/information/un-mariage-en-normandie/",
+      "destination": "/en/blog/information/wedding-in-normandy/",
+      "permanent": true
+    },
+    {
+      "source": "/en/blog/information/svadba-v-normandii/",
+      "destination": "/en/blog/information/wedding-in-normandy/",
+      "permanent": true
+    },
+    {
+      "source": "/en/blog/info/svadba-v-normandii/",
+      "destination": "/en/blog/information/wedding-in-normandy/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/info/wedding-cake-france/",
+      "destination": "/ru/blog/info/wedding-cake-france/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/blog/information/gateau-de-mariage-france/",
+      "destination": "/ru/blog/info/wedding-cake-france/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/blog/info/gateau-de-mariage-france/",
+      "destination": "/ru/blog/info/wedding-cake-france/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/blog/information/wedding-cake-france/",
+      "destination": "/ru/blog/info/wedding-cake-france/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/blog/information/gateau-de-mariage-france/",
+      "destination": "/fr/blog/info/gateau-de-mariage-france/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/blog/information/wedding-cake-france/",
+      "destination": "/fr/blog/info/gateau-de-mariage-france/",
+      "permanent": true
+    },
+    {
+      "source": "/en/blog/information/gateau-de-mariage-france/",
+      "destination": "/en/blog/information/wedding-cake-france/",
+      "permanent": true
+    },
+    {
+      "source": "/en/blog/info/gateau-de-mariage-france/",
+      "destination": "/en/blog/information/wedding-cake-france/",
+      "permanent": true
+    },
+    {
+      "source": "/en/blog/info/wedding-cake-france/",
+      "destination": "/en/blog/information/wedding-cake-france/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/blog/information/why-is-a-wedding-planner-needed/",
+      "destination": "/ru/blog/info/zachem-nuzhen-organizator-svadby/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/blog/information/zachem-nuzhen-organizator-svadby/",
+      "destination": "/ru/blog/info/zachem-nuzhen-organizator-svadby/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/blog/information/pourquoi-faire-appel-a-un-organisateur-de-mariage/",
+      "destination": "/ru/blog/info/zachem-nuzhen-organizator-svadby/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/blog/info/pourquoi-faire-appel-a-un-organisateur-de-mariage/",
+      "destination": "/ru/blog/info/zachem-nuzhen-organizator-svadby/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/blog/info/why-is-a-wedding-planner-needed/",
+      "destination": "/ru/blog/info/zachem-nuzhen-organizator-svadby/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/blog/information/why-is-a-wedding-planner-needed/",
+      "destination": "/fr/blog/info/pourquoi-faire-appel-a-un-organisateur-de-mariage/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/blog/information/zachem-nuzhen-organizator-svadby/",
+      "destination": "/fr/blog/info/pourquoi-faire-appel-a-un-organisateur-de-mariage/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/blog/information/pourquoi-faire-appel-a-un-organisateur-de-mariage/",
+      "destination": "/fr/blog/info/pourquoi-faire-appel-a-un-organisateur-de-mariage/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/blog/info/why-is-a-wedding-planner-needed/",
+      "destination": "/fr/blog/info/pourquoi-faire-appel-a-un-organisateur-de-mariage/",
+      "permanent": true
+    },
+    {
+      "source": "/en/blog/information/zachem-nuzhen-organizator-svadby/",
+      "destination": "/en/blog/information/why-is-a-wedding-planner-needed/",
+      "permanent": true
+    },
+    {
+      "source": "/en/blog/information/pourquoi-faire-appel-a-un-organisateur-de-mariage/",
+      "destination": "/en/blog/information/why-is-a-wedding-planner-needed/",
+      "permanent": true
+    },
+    {
+      "source": "/en/blog/info/pourquoi-faire-appel-a-un-organisateur-de-mariage/",
+      "destination": "/en/blog/information/why-is-a-wedding-planner-needed/",
+      "permanent": true
+    },
+    {
+      "source": "/en/blog/info/why-is-a-wedding-planner-needed/",
+      "destination": "/en/blog/information/why-is-a-wedding-planner-needed/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/blog/info/wedding-anniversaries/",
+      "destination": "/ru/blog/info/godovschiny-svadeb/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/blog/info/anniversaires-de-mariage/",
+      "destination": "/ru/blog/info/godovschiny-svadeb/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/blog/information/godovschiny-svadeb/",
+      "destination": "/ru/blog/info/godovschiny-svadeb/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/blog/information/anniversaires-de-mariage/",
+      "destination": "/ru/blog/info/godovschiny-svadeb/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/blog/information/wedding-anniversaries/",
+      "destination": "/ru/blog/info/godovschiny-svadeb/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/blog/info/wedding-anniversaries/",
+      "destination": "/fr/blog/info/anniversaires-de-mariage/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/blog/information/godovschiny-svadeb/",
+      "destination": "/fr/blog/info/anniversaires-de-mariage/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/blog/information/anniversaires-de-mariage/",
+      "destination": "/fr/blog/info/anniversaires-de-mariage/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/blog/information/wedding-anniversaries/",
+      "destination": "/fr/blog/info/anniversaires-de-mariage/",
+      "permanent": true
+    },
+    {
+      "source": "/en/blog/info/wedding-anniversaries/",
+      "destination": "/en/blog/information/wedding-anniversaries/",
+      "permanent": true
+    },
+    {
+      "source": "/en/blog/info/anniversaires-de-mariage/",
+      "destination": "/en/blog/information/wedding-anniversaries/",
+      "permanent": true
+    },
+    {
+      "source": "/en/blog/information/godovschiny-svadeb/",
+      "destination": "/en/blog/information/wedding-anniversaries/",
+      "permanent": true
+    },
+    {
+      "source": "/en/blog/information/anniversaires-de-mariage/",
+      "destination": "/en/blog/information/wedding-anniversaries/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/blog/information/best-man/",
+      "destination": "/ru/blog/info/svidetel-na-svadbe/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/blog/information/svidetel-na-svadbe/",
+      "destination": "/ru/blog/info/svidetel-na-svadbe/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/blog/information/temoin-de-mariage/",
+      "destination": "/ru/blog/info/svidetel-na-svadbe/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/blog/info/best-man/",
+      "destination": "/ru/blog/info/svidetel-na-svadbe/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/blog/info/temoin-de-mariage/",
+      "destination": "/ru/blog/info/svidetel-na-svadbe/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/blog/information/best-man/",
+      "destination": "/fr/blog/info/temoin-de-mariage/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/blog/information/svidetel-na-svadbe/",
+      "destination": "/fr/blog/info/temoin-de-mariage/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/blog/information/temoin-de-mariage/",
+      "destination": "/fr/blog/info/temoin-de-mariage/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/blog/info/svidetel-na-svadbe/",
+      "destination": "/fr/blog/info/temoin-de-mariage/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/blog/info/best-man/",
+      "destination": "/fr/blog/info/temoin-de-mariage/",
+      "permanent": true
+    },
+    {
+      "source": "/en/blog/information/svidetel-na-svadbe/",
+      "destination": "/en/blog/information/best-man/",
+      "permanent": true
+    },
+    {
+      "source": "/en/blog/information/temoin-de-mariage/",
+      "destination": "/en/blog/information/best-man/",
+      "permanent": true
+    },
+    {
+      "source": "/en/blog/info/svidetel-na-svadbe/",
+      "destination": "/en/blog/information/best-man/",
+      "permanent": true
+    },
+    {
+      "source": "/en/blog/info/best-man/",
+      "destination": "/en/blog/information/best-man/",
+      "permanent": true
+    },
+    {
+      "source": "/en/blog/info/temoin-de-mariage/",
+      "destination": "/en/blog/information/best-man/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/info/didzhej-na-svadbu/",
+      "destination": "/ru/blog/info/didzhej-na-svadbu/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/blog/info/dj-for-a-wedding/",
+      "destination": "/ru/blog/info/didzhej-na-svadbu/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/blog/information/didzhej-na-svadbu/",
+      "destination": "/ru/blog/info/didzhej-na-svadbu/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/blog/info/dj-pour-un-mariage/",
+      "destination": "/ru/blog/info/didzhej-na-svadbu/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/blog/information/dj-pour-un-mariage/",
+      "destination": "/ru/blog/info/didzhej-na-svadbu/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/blog/information/dj-for-a-wedding/",
+      "destination": "/ru/blog/info/didzhej-na-svadbu/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/blog/info/dj-for-a-wedding/",
+      "destination": "/fr/blog/info/dj-pour-un-mariage/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/blog/info/didzhej-na-svadbu/",
+      "destination": "/fr/blog/info/dj-pour-un-mariage/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/blog/information/didzhej-na-svadbu/",
+      "destination": "/fr/blog/info/dj-pour-un-mariage/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/blog/information/dj-pour-un-mariage/",
+      "destination": "/fr/blog/info/dj-pour-un-mariage/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/blog/information/dj-for-a-wedding/",
+      "destination": "/fr/blog/info/dj-pour-un-mariage/",
+      "permanent": true
+    },
+    {
+      "source": "/en/blog/info/dj-for-a-wedding/",
+      "destination": "/en/blog/information/dj-for-a-wedding/",
+      "permanent": true
+    },
+    {
+      "source": "/en/blog/info/didzhej-na-svadbu/",
+      "destination": "/en/blog/information/dj-for-a-wedding/",
+      "permanent": true
+    },
+    {
+      "source": "/en/blog/information/didzhej-na-svadbu/",
+      "destination": "/en/blog/information/dj-for-a-wedding/",
+      "permanent": true
+    },
+    {
+      "source": "/en/blog/info/dj-pour-un-mariage/",
+      "destination": "/en/blog/information/dj-for-a-wedding/",
+      "permanent": true
+    },
+    {
+      "source": "/en/blog/information/dj-pour-un-mariage/",
+      "destination": "/en/blog/information/dj-for-a-wedding/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/blog/information/le-deroulement-de-la-journee-de-mariage/",
+      "destination": "/ru/blog/info/tajming-svadebnogo-dnya/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/blog/info/wedding-day-timing/",
+      "destination": "/ru/blog/info/tajming-svadebnogo-dnya/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/blog/information/tajming-svadebnogo-dnya/",
+      "destination": "/ru/blog/info/tajming-svadebnogo-dnya/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/blog/info/le-deroulement-de-la-journee-de-mariage/",
+      "destination": "/ru/blog/info/tajming-svadebnogo-dnya/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/blog/information/wedding-day-timing/",
+      "destination": "/ru/blog/info/tajming-svadebnogo-dnya/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/blog/information/le-deroulement-de-la-journee-de-mariage/",
+      "destination": "/fr/blog/info/le-deroulement-de-la-journee-de-mariage/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/blog/info/wedding-day-timing/",
+      "destination": "/fr/blog/info/le-deroulement-de-la-journee-de-mariage/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/blog/information/tajming-svadebnogo-dnya/",
+      "destination": "/fr/blog/info/le-deroulement-de-la-journee-de-mariage/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/blog/info/tajming-svadebnogo-dnya/",
+      "destination": "/fr/blog/info/le-deroulement-de-la-journee-de-mariage/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/blog/information/wedding-day-timing/",
+      "destination": "/fr/blog/info/le-deroulement-de-la-journee-de-mariage/",
+      "permanent": true
+    },
+    {
+      "source": "/en/blog/information/le-deroulement-de-la-journee-de-mariage/",
+      "destination": "/en/blog/information/wedding-day-timing/",
+      "permanent": true
+    },
+    {
+      "source": "/en/blog/info/wedding-day-timing/",
+      "destination": "/en/blog/information/wedding-day-timing/",
+      "permanent": true
+    },
+    {
+      "source": "/en/blog/information/tajming-svadebnogo-dnya/",
+      "destination": "/en/blog/information/wedding-day-timing/",
+      "permanent": true
+    },
+    {
+      "source": "/en/blog/info/tajming-svadebnogo-dnya/",
+      "destination": "/en/blog/information/wedding-day-timing/",
+      "permanent": true
+    },
+    {
+      "source": "/en/blog/info/le-deroulement-de-la-journee-de-mariage/",
+      "destination": "/en/blog/information/wedding-day-timing/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/info/marriage-in-france-for-foreigners/",
+      "destination": "/ru/blog/info/marriage-in-france-for-foreigners/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/blog/information/le-mariage-en-france-pour-les-etrangers/",
+      "destination": "/ru/blog/info/marriage-in-france-for-foreigners/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/blog/information/marriage-in-france-for-foreigners/",
+      "destination": "/ru/blog/info/marriage-in-france-for-foreigners/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/blog/info/le-mariage-en-france-pour-les-etrangers/",
+      "destination": "/ru/blog/info/marriage-in-france-for-foreigners/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/blog/information/le-mariage-en-france-pour-les-etrangers/",
+      "destination": "/fr/blog/info/le-mariage-en-france-pour-les-etrangers/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/blog/information/marriage-in-france-for-foreigners/",
+      "destination": "/fr/blog/info/le-mariage-en-france-pour-les-etrangers/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/blog/info/marriage-in-france-for-foreigners/",
+      "destination": "/fr/blog/info/le-mariage-en-france-pour-les-etrangers/",
+      "permanent": true
+    },
+    {
+      "source": "/en/blog/information/le-mariage-en-france-pour-les-etrangers/",
+      "destination": "/en/blog/information/marriage-in-france-for-foreigners/",
+      "permanent": true
+    },
+    {
+      "source": "/en/blog/info/le-mariage-en-france-pour-les-etrangers/",
+      "destination": "/en/blog/information/marriage-in-france-for-foreigners/",
+      "permanent": true
+    },
+    {
+      "source": "/en/blog/info/marriage-in-france-for-foreigners/",
+      "destination": "/en/blog/information/marriage-in-france-for-foreigners/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/blog/info/robes-de-mariee/",
+      "destination": "/ru/blog/info/svadebnye-platya/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/blog/information/svadebnye-platya/",
+      "destination": "/ru/blog/info/svadebnye-platya/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/blog/information/robes-de-mariee/",
+      "destination": "/ru/blog/info/svadebnye-platya/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/blog/info/wedding-dresses/",
+      "destination": "/ru/blog/info/svadebnye-platya/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/blog/information/wedding-dresses/",
+      "destination": "/ru/blog/info/svadebnye-platya/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/blog/information/svadebnye-platya/",
+      "destination": "/fr/blog/info/robes-de-mariee/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/blog/info/svadebnye-platya/",
+      "destination": "/fr/blog/info/robes-de-mariee/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/blog/information/robes-de-mariee/",
+      "destination": "/fr/blog/info/robes-de-mariee/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/blog/info/wedding-dresses/",
+      "destination": "/fr/blog/info/robes-de-mariee/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/blog/information/wedding-dresses/",
+      "destination": "/fr/blog/info/robes-de-mariee/",
+      "permanent": true
+    },
+    {
+      "source": "/en/blog/info/robes-de-mariee/",
+      "destination": "/en/blog/information/wedding-dresses/",
+      "permanent": true
+    },
+    {
+      "source": "/en/blog/information/svadebnye-platya/",
+      "destination": "/en/blog/information/wedding-dresses/",
+      "permanent": true
+    },
+    {
+      "source": "/en/blog/info/svadebnye-platya/",
+      "destination": "/en/blog/information/wedding-dresses/",
+      "permanent": true
+    },
+    {
+      "source": "/en/blog/information/robes-de-mariee/",
+      "destination": "/en/blog/information/wedding-dresses/",
+      "permanent": true
+    },
+    {
+      "source": "/en/blog/info/wedding-dresses/",
+      "destination": "/en/blog/information/wedding-dresses/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/blog/information/russian-french-marriage/",
+      "destination": "/ru/blog/info/mariage-franco-russe/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/blog/information/mariage-franco-russe/",
+      "destination": "/ru/blog/info/mariage-franco-russe/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/blog/info/russian-french-marriage/",
+      "destination": "/ru/blog/info/mariage-franco-russe/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/blog/information/russian-french-marriage/",
+      "destination": "/fr/blog/info/mariage-franco-russe/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/blog/information/mariage-franco-russe/",
+      "destination": "/fr/blog/info/mariage-franco-russe/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/blog/info/russian-french-marriage/",
+      "destination": "/fr/blog/info/mariage-franco-russe/",
+      "permanent": true
+    },
+    {
+      "source": "/en/blog/information/mariage-franco-russe/",
+      "destination": "/en/blog/information/russian-french-marriage/",
+      "permanent": true
+    },
+    {
+      "source": "/en/blog/info/russian-french-marriage/",
+      "destination": "/en/blog/information/russian-french-marriage/",
+      "permanent": true
+    },
+    {
+      "source": "/en/blog/info/mariage-franco-russe/",
+      "destination": "/en/blog/information/russian-french-marriage/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/blog/information/french-wedding-traditions/",
+      "destination": "/ru/blog/info/francuzskie-svadebnye-tradicii/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/blog/info/les-traditions-de-mariage-francaises/",
+      "destination": "/ru/blog/info/francuzskie-svadebnye-tradicii/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/blog/information/francuzskie-svadebnye-tradicii/",
+      "destination": "/ru/blog/info/francuzskie-svadebnye-tradicii/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/blog/info/french-wedding-traditions/",
+      "destination": "/ru/blog/info/francuzskie-svadebnye-tradicii/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/blog/information/les-traditions-de-mariage-francaises/",
+      "destination": "/ru/blog/info/francuzskie-svadebnye-tradicii/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/blog/information/french-wedding-traditions/",
+      "destination": "/fr/blog/info/les-traditions-de-mariage-francaises/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/blog/information/francuzskie-svadebnye-tradicii/",
+      "destination": "/fr/blog/info/les-traditions-de-mariage-francaises/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/blog/info/francuzskie-svadebnye-tradicii/",
+      "destination": "/fr/blog/info/les-traditions-de-mariage-francaises/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/blog/info/french-wedding-traditions/",
+      "destination": "/fr/blog/info/les-traditions-de-mariage-francaises/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/blog/information/les-traditions-de-mariage-francaises/",
+      "destination": "/fr/blog/info/les-traditions-de-mariage-francaises/",
+      "permanent": true
+    },
+    {
+      "source": "/en/blog/info/les-traditions-de-mariage-francaises/",
+      "destination": "/en/blog/information/french-wedding-traditions/",
+      "permanent": true
+    },
+    {
+      "source": "/en/blog/information/francuzskie-svadebnye-tradicii/",
+      "destination": "/en/blog/information/french-wedding-traditions/",
+      "permanent": true
+    },
+    {
+      "source": "/en/blog/info/francuzskie-svadebnye-tradicii/",
+      "destination": "/en/blog/information/french-wedding-traditions/",
+      "permanent": true
+    },
+    {
+      "source": "/en/blog/info/french-wedding-traditions/",
+      "destination": "/en/blog/information/french-wedding-traditions/",
+      "permanent": true
+    },
+    {
+      "source": "/en/blog/information/les-traditions-de-mariage-francaises/",
+      "destination": "/en/blog/information/french-wedding-traditions/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/info/wedding-season-france/",
+      "destination": "/ru/blog/info/wedding-season-france/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/blog/info/la-saison-des-mariages-en-france/",
+      "destination": "/ru/blog/info/wedding-season-france/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/blog/info/wedding-season-in-france/",
+      "destination": "/ru/blog/info/wedding-season-france/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/blog/information/wedding-season-france/",
+      "destination": "/ru/blog/info/wedding-season-france/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/blog/information/la-saison-des-mariages-en-france/",
+      "destination": "/ru/blog/info/wedding-season-france/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/blog/information/wedding-season-in-france/",
+      "destination": "/ru/blog/info/wedding-season-france/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/blog/info/wedding-season-in-france/",
+      "destination": "/fr/blog/info/la-saison-des-mariages-en-france/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/blog/information/wedding-season-france/",
+      "destination": "/fr/blog/info/la-saison-des-mariages-en-france/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/blog/information/la-saison-des-mariages-en-france/",
+      "destination": "/fr/blog/info/la-saison-des-mariages-en-france/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/blog/information/wedding-season-in-france/",
+      "destination": "/fr/blog/info/la-saison-des-mariages-en-france/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/blog/info/wedding-season-france/",
+      "destination": "/fr/blog/info/la-saison-des-mariages-en-france/",
+      "permanent": true
+    },
+    {
+      "source": "/en/blog/info/la-saison-des-mariages-en-france/",
+      "destination": "/en/blog/information/wedding-season-in-france/",
+      "permanent": true
+    },
+    {
+      "source": "/en/blog/info/wedding-season-in-france/",
+      "destination": "/en/blog/information/wedding-season-in-france/",
+      "permanent": true
+    },
+    {
+      "source": "/en/blog/information/wedding-season-france/",
+      "destination": "/en/blog/information/wedding-season-in-france/",
+      "permanent": true
+    },
+    {
+      "source": "/en/blog/information/la-saison-des-mariages-en-france/",
+      "destination": "/en/blog/information/wedding-season-in-france/",
+      "permanent": true
+    },
+    {
+      "source": "/en/blog/info/wedding-season-france/",
+      "destination": "/en/blog/information/wedding-season-in-france/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/info/mashina-na-svadbu/",
+      "destination": "/ru/blog/info/mashina-na-svadbu/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/blog/info/wedding-car/",
+      "destination": "/ru/blog/info/mashina-na-svadbu/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/blog/information/mashina-na-svadbu/",
+      "destination": "/ru/blog/info/mashina-na-svadbu/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/blog/information/voiture-pour-un-mariage/",
+      "destination": "/ru/blog/info/mashina-na-svadbu/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/blog/info/voiture-pour-un-mariage/",
+      "destination": "/ru/blog/info/mashina-na-svadbu/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/blog/information/wedding-car/",
+      "destination": "/ru/blog/info/mashina-na-svadbu/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/blog/info/mashina-na-svadbu/",
+      "destination": "/fr/blog/info/voiture-pour-un-mariage/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/blog/info/wedding-car/",
+      "destination": "/fr/blog/info/voiture-pour-un-mariage/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/blog/information/mashina-na-svadbu/",
+      "destination": "/fr/blog/info/voiture-pour-un-mariage/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/blog/information/voiture-pour-un-mariage/",
+      "destination": "/fr/blog/info/voiture-pour-un-mariage/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/blog/information/wedding-car/",
+      "destination": "/fr/blog/info/voiture-pour-un-mariage/",
+      "permanent": true
+    },
+    {
+      "source": "/en/blog/info/mashina-na-svadbu/",
+      "destination": "/en/blog/information/wedding-car/",
+      "permanent": true
+    },
+    {
+      "source": "/en/blog/info/wedding-car/",
+      "destination": "/en/blog/information/wedding-car/",
+      "permanent": true
+    },
+    {
+      "source": "/en/blog/information/mashina-na-svadbu/",
+      "destination": "/en/blog/information/wedding-car/",
+      "permanent": true
+    },
+    {
+      "source": "/en/blog/information/voiture-pour-un-mariage/",
+      "destination": "/en/blog/information/wedding-car/",
+      "permanent": true
+    },
+    {
+      "source": "/en/blog/info/voiture-pour-un-mariage/",
+      "destination": "/en/blog/information/wedding-car/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/info/mariage-franco-ukrainien/",
+      "destination": "/ru/blog/info/mariage-franco-ukrainien/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/blog/info/french-ukrainian-wedding/",
+      "destination": "/ru/blog/info/mariage-franco-ukrainien/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/blog/information/mariage-franco-ukrainien/",
+      "destination": "/ru/blog/info/mariage-franco-ukrainien/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/blog/information/french-ukrainian-wedding/",
+      "destination": "/ru/blog/info/mariage-franco-ukrainien/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/blog/info/french-ukrainian-wedding/",
+      "destination": "/fr/blog/info/mariage-franco-ukrainien/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/blog/information/mariage-franco-ukrainien/",
+      "destination": "/fr/blog/info/mariage-franco-ukrainien/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/blog/information/french-ukrainian-wedding/",
+      "destination": "/fr/blog/info/mariage-franco-ukrainien/",
+      "permanent": true
+    },
+    {
+      "source": "/en/blog/info/french-ukrainian-wedding/",
+      "destination": "/en/blog/information/french-ukrainian-wedding/",
+      "permanent": true
+    },
+    {
+      "source": "/en/blog/information/mariage-franco-ukrainien/",
+      "destination": "/en/blog/information/french-ukrainian-wedding/",
+      "permanent": true
+    },
+    {
+      "source": "/en/blog/info/mariage-franco-ukrainien/",
+      "destination": "/en/blog/information/french-ukrainian-wedding/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/blog/info/wedding-in-paris/",
+      "destination": "/ru/blog/info/svadba-v-parizhe/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/blog/information/wedding-in-paris/",
+      "destination": "/ru/blog/info/svadba-v-parizhe/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/blog/information/un-mariage-a-paris/",
+      "destination": "/ru/blog/info/svadba-v-parizhe/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/blog/info/un-mariage-a-paris/",
+      "destination": "/ru/blog/info/svadba-v-parizhe/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/blog/information/svadba-v-parizhe/",
+      "destination": "/ru/blog/info/svadba-v-parizhe/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/blog/info/wedding-in-paris/",
+      "destination": "/fr/blog/info/un-mariage-a-paris/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/blog/information/wedding-in-paris/",
+      "destination": "/fr/blog/info/un-mariage-a-paris/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/blog/info/svadba-v-parizhe/",
+      "destination": "/fr/blog/info/un-mariage-a-paris/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/blog/information/un-mariage-a-paris/",
+      "destination": "/fr/blog/info/un-mariage-a-paris/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/blog/information/svadba-v-parizhe/",
+      "destination": "/fr/blog/info/un-mariage-a-paris/",
+      "permanent": true
+    },
+    {
+      "source": "/en/blog/info/wedding-in-paris/",
+      "destination": "/en/blog/information/wedding-in-paris/",
+      "permanent": true
+    },
+    {
+      "source": "/en/blog/info/svadba-v-parizhe/",
+      "destination": "/en/blog/information/wedding-in-paris/",
+      "permanent": true
+    },
+    {
+      "source": "/en/blog/information/un-mariage-a-paris/",
+      "destination": "/en/blog/information/wedding-in-paris/",
+      "permanent": true
+    },
+    {
+      "source": "/en/blog/info/un-mariage-a-paris/",
+      "destination": "/en/blog/information/wedding-in-paris/",
+      "permanent": true
+    },
+    {
+      "source": "/en/blog/information/svadba-v-parizhe/",
+      "destination": "/en/blog/information/wedding-in-paris/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/info/wedding-in-french-chateau/",
+      "destination": "/ru/blog/info/wedding-in-french-chateau/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/blog/information/un-mariage-dans-un-chateau-francais/",
+      "destination": "/ru/blog/info/wedding-in-french-chateau/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/blog/info/un-mariage-dans-un-chateau-francais/",
+      "destination": "/ru/blog/info/wedding-in-french-chateau/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/blog/information/wedding-in-french-chateau/",
+      "destination": "/ru/blog/info/wedding-in-french-chateau/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/blog/information/un-mariage-dans-un-chateau-francais/",
+      "destination": "/fr/blog/info/un-mariage-dans-un-chateau-francais/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/blog/info/wedding-in-french-chateau/",
+      "destination": "/fr/blog/info/un-mariage-dans-un-chateau-francais/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/blog/information/wedding-in-french-chateau/",
+      "destination": "/fr/blog/info/un-mariage-dans-un-chateau-francais/",
+      "permanent": true
+    },
+    {
+      "source": "/en/blog/information/un-mariage-dans-un-chateau-francais/",
+      "destination": "/en/blog/information/wedding-in-french-chateau/",
+      "permanent": true
+    },
+    {
+      "source": "/en/blog/info/wedding-in-french-chateau/",
+      "destination": "/en/blog/information/wedding-in-french-chateau/",
+      "permanent": true
+    },
+    {
+      "source": "/en/blog/info/un-mariage-dans-un-chateau-francais/",
+      "destination": "/en/blog/information/wedding-in-french-chateau/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/info/destination-wedding-paris/",
+      "destination": "/ru/blog/info/destination-wedding-paris/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/blog/information/destination-wedding-paris/",
+      "destination": "/ru/blog/info/destination-wedding-paris/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/blog/information/destination-wedding-paris/",
+      "destination": "/fr/blog/info/destination-wedding-paris/",
+      "permanent": true
+    },
+    {
+      "source": "/en/blog/info/destination-wedding-paris/",
+      "destination": "/en/blog/information/destination-wedding-paris/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/info/wedding-agency-france/",
+      "destination": "/ru/blog/info/wedding-agency-france/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/blog/information/wedding-agency-france/",
+      "destination": "/ru/blog/info/wedding-agency-france/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/blog/information/agence-de-mariage-france/",
+      "destination": "/ru/blog/info/wedding-agency-france/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/blog/info/agence-de-mariage-france/",
+      "destination": "/ru/blog/info/wedding-agency-france/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/blog/information/wedding-agency-france/",
+      "destination": "/fr/blog/info/agence-de-mariage-france/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/blog/information/agence-de-mariage-france/",
+      "destination": "/fr/blog/info/agence-de-mariage-france/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/blog/info/wedding-agency-france/",
+      "destination": "/fr/blog/info/agence-de-mariage-france/",
+      "permanent": true
+    },
+    {
+      "source": "/en/blog/information/agence-de-mariage-france/",
+      "destination": "/en/blog/information/wedding-agency-france/",
+      "permanent": true
+    },
+    {
+      "source": "/en/blog/info/agence-de-mariage-france/",
+      "destination": "/en/blog/information/wedding-agency-france/",
+      "permanent": true
+    },
+    {
+      "source": "/en/blog/info/wedding-agency-france/",
+      "destination": "/en/blog/information/wedding-agency-france/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/wedding-coordination/",
+      "destination": "/fr/organisation-complete-dun-mariage/",
+      "permanent": true
+    },
+    {
+      "source": "/wedding-coordination/",
+      "destination": "/ru/full-wedding-planning/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/wedding-vendors/",
+      "destination": "/fr/organisation-complete-dun-mariage/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/proposal-in-paris/",
+      "destination": "/fr/blog/info/un-mariage-a-paris/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/wedding-for-two/",
+      "destination": "/fr/blog/info/un-mariage-a-paris/",
+      "permanent": true
+    },
+    {
+      "source": "/wedding-for-two/",
+      "destination": "/ru/blog/info/svadba-v-parizhe/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/weekend-paris/",
+      "destination": "/fr/blog/info/un-mariage-a-paris/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/weekend-in-paris/",
+      "destination": "/fr/blog/info/un-mariage-a-paris/",
+      "permanent": true
+    },
+    {
+      "source": "/en/weekend-paris/",
+      "destination": "/en/blog/information/wedding-in-paris/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/weekend-in-paris/",
+      "destination": "/ru/blog/info/svadba-v-parizhe/",
+      "permanent": true
+    },
+    {
+      "source": "/weekend-in-paris/",
+      "destination": "/ru/blog/info/svadba-v-parizhe/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/wedding-anniversary/",
+      "destination": "/fr/blog/info/anniversaires-de-mariage/",
+      "permanent": true
+    },
+    {
+      "source": "/wedding-anniversary/",
+      "destination": "/ru/blog/info/godovschiny-svadeb/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/webinar/",
+      "destination": "/fr/",
+      "permanent": true
+    },
+    {
+      "source": "/en/webinaire/",
+      "destination": "/en/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/webinaire/",
+      "destination": "/ru/",
+      "permanent": true
+    },
+    {
+      "source": "/webinar/",
+      "destination": "/ru/",
+      "permanent": true
+    },
+    {
+      "source": "/webinaire/",
+      "destination": "/ru/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/chance-agency-copy/",
+      "destination": "/fr/lieux-de-mariage-en-france/",
+      "permanent": true
+    },
+    {
+      "source": "/en/agence-chance-copy/",
+      "destination": "/en/wedding-venues-france/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/chance-agency-copy/",
+      "destination": "/ru/wedding-venues-france/",
+      "permanent": true
+    },
+    {
+      "source": "/agence-chance-copy/",
+      "destination": "/ru/wedding-venues-france/",
+      "permanent": true
+    },
+    {
+      "source": "/chance-agency-copy/",
+      "destination": "/ru/wedding-venues-france/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/wedding-venues-france/chateau-bouffemont-wedding/",
+      "destination": "/fr/lieux-de-mariage-en-france/chateau-de-bouffemont/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/wedding-venues-france/chateau-de-bonnemare-wedding/",
+      "destination": "/fr/lieux-de-mariage-en-france/chateau-de-bonnemare/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/wedding-venues-france/la-grande-cascade-paris-wedding-diner/",
+      "destination": "/fr/lieux-de-mariage-en-france/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/wedding-venues-france/la-grande-cascade/",
+      "destination": "/fr/lieux-de-mariage-en-france/",
+      "permanent": true
+    },
+    {
+      "source": "/en/wedding-venues-france/la-grande-cascade/",
+      "destination": "/en/wedding-venues-france/",
+      "permanent": true
+    },
+    {
+      "source": "/en/lieux-de-mariage-en-france/chateau-bouffemont-wedding/",
+      "destination": "/en/wedding-venues-france/chateau-bouffemont/",
+      "permanent": true
+    },
+    {
+      "source": "/en/lieux-de-mariage-en-france/chateau-de-bonnemare-wedding/",
+      "destination": "/en/wedding-venues-france/chateau-de-bonnemare/",
+      "permanent": true
+    },
+    {
+      "source": "/en/lieux-de-mariage-en-france/la-grande-cascade-paris-wedding-diner/",
+      "destination": "/en/wedding-venues-france/",
+      "permanent": true
+    },
+    {
+      "source": "/en/lieux-de-mariage-en-france/la-grande-cascade/",
+      "destination": "/en/wedding-venues-france/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/wedding-venues-france/chateau-bouffemont-wedding/",
+      "destination": "/ru/wedding-venues-france/chateau-bouffemont/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/wedding-venues-france/chateau-de-bonnemare-wedding/",
+      "destination": "/ru/wedding-venues-france/chateau-de-bonnemare/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/wedding-venues-france/la-grande-cascade-paris-wedding-diner/",
+      "destination": "/ru/wedding-venues-france/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/lieux-de-mariage-en-france/chateau-bouffemont-wedding/",
+      "destination": "/ru/wedding-venues-france/chateau-bouffemont/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/lieux-de-mariage-en-france/chateau-de-bonnemare-wedding/",
+      "destination": "/ru/wedding-venues-france/chateau-de-bonnemare/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/lieux-de-mariage-en-france/la-grande-cascade-paris-wedding-diner/",
+      "destination": "/ru/wedding-venues-france/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/lieux-de-mariage-en-france/la-grande-cascade/",
+      "destination": "/ru/wedding-venues-france/",
+      "permanent": true
+    },
+    {
+      "source": "/wedding-venues-france/la-grande-cascade/",
+      "destination": "/ru/wedding-venues-france/",
+      "permanent": true
+    },
+    {
+      "source": "/chateau-bouffemont-wedding/",
+      "destination": "/ru/wedding-venues-france/chateau-bouffemont/",
+      "permanent": true
+    },
+    {
+      "source": "/maria-and-andre-copy/",
+      "destination": "/ru/portfolio/ekaterina-and-christoph/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/info/как-организовать-свадьбу-мечты/",
+      "destination": "/ru/blog/info/svadebnye-platya/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/blog/info/как-организовать-свадьбу-мечты/",
+      "destination": "/ru/blog/info/svadebnye-platya/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/info/blog-kak-organizovat-svadbu-mechty/",
+      "destination": "/ru/blog/info/svadebnye-platya/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/blog/info/blog-kak-organizovat-svadbu-mechty/",
+      "destination": "/ru/blog/info/svadebnye-platya/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/info/kak-organizovat-svadbu-mechty/",
+      "destination": "/ru/blog/info/svadebnye-platya/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/blog/info/kak-organizovat-svadbu-mechty/",
+      "destination": "/ru/blog/info/svadebnye-platya/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/info/свадебные-прически-тренды-и-идеи-для-к/",
+      "destination": "/ru/blog/info/svadebnye-pricheski/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/blog/info/свадебные-прически-тренды-и-идеи-для-к/",
+      "destination": "/ru/blog/info/svadebnye-pricheski/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/info/зачем-нужен-организатор-свадьбы/",
+      "destination": "/ru/blog/info/zachem-nuzhen-organizator-svadby/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/blog/info/зачем-нужен-организатор-свадьбы/",
+      "destination": "/ru/blog/info/zachem-nuzhen-organizator-svadby/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/info/бюджет-свадьбы-во-франции-полное-руко/",
+      "destination": "/ru/blog/info/byudzhet-svadby-vo-francii/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/blog/info/бюджет-свадьбы-во-франции-полное-руко/",
+      "destination": "/ru/blog/info/byudzhet-svadby-vo-francii/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/info/свадьба-в-нормандии-романтическая-ал/",
+      "destination": "/ru/blog/info/svadba-v-normandii/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/blog/info/свадьба-в-нормандии-романтическая-ал/",
+      "destination": "/ru/blog/info/svadba-v-normandii/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/info/ведущий-на-свадьбу-для-франко-русскоя/",
+      "destination": "/ru/blog/info/vedushchij-na-svadbu/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/blog/info/ведущий-на-свадьбу-для-франко-русскоя/",
+      "destination": "/ru/blog/info/vedushchij-na-svadbu/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/info/годовщина-свадеб-традиции-и-символы-с/",
+      "destination": "/ru/blog/info/godovschiny-svadeb/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/blog/info/годовщина-свадеб-традиции-и-символы-с/",
+      "destination": "/ru/blog/info/godovschiny-svadeb/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/info/свидетель-на-свадьбе-полное-руководс/",
+      "destination": "/ru/blog/info/svidetel-na-svadbe/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/blog/info/свидетель-на-свадьбе-полное-руководс/",
+      "destination": "/ru/blog/info/svidetel-na-svadbe/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/info/свадебный-фотограф-сколько-это-стоит/",
+      "destination": "/ru/blog/info/svadebnyj-fotograf/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/blog/info/свадебный-фотограф-сколько-это-стоит/",
+      "destination": "/ru/blog/info/svadebnyj-fotograf/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/info/машина-на-свадьбу-как-выбрать-идеальн/",
+      "destination": "/ru/blog/info/mashina-na-svadbu/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/blog/info/машина-на-свадьбу-как-выбрать-идеальн/",
+      "destination": "/ru/blog/info/mashina-na-svadbu/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/info/свадьба-во-французском-шато-сказка-ко/",
+      "destination": "/ru/blog/info/wedding-in-french-chateau/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/blog/info/свадьба-во-французском-шато-сказка-ко/",
+      "destination": "/ru/blog/info/wedding-in-french-chateau/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/info/svadba-vo-francuzskom-shato/",
+      "destination": "/ru/blog/info/wedding-in-french-chateau/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/blog/info/svadba-vo-francuzskom-shato/",
+      "destination": "/ru/blog/info/wedding-in-french-chateau/",
+      "permanent": true
+    },
+    {
+      "source": "/jasmine-ramil/",
+      "destination": "/ru/portfolio/jasmine-and-ramil/",
+      "permanent": true
+    },
+    {
+      "source": "/maria-and-andre/",
+      "destination": "/ru/portfolio/maria-and-andre/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/maria-and-andre/",
+      "destination": "/fr/portfolio/maria-et-andre/",
+      "permanent": true
+    },
+    {
+      "source": "/maria-et-andre/",
+      "destination": "/ru/portfolio/maria-and-andre/",
+      "permanent": true
+    },
+    {
+      "source": "/en/maria-et-andre/",
+      "destination": "/en/portfolio/maria-and-andre/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/maria-et-andre/",
+      "destination": "/ru/portfolio/maria-and-andre/",
+      "permanent": true
+    },
+    {
+      "source": "/veronica-mohamed/",
+      "destination": "/ru/portfolio/veronika-and-mohammed/",
+      "permanent": true
     }
   ],
   "headers": [

@@ -10,7 +10,7 @@ import { PAGES } from '../data/pages';
 import legacyMeta from '../data/legacy-meta.json';
 import { postLang, postUrl, postsFor, postAlternates, readingTime, type Post } from '../lib/blog';
 import { src } from '../lib/media';
-import { orgSchema, breadcrumb } from '../lib/schema';
+import { orgSchema, breadcrumb, parentCrumb } from '../lib/schema';
 
 export async function getStaticPaths() {
   const paths: { params: { path: string }; props: Record<string, unknown> }[] = [];
@@ -96,7 +96,7 @@ const schema =
           breadcrumb([[homeLabel, ROUTES.home[lang]], [t.title, ROUTES.blog[lang]], [post.data.title, postUrl(post)]]),
         ]
       : key
-        ? [breadcrumb([[homeLabel, ROUTES.home[lang]], [pageName(key), ROUTES[key][lang]]])]
+        ? [breadcrumb([[homeLabel, ROUTES.home[lang]], ...parentCrumb(key, lang), [pageName(key), ROUTES[key][lang]]])]
         : [];
 ---
 {kind === 'page' && page && meta && (

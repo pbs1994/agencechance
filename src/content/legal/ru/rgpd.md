@@ -24,7 +24,7 @@ legacyUrl: "/ru/rgpd/"
 Владелец: AGENCE CHANCE, 231 rue Saint Honoré, 75001 Paris  
 Ответственный за публикацию: AGENCE CHANCE, agence.chance.france@gmail.com  
 Ответственный за публикацию — физическое лицо.  
-Веб-дизайнер: Denis Tulumbasov – tulumbasov.denis00@mail.ru  
+Веб-дизайнер: Celox Digital – [celoxdigital.com](https://celoxdigital.com/)  
 Ответственный за защиту данных: AGENCE CHANCE – agence.chance.france@gmail.com
 
 ## 2\. Общие условия использования сайта и услуг

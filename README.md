@@ -79,13 +79,12 @@ GTM `GTM-MTL73M9Q` + Google Ads tag, behind Google Consent Mode v2 (everything d
 
 **Preview (Vercel):** import the repo, framework “Astro”, build `npm run build`, output `dist`. Previews are `noindex`.
 
-**Production (OVH):**
-1. Back up the current WordPress (FTP `www/` + database export from the OVH manager). Keep it for a few months.
-2. `npm run build && npm run check`.
-3. Empty `www/` (keep the backup!) and upload the **content** of `dist/` (including the hidden `.htaccess`).
-4. Create `~/agencechance-config.php` if needed; make sure PHP ≥ 8.1 in the OVH manager.
-5. Test: `/`, a few legacy URLs, the form, the cookie banner.
-6. Search Console: submit `https://agencechance.com/sitemap.xml`, watch *Pages* and *404* for 2–4 weeks.
+**Production (10Web, nginx — `.htaccess` is ignored there):**
+1. `npm run build && npm run check`.
+2. Upload `dist/` (without `.htaccess` and the root `index.html`) and `deploy/index.php` to the web root over SSH.
+3. `deploy/index.php` (generated) does the redirects, `/` → `/en/` and the 404 page: nginx sends it every URL that is not a file.
+4. Keep `wp-content/uploads/` on the server: old image URLs are still served from it.
+5. Search Console: submit `https://agencechance.com/sitemap.xml`, watch *Pages* and *404* for 2–4 weeks.
 
 ## Migration scripts (one-off, kept for reference)
 

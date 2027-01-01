@@ -95,7 +95,7 @@ C’est notre métier. Avec [l’organisation complète de votre mariage](/fr/or
 - organiser l’hébergement, les navettes et les sorties de vos invités ;
 - réunir deux cultures dans une même cérémonie, en français, en anglais ou en russe.
 
-Pour en voir un exemple, découvrez [Maria et André au château de Bonnemare](/fr/maria-et-andre/), où traditions françaises et russes ont partagé la même journée.
+Pour en voir un exemple, découvrez [Maria et André au château de Bonnemare](/fr/portfolio/maria-et-andre/), où traditions françaises et russes ont partagé la même journée.
 
 ## Questions fréquentes
 

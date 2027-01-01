@@ -13,13 +13,13 @@ In accordance with the provisions of Articles 6-III and 19 of Law No. 2004-575 o
 Legal form of the owner: SAS (simplified joint-stock company)  
 Owner: AGENCE CHANCE  
 Owner’s postal address: 231 rue Saint Honoré 75001 Paris, France  
-Website creator: Denis Tulumbasov.  
+Website creator: Celox Digital.  
 Publisher: AGENCE CHANCE  
 Contact the publisher: agence.chance.france@gmail.com  
 The publisher is a natural person  
-Web designer: Denis Tulumbasov.  
-Contact the web designer: tulumbasov.denis00@mail.ru.  
-Hosting: OVH SAS, 2 rue Kellermann, 59100 Roubaix, France — www.ovhcloud.com
+Web designer: Celox Digital.  
+Contact the web designer: [celoxdigital.com](https://celoxdigital.com/).  
+Hosting: TenWeb, Inc. (10Web), 40 E Main St, Suite 721, Newark, DE 19711, USA — 10web.io
 
 ## 2\. Presentation and Principle:
 

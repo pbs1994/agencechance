@@ -95,7 +95,7 @@ This is our work. With [full wedding planning](/en/full-wedding-planning/), we h
 - organise accommodation, transfers and outings for your guests;
 - bring two cultures together in one ceremony, in French, English or Russian.
 
-To see what this looks like in real life, visit the page of [Maria and André at Château de Bonnemare](/en/maria-and-andre/), where French and Russian traditions shared the same day.
+To see what this looks like in real life, visit the page of [Maria and André at Château de Bonnemare](/en/portfolio/maria-and-andre/), where French and Russian traditions shared the same day.
 
 ## Frequently asked questions
 

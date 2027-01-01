@@ -15,13 +15,13 @@ legacyUrl: "/ru/mentions-legales/"
 Организационно-правовая форма владельца: SAS (упрощённое акционерное общество)  
 Владелец: AGENCE CHANCE  
 Почтовый адрес владельца: 231 rue Saint Honoré, 75001 Paris, France  
-Создатель сайта: Denis Tulumbasov  
+Создатель сайта: Celox Digital  
 Ответственный за публикацию: AGENCE CHANCE  
 Связаться с ответственным за публикацию: agence.chance.france@gmail.com  
 Ответственный за публикацию — физическое лицо  
-Веб-дизайнер: Denis Tulumbasov  
-Связаться с веб-дизайнером: tulumbasov.denis00@mail.ru  
-Хостинг сайта: OVH SAS, 2 rue Kellermann, 59100 Roubaix, France — www.ovhcloud.com
+Веб-дизайнер: Celox Digital  
+Связаться с веб-дизайнером: [celoxdigital.com](https://celoxdigital.com/)  
+Хостинг сайта: TenWeb, Inc. (10Web), 40 E Main St, Suite 721, Newark, DE 19711, USA — 10web.io
 
 ## 2\. Общие положения
 

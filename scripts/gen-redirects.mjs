@@ -57,6 +57,9 @@ RewriteRule ^ https://agencechance.com%{REQUEST_URI} [R=301,L]
 RewriteRule ^(wp-admin|wp-includes|wp-json|wp-content/(plugins|themes|cache))(/.*)?$ - [G,L]
 RewriteRule ^(wp-login|xmlrpc|wp-cron|wp-signup)\\.php$ - [G,L]
 
+# Former WordPress sitemaps
+RewriteRule ^(wp-sitemap|sitemap_index|(page|post|category)-sitemap)\\.xml$ ${ABS}/sitemap.xml [R=301,L]
+
 # Root -> English home (default language)
 RewriteRule ^$ ${ABS}/en/ [R=301,L]
 
@@ -110,6 +113,8 @@ if (preg_match('~^(wp-admin|wp-includes|wp-json|wp-content/(plugins|themes|cache
     http_response_code(410);
     exit;
 }
+
+if (preg_match('~^(wp-sitemap|sitemap_index|(page|post|category)-sitemap)\\.xml$~', $path)) $go('/sitemap.xml');
 
 // Legacy pages (one hop each)
 $map = [

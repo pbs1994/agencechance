@@ -13,13 +13,13 @@ Conformément aux dispositions des articles 6-III et 19 de la Loi n° 2004-575 d
 Statut du propriétaire : SAS Société par actions simplifiée  
 Le Propriétaire est : AGENCE CHANCE  
 Adresse postale du propriétaire : 231 rue Saint Honoré 75001 Paris, France  
-Le Créateur du site est : Denis Tulumbasov.  
+Le Créateur du site est : Celox Digital.  
 Le Responsable de la publication est : AGENCE CHANCE  
 Contacter le responsable de la publication : agence.chance.france@gmail.com  
 Le responsable de la publication est une personne physique  
-Le Web Designer est : Denis Tulumbasov.  
-Contacter le Web Designer : tulumbasov.denis00@mail.ru.  
-L’hébergeur du site est : OVH SAS, 2 rue Kellermann, 59100 Roubaix, France — www.ovhcloud.com
+Le Web Designer est : Celox Digital.  
+Contacter le Web Designer : [celoxdigital.com](https://celoxdigital.com/).  
+L’hébergeur du site est : TenWeb, Inc. (10Web), 40 E Main St, Suite 721, Newark, DE 19711, USA — 10web.io
 
 ## 2\. Présentation et principe :
 

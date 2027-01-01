@@ -8,7 +8,7 @@ export const LANG_NAME: T = { en: 'English', fr: 'Français', ru: 'Русски�
 export const LOCALE: T = { fr: 'fr_FR', en: 'en_US', ru: 'ru_RU' };
 export const HTML_LANG: T = { fr: 'fr-FR', en: 'en-US', ru: 'ru-RU' };
 
-/** Every non-blog page of the site, with its (legacy, SEO-preserved) URL per language. */
+/** Every non-blog page of the site, with its URL per language (legacy URLs kept unless redirected). */
 export const ROUTES = {
   home: { fr: '/fr/', en: '/en/', ru: '/ru/' },
   about: { fr: '/fr/a-propos-de-nous/', en: '/en/about-us/', ru: '/ru/about-us/' },
@@ -39,9 +39,9 @@ export const ROUTES = {
   clara: { fr: '/fr/portfolio/clara-et-kevin/', en: '/en/portfolio/clara-and-kevin/', ru: '/ru/portfolio/clara-and-kevin/' },
   valeriia: { fr: '/fr/portfolio/valeriia-et-david/', en: '/en/portfolio/valeriia-and-david/', ru: '/ru/portfolio/valeriia-and-david/' },
   ekaterina: { fr: '/fr/portfolio/ekaterina-et-christoph/', en: '/en/portfolio/ekaterina-and-christoph/', ru: '/ru/portfolio/ekaterina-and-christoph/' },
-  maria: { fr: '/fr/maria-et-andre/', en: '/en/maria-and-andre/', ru: '/ru/maria-and-andre/' },
-  jasmine: { fr: '/fr/jasmine-ramil/', en: '/en/jasmine-ramil/', ru: '/ru/jasmine-ramil/' },
-  veronica: { fr: '/fr/veronica-mohamed/', en: '/en/veronica-mohamed/', ru: '/ru/veronica-mohamed/' },
+  maria: { fr: '/fr/portfolio/maria-et-andre/', en: '/en/portfolio/maria-and-andre/', ru: '/ru/portfolio/maria-and-andre/' },
+  jasmine: { fr: '/fr/portfolio/jasmine-et-ramil/', en: '/en/portfolio/jasmine-and-ramil/', ru: '/ru/portfolio/jasmine-and-ramil/' },
+  veronica: { fr: '/fr/portfolio/veronika-et-mohammed/', en: '/en/portfolio/veronika-and-mohammed/', ru: '/ru/portfolio/veronika-and-mohammed/' },
   blog: { fr: '/fr/blog/', en: '/en/blog/', ru: '/ru/blog/' },
   legal: { fr: '/fr/mentions-legales/', en: '/en/legal-notice/', ru: '/ru/mentions-legales/' },
   privacy: { fr: '/fr/rgpd/', en: '/en/gdpr/', ru: '/ru/rgpd/' },
