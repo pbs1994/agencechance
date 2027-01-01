@@ -224,9 +224,9 @@ const couples: Couple[] = [
 ];
 
 const common = {
-  fr: { film: 'Le film', gallery: 'Galerie', next: 'Mariage suivant', plan: 'Imaginons <em>le vôtre</em>', planBtn: 'Réserver une consultation', all: 'Tous nos mariages' },
-  en: { film: 'The film', gallery: 'Gallery', next: 'Next wedding', plan: 'Let’s imagine <em>yours</em>', planBtn: 'Book a consultation', all: 'All our weddings' },
-  ru: { film: 'Фильм', gallery: 'Галерея', next: 'Следующая свадьба', plan: 'Представим <em>вашу</em>', planBtn: 'Записаться на консультацию', all: 'Все наши свадьбы' },
+  fr: { film: 'Le film', gallery: 'Galerie', plan: 'Imaginons <em>le vôtre</em>', planBtn: 'Réserver une consultation', all: 'Tous nos <em>mariages</em>', allBtn: 'Voir le portfolio' },
+  en: { film: 'The film', gallery: 'Gallery', plan: 'Let’s imagine <em>yours</em>', planBtn: 'Book a consultation', all: 'All our <em>weddings</em>', allBtn: 'View the portfolio' },
+  ru: { film: 'Фильм', gallery: 'Галерея', plan: 'Представим <em>вашу</em>', planBtn: 'Записаться на консультацию', all: 'Все наши <em>свадьбы</em>', allBtn: 'Смотреть портфолио' },
 };
 
 // Same hero as the home, About and venue pages: small brand line, couple's names centred
@@ -259,9 +259,8 @@ export const portfolio = {
 } satisfies Omit<PageData, 'meta'> as unknown as PageData;
 
 export const couplePages = Object.fromEntries(
-  couples.map((c, i) => {
+  couples.map((c) => {
     const g = galleries[c.key as G];
-    const next = couples[(i + 1) % couples.length];
     const page = {
       hero: {
         image: c.hero ?? c.cover,
@@ -280,15 +279,8 @@ export const couplePages = Object.fromEntries(
         { t: 'intro', eyebrow: c.heroLine ? undefined : c.place[l], text: c.story[l].join(' ') },
         ...(g.videos.length ? [{ t: 'video', youtube: g.videos[0], title: common[l].film, credit: c.credit?.[l] } as Block] : []),
         { t: 'gallery', eyebrow: common[l].gallery, images: g.gallery, alt: c.name[l], credit: g.videos.length ? undefined : c.credit?.[l] },
-        {
-          t: 'cards', eyebrow: common[l].next, layout: 'two',
-          items: [
-            { image: next.cover, title: next.name[l], meta: next.place[l], href: r(next.key, l) },
-            // Jasmine & Ramil's hero is this same photo: show another one there
-            { image: c.key === 'jasmine' ? 'clara-kevin-cover' : '202510-portfolio-hab-verhnee-foto', title: common[l].all, href: r('portfolio', l) },
-          ],
-          tone: 'ivory',
-        },
+        // full-screen way back to the portfolio hub, with the hub's own cover photo
+        { t: 'cta', image: 'clara-kevin-cover', position: '55.5% 25%', title: common[l].all, button: { label: common[l].allBtn, href: r('portfolio', l) }, wholeLink: true },
         { t: 'cta', image: 'cta-tatiana', position: '70% 30%', title: common[l].plan, button: { label: common[l].planBtn, href: '#contact' } },
       ],
     } as unknown as PageData;
