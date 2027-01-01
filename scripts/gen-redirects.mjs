@@ -101,7 +101,8 @@ $path = trim(rawurldecode(explode('?', $uri, 2)[0]), '/');
 $query = explode('?', $uri, 2)[1] ?? '';
 
 $go = static function (string $to) use ($query): void {
-    header('Location: ' . $to . ($query !== '' ? '?' . $query : ''), true, 301);
+    $host = stripos($_SERVER['HTTP_HOST'] ?? '', 'www.') === 0 ? 'https://agencechance.com' : '';
+    header('Location: ' . $host . $to . ($query !== '' ? '?' . $query : ''), true, 301);
     exit;
 };
 
