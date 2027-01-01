@@ -1,9 +1,8 @@
-import { ROUTES, type Lang } from '../../i18n';
+import { type Lang } from '../../i18n';
 import type { Block, PageData } from '../../lib/blocks';
 import { feeBlock } from './home';
 
 /** Full wedding planning: photo hero, six planning areas with icons, agency fee, in-house extras as tiles, budget recommendation. */
-const ul = (items: readonly string[]) => `<ul>${items.map((i) => `<li>${i}</li>`).join('')}</ul>`;
 
 const t = {
   en: {
@@ -25,14 +24,15 @@ const t = {
       badge: 'Included in the full wedding planning service',
       alt: 'Couple playing chess in an elegant salon',
     },
-    extrasEyebrow: 'In-house additional services',
-    extras: [
-      ['Art Direction', 'From €1,000', ul(['Personalised concept creation', 'Event identity (logo visualisation and zoning)', 'Selection and supervision of decoration and floristry', 'Scenography and event production', 'Technical direction', 'Wedding stationery'])],
-      ['Wedding Celebrant', 'From €1,000', '<p>A personalised wedding ceremony led by our celebrant.</p>'],
-      ['Wedding Host', 'From €2,000', '<p>Professional multilingual hosting in three languages: English, French and Russian.</p>'],
-    ],
-    alts: ['Bride holding a burgundy chrysanthemum', 'Wedding celebrant reading the ceremony in a château garden', 'Multilingual wedding host'],
-    hostLink: 'Discover our wedding host service',
+    inhouse: {
+      title: 'In-house services',
+      lead: 'Additional services available through our in-house team and trusted specialists.',
+      items: [
+        ['Wedding Identity & Stationery', 'Bespoke wedding identity, invitations and personalised printed details.', 'Wedding invitation suite with a monogram, silk ribbon and wax seal'],
+        ['Floral & Event Design', 'Floral arrangements, table styling, décor and decorative installations.', 'Outdoor wedding table with white flowers and tall candles'],
+        ['Event Production & Entertainment', 'Technical production, lighting, sound, staging, music and live entertainment.', 'Live musicians with a saxophone and guitar in front of a château'],
+      ],
+    },
     budgetTitle: 'Our budget <em>recommendation</em>',
     budget: [['<small>From</small> €60,000', 'for a one-day wedding'], ['<small>From</small> €100,000', 'for a wedding weekend']],
     budgetNote: 'Excluding attire and rings',
@@ -56,14 +56,15 @@ const t = {
       badge: 'Inclus dans l’organisation complète du mariage',
       alt: 'Couple jouant aux échecs dans un salon élégant',
     },
-    extrasEyebrow: 'Services complémentaires de l’agence',
-    extras: [
-      ['Direction artistique', 'À partir de 1 000 €', ul(['Création d’un concept personnalisé', 'Identité de l’événement (visualisation du logo et zoning)', 'Sélection et supervision de la décoration et de la floristerie', 'Scénographie et production événementielle', 'Direction technique', 'Papeterie de mariage'])],
-      ['Officiante de cérémonie', 'À partir de 1 000 €', '<p>Une cérémonie laïque personnalisée pour votre mariage.</p>'],
-      ['Maître de cérémonie', 'À partir de 2 000 €', '<p>Une animation professionnelle en trois langues : anglais, français et russe.</p>'],
-    ],
-    alts: ['Mariée tenant un chrysanthème bordeaux', 'Officiante lisant la cérémonie dans le jardin d’un château', 'Maître de cérémonie multilingue'],
-    hostLink: 'Découvrir notre maître de cérémonie',
+    inhouse: {
+      title: 'Nos services internes',
+      lead: 'Des services complémentaires assurés par notre équipe et des spécialistes de confiance.',
+      items: [
+        ['Identité visuelle & papeterie', 'Identité de mariage sur mesure, invitations et imprimés personnalisés.', 'Faire-part de mariage avec monogramme, ruban de soie et sceau de cire'],
+        ['Fleurs & décoration', 'Compositions florales, art de la table, décor et installations décoratives.', 'Table de mariage en plein air avec fleurs blanches et longues bougies'],
+        ['Production & animation', 'Production technique, lumière, son, scène, musique et spectacles live.', 'Musiciens avec saxophone et guitare devant un château'],
+      ],
+    },
     budgetTitle: 'Notre recommandation <em>de budget</em>',
     budget: [['<small>À partir de</small> 60 000 €', 'pour un mariage d’une journée'], ['<small>À partir de</small> 100 000 €', 'pour un week-end de mariage']],
     budgetNote: 'Hors tenues et alliances',
@@ -87,14 +88,15 @@ const t = {
       badge: 'Входит в организацию свадьбы под ключ',
       alt: 'Пара играет в шахматы в элегантном салоне',
     },
-    extrasEyebrow: 'Дополнительные услуги агентства',
-    extras: [
-      ['Арт-дирекшн', 'от 1 000 €', ul(['Создание индивидуальной концепции', 'Айдентика события (визуализация логотипа и зонирование)', 'Подбор и контроль декора и флористики', 'Сценография и ивент-продакшн', 'Техническая режиссура', 'Свадебная полиграфия'])],
-      ['Выездная церемония', 'от 1 000 €', '<p>Индивидуальная выездная церемония для вашей свадьбы.</p>'],
-      ['Ведущий на свадьбу', 'от 2 000 €', '<p>Профессиональный ведущий на трёх языках: английском, французском и русском.</p>'],
-    ],
-    alts: ['Невеста с бордовой хризантемой', 'Ведущая выездной церемонии в саду шато', 'Многоязычный ведущий на свадьбу'],
-    hostLink: 'Подробнее о ведущем на свадьбу',
+    inhouse: {
+      title: 'Услуги команды',
+      lead: 'Дополнительные услуги, которые выполняют наша команда и проверенные специалисты.',
+      items: [
+        ['Айдентика и полиграфия', 'Индивидуальный стиль свадьбы, приглашения и персональная полиграфия.', 'Свадебные приглашения с монограммой, шёлковой лентой и сургучной печатью'],
+        ['Флористика и декор', 'Цветочные композиции, сервировка, декор и декоративные инсталляции.', 'Свадебный стол на открытом воздухе с белыми цветами и высокими свечами'],
+        ['Продакшн и развлечения', 'Техническое обеспечение, свет, звук, сцена, музыка и живые выступления.', 'Музыканты с саксофоном и гитарой на фоне замка'],
+      ],
+    },
     budgetTitle: 'Рекомендуемый <em>бюджет</em>',
     budget: [['<small>от</small> 60 000 €', 'однодневная свадьба'], ['<small>от</small> 100 000 €', 'свадебный уикенд']],
     budgetNote: 'Без учёта нарядов и колец',
@@ -102,8 +104,7 @@ const t = {
 } as const;
 
 const planIcons = ['euro', 'pin', 'cloche', 'people', 'calendar', 'clipboard'] as const;
-const extraIds = ['art-direction', 'wedding-celebrant', 'wedding-host'];
-const extraImages = ['planning-art-direction', 'planning-celebrant', 'fr-ru-wedding-host-3'];
+const inhouseImages = ['planning-inhouse-stationery', 'planning-inhouse-floral', 'planning-inhouse-music'];
 
 export const planning: PageData = {
   image: 'planning-hero',
@@ -123,13 +124,7 @@ export const planning: PageData = {
       { t: 'icons', eyebrow: c.planEyebrow, tone: 'ivory', items: c.plan.map(([title, text], i) => ({ icon: planIcons[i], title, text })) },
       { t: 'split', heading: c.creative.title, image: 'planning-creative-chess', alt: c.creative.alt, ratio: 'land', lead: c.creative.text, list: c.creative.list, badge: c.creative.badge, tone: 'paper' },
       { t: 'pricing', eyebrow, title, price, tone: 'sand' },
-      {
-        t: 'pillars', eyebrow: c.extrasEyebrow, cols: 3, tone: 'ivory',
-        items: c.extras.map(([label, from, text], i) => ({
-          id: extraIds[i], label, sub: from, title: label, text, price: from, image: extraImages[i], alt: c.alts[i],
-          cta: extraIds[i] === 'wedding-host' ? { label: c.hostLink, href: ROUTES.host[l] } : undefined,
-        })),
-      },
+      { t: 'tiles', heading: c.inhouse.title, lead: c.inhouse.lead, tone: 'ivory', items: c.inhouse.items.map(([title, text, alt], i) => ({ title, text, alt, image: inhouseImages[i] })) },
       { t: 'stats', title: c.budgetTitle, items: c.budget.map(([value, label]) => ({ value, label })), note: c.budgetNote, tone: 'sand' },
     ];
   },

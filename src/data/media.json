@@ -4731,5 +4731,32 @@
    1280,
    1920
   ]
+ },
+ "local:planning-inhouse-stationery": {
+  "base": "planning-inhouse-stationery",
+  "w": 1024,
+  "h": 1536,
+  "widths": [
+   640,
+   1024
+  ]
+ },
+ "local:planning-inhouse-floral": {
+  "base": "planning-inhouse-floral",
+  "w": 1280,
+  "h": 1600,
+  "widths": [
+   640,
+   1280
+  ]
+ },
+ "local:planning-inhouse-music": {
+  "base": "planning-inhouse-music",
+  "w": 1280,
+  "h": 1600,
+  "widths": [
+   640,
+   1280
+  ]
  }
 }

@@ -205,6 +205,27 @@ const playLabel = { fr: 'Lire la vidéo', en: 'Play video', ru: 'Смотрет�
         </section>
       );
 
+    case 'tiles':
+      return (
+        <section class:list={['section', tone(b.tone)]}>
+          <div class="wrap">
+            <header class="blk-head blk-tiles__head center reveal">
+              <h2 class="eyebrow eyebrow--rule">{b.heading}</h2>
+              {b.lead && <p class="blk-tiles__lead">{b.lead}</p>}
+            </header>
+            <ul class="blk-tiles">
+              {b.items.map((it, i) => (
+                <li class="reveal" style={`--d:${i * 80}ms`}>
+                  <div class="media ratio-portrait"><Img base={it.image} alt={it.alt ?? it.title} sizes="(max-width: 760px) 100vw, 33vw" position={it.position} /></div>
+                  <h3 class="blk-tiles__title">{it.title}</h3>
+                  <p class="blk-tiles__text">{it.text}</p>
+                </li>
+              ))}
+            </ul>
+          </div>
+        </section>
+      );
+
     case 'gallery':
       return (
         <section class="section">
@@ -622,6 +643,12 @@ const playLabel = { fr: 'Lire la vidéo', en: 'Play video', ru: 'Смотрет�
   .blk-price--solo .actions { justify-content: center; }
 
   /* ---- cards ---- */
+  .blk-tiles__head { margin-bottom: clamp(2.2rem, 4vw, 3.2rem); }
+  .blk-tiles__lead { margin-top: 1.2rem; font-size: clamp(1.15rem, 1.6vw, 1.35rem); line-height: 1.5; font-weight: 300; text-wrap: balance; }
+  .blk-tiles { list-style: none; display: grid; grid-template-columns: repeat(3, 1fr); gap: clamp(2.5rem, 4vw, 3.5rem) clamp(1.5rem, 3vw, 2.5rem); text-align: center; }
+  .blk-tiles__title { margin-top: 1.6rem; font-size: clamp(1.25rem, 1.7vw, 1.5rem); line-height: 1.3; text-wrap: balance; }
+  .blk-tiles__text { max-width: 21rem; margin: 0.7rem auto 0; color: var(--ink-80); font-size: 0.95rem; line-height: 1.75; text-wrap: balance; }
+  @media (max-width: 760px) { .blk-tiles { grid-template-columns: 1fr; } }
   .blk-cards { list-style: none; display: grid; gap: clamp(2.5rem, 4vw, 3.5rem) clamp(1.5rem, 3vw, 2.5rem); }
   .blk-cards--three { grid-template-columns: repeat(3, 1fr); }
   .blk-cards--two { grid-template-columns: repeat(2, 1fr); }
