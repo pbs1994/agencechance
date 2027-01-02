@@ -37,9 +37,9 @@ const couples: Couple[] = [
     },
     credit: { fr: 'Photos : Xenchik Wed', en: 'Photos: Xenchik Wed', ru: 'Фото: Xenchik Wed' },
     meta: {
-      fr: { title: 'Mariage de Clara et Kevin | Agence Chance', description: 'L’elopement de Clara et Kevin : un mariage intimiste dans un château en France, inspiré par l’élégance et les traditions des célébrations à la française.' },
-      en: { title: 'Clara and Kevin’s wedding | Agence Chance', description: 'Clara and Kevin’s French elopement: an intimate château wedding inspired by the elegance and traditions of French celebrations.' },
-      ru: { title: 'Свадьба Клары и Кевина | Agence Chance', description: 'Elopement Клары и Кевина: камерная свадьба во французском замке, вдохновлённая элегантностью и традициями французских торжеств.' },
+      fr: { title: 'Clara & Kevin : elopement au château près de Paris', description: 'Elopement en France au Château Bouffémont, près de Paris : le mariage intimiste de Clara et Kevin, cérémonie en plein air et fleurs bordeaux. Photos.' },
+      en: { title: 'Clara & Kevin: Elopement at a Château near Paris', description: 'French elopement at Château Bouffémont near Paris: Clara and Kevin’s intimate château wedding, with an outdoor ceremony and burgundy flowers. See the photos.' },
+      ru: { title: 'Клара и Кевин: elopement в замке под Парижем', description: 'Elopement во Франции в Château Bouffémont под Парижем: камерная свадьба Клары и Кевина с церемонией на открытом воздухе и бордовыми цветами. Фото.' },
     },
   },
   {
@@ -56,9 +56,9 @@ const couples: Couple[] = [
     },
     credit: { fr: 'Photos : Fox Slav', en: 'Photos: Fox Slav', ru: 'Фото: Fox Slav' },
     meta: {
-      fr: { title: 'Mariage d’Alla et Kirill | Agence Chance', description: 'Le mariage d’Alla et Kirill : trois jours de célébration intimiste dans un château en France, avec des proches venus d’Amsterdam et de toute l’Europe.' },
-      en: { title: 'Alla and Kirill’s wedding | Agence Chance', description: 'Alla and Kirill’s Russian destination wedding: three days of intimate château celebration in France with guests from Amsterdam and across Europe.' },
-      ru: { title: 'Свадьба Аллы и Кирилла | Agence Chance', description: 'Свадьба Аллы и Кирилла: три дня камерного праздника во французском замке с друзьями и близкими из Амстердама и со всей Европы.' },
+      fr: { title: 'Alla & Kirill : destination wedding en Normandie', description: 'Destination wedding russe au Château de Bonnemare, en Normandie : trois jours de fête pour Alla et Kirill, avec des invités venus de toute l’Europe.' },
+      en: { title: 'Alla & Kirill: Destination Wedding in Normandy', description: 'Russian destination wedding at Château de Bonnemare in Normandy: Alla and Kirill’s three days with guests from Amsterdam and across Europe. See the photos.' },
+      ru: { title: 'Алла и Кирилл: destination wedding в Нормандии', description: 'Русская destination wedding в Château de Bonnemare, Нормандия: три дня праздника Аллы и Кирилла с гостями из Амстердама и со всей Европы. Фото.' },
     },
   },
   {
@@ -134,9 +134,9 @@ const couples: Couple[] = [
     },
     credit: { fr: 'Photos : Thomas Kuchel', en: 'Photos: Thomas Kuchel', ru: 'Фото: Thomas Kuchel' },
     meta: {
-      fr: { title: 'Mariage de Galina et Léo | Agence Chance', description: 'Le mariage franco-russe de Galina et Léo : une célébration au château où les motifs bleu et blanc de Gjel rencontrent le patrimoine alsacien.' },
-      en: { title: 'Galina and Léo’s wedding | Agence Chance', description: 'Galina and Léo’s Franco-Russian wedding: a château celebration where blue-and-white Gzhel motifs meet French Alsatian heritage.' },
-      ru: { title: 'Свадьба Галины и Лео | Agence Chance', description: 'Франко-русская свадьба Галины и Лео: праздник в замке, где сине-белые узоры гжели встретились с наследием Эльзаса.' },
+      fr: { title: 'Galina & Léo : mariage franco-russe en Alsace', description: 'Mariage franco-russe au Château d’Osthoffen, près de Strasbourg : Galina et Léo ont marié les motifs bleu et blanc de Gjel au patrimoine alsacien.' },
+      en: { title: 'Galina & Léo: Franco-Russian Wedding in Alsace', description: 'Franco-Russian wedding at Château d’Osthoffen near Strasbourg: Galina and Léo united blue-and-white Gzhel motifs with the charm of Alsatian heritage.' },
+      ru: { title: 'Галина и Лео: франко-русская свадьба в Эльзасе', description: 'Франко-русская свадьба в Château d’Osthoffen под Страсбургом: Галина и Лео соединили бело-синюю гжель с обаянием эльзасских традиций.' },
     },
   },
   {
@@ -162,9 +162,9 @@ const couples: Couple[] = [
     },
     credit: { fr: 'Photos : Natalia Bogdanovska', en: 'Photos: Natalia Bogdanovska', ru: 'Фото: Natalia Bogdanovska' },
     meta: {
-      fr: { title: 'Mariage de Boryslava et Benjamin | Agence Chance', description: 'Le mariage germano-ukrainien de Boryslava et Benjamin : un destination wedding intimiste à Paris, sur un yacht privé, organisé en un mois.' },
-      en: { title: 'Boryslava and Benjamin’s wedding | Agence Chance', description: 'Boryslava and Benjamin’s German-Ukrainian wedding: an intimate destination wedding in Paris aboard a private yacht, organised in just one month.' },
-      ru: { title: 'Свадьба Бориславы и Бенджамина | Agence Chance', description: 'Немецко-украинская свадьба Бориславы и Бенджамина: камерный праздник в Париже на борту частной яхты, организованный всего за месяц.' },
+      fr: { title: 'Boryslava & Benjamin : mariage sur un yacht à Paris', description: 'Mariage sur un yacht à Paris : la célébration germano-ukrainienne intimiste de Boryslava et Benjamin sur la Seine, cérémonie face à la tour Eiffel.' },
+      en: { title: 'Boryslava & Benjamin: Yacht Wedding in Paris', description: 'Yacht wedding in Paris: Boryslava and Benjamin’s intimate German-Ukrainian celebration on the Seine, with a symbolic ceremony by the Eiffel Tower.' },
+      ru: { title: 'Борислава и Бенджамин: свадьба на яхте в Париже', description: 'Свадьба на яхте в Париже: камерный немецко-украинский праздник Бориславы и Бенджамина на Сене с символической церемонией у Эйфелевой башни.' },
     },
   },
   {
@@ -216,9 +216,9 @@ const couples: Couple[] = [
     },
     credit: { fr: 'Vidéo : Volodymyr Gerashchenko · Photos : Mila Shoot', en: 'Video: Volodymyr Gerashchenko · Photos: Mila Shoot', ru: 'Видео: Volodymyr Gerashchenko · Фото: Mila Shoot' },
     meta: {
-      fr: { title: 'Mariage de Valeriia et David | Agence Chance', description: 'Le mariage juif-ukrainien de Valeriia et David : une joyeuse journée près de Paris, entre traditions françaises, ukrainiennes et juives.' },
-      en: { title: 'Valeriia and David’s wedding | Agence Chance', description: 'Valeriia and David’s Jewish-Ukrainian wedding: a joyful one-day celebration near Paris blending French, Ukrainian and Jewish traditions.' },
-      ru: { title: 'Свадьба Валерии и Давида | Agence Chance', description: 'Еврейско-украинская свадьба Валерии и Давида: радостный праздник под Парижем, где встретились французские, украинские и еврейские традиции.' },
+      fr: { title: 'Valeriia & David : mariage juif-ukrainien à Paris', description: 'Mariage juif-ukrainien près de Paris : la joyeuse journée de Valeriia et David, entre traditions françaises, ukrainiennes et juives. Photos et film.' },
+      en: { title: 'Valeriia & David: Jewish-Ukrainian Wedding in Paris', description: 'Jewish-Ukrainian wedding near Paris: Valeriia and David’s joyful one-day celebration blending French, Ukrainian and Jewish traditions. Photos and film.' },
+      ru: { title: 'Валерия и Давид: еврейско-украинская свадьба в Париже', description: 'Еврейско-украинская свадьба под Парижем: радостный день Валерии и Давида, в котором встретились французские, украинские и еврейские традиции.' },
     },
   },
 ];

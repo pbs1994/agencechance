@@ -21,7 +21,7 @@ From the 18th century, the Age of Enlightenment, the emphasis began to shift tow
 
 ## The legal side: the civil ceremony comes first
 
-![Civil wedding ceremony in France. Agence Chance](/media/202601-001319-1280.webp)
+![Newlyweds signing the register at a French town hall](/media/202601-001319-1280.webp)
 
 One of the main features of French weddings is that the civil ceremony always takes precedence over the religious one. This goes back to the French Revolution, which introduced civil marriage in 1792.
 
@@ -69,7 +69,7 @@ A French wedding day has its own structure, which may be different from what you
 
 ### The bride’s morning
 
-![Bride getting ready in France. Agence Chance](/media/202601-1147-resized-1280.webp)
+![Bride having her hair and make-up done before the wedding](/media/202601-1147-resized-1280.webp)
 
 The bride’s morning is usually calmer than in the Russian tradition. She gets ready at home or in a hotel with the help of close friends and a professional make-up artist. French-style [wedding hairstyles](/en/blog/information/wedding-hairstyles/) often look natural and slightly undone, with that famous French chic, rather than highly structured.
 
@@ -83,7 +83,7 @@ Afterwards, there is often a small drinks reception on the square in front of th
 
 ### The religious ceremony (optional)
 
-![Church wedding in France. Agence Chance](/media/202601-4016-resized-1280.webp)
+![Bride in the doorway of a château chapel](/media/202601-4016-resized-1280.webp)
 
 If the couple choose a church wedding, it usually takes place a few hours after the town hall. A Catholic Mass can last an hour or more. The bride enters on her father’s arm, and he “gives” her to the groom at the altar.
 
@@ -143,7 +143,7 @@ The *dragées* are wrapped in small tulle or organza bags and given to each gues
 
 ## The role of the family and witnesses
 
-![Family at a French wedding. Agence Chance](/media/202601-1h2a7477-1280.webp)
+![Family photo with the newlyweds on a staircase, in black and white](/media/202601-1h2a7477-1280.webp)
 
 The family and the witnesses have a special place in French wedding traditions.
 
@@ -181,7 +181,7 @@ French wedding traditions continue to evolve, with respect for the past and open
 
 ### Mixing styles
 
-![French-Russian wedding. Agence Chance](/media/202601-1h2a9511-1280.webp)
+![Caviar canapés served on a silver tray at a French-Russian wedding](/media/202601-1h2a9511-1280.webp)
 
 French-Russian couples often create a unique blend of both cultures. A formal French ceremony at the town hall can be followed by a livelier, more emotional reception in the Russian style. A [wedding planner](/en/blog/information/why-is-a-wedding-planner-needed/) who specialises in French-Russian weddings will help you combine the two in harmony.
 

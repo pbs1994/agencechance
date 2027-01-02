@@ -37,7 +37,7 @@ Your choice depends on the style of the wedding, your budget and your taste. Her
 
 ### Vintage and classic cars
 
-![Vintage Citroën wedding car. Agence Chance](/media/202601-citroen-traction-11b-1956-2-920.webp)
+![Citroën Traction 11B from 1956, a vintage French wedding car](/media/202601-citroen-traction-11b-1956-2-920.webp)
 
 Classics never go out of fashion. Cars from the 1950s to the 1970s create a romantic, nostalgic atmosphere. Popular models include the Rolls-Royce Silver Cloud, Jaguar E-Type, Mercedes-Benz 280SE, Citroën DS and, for a more playful look, the Volkswagen Beetle.
 
@@ -47,7 +47,7 @@ A vintage car is especially fitting for a classic wedding, for a romantic [weddi
 
 ### Luxury limousines
 
-![Luxury wedding car. Agence Chance](/media/202601-image0-1-1179.webp)
+![Rolls-Royce wedding car in front of a palace hotel](/media/202601-image0-1-1179.webp)
 
 The classic choice for a glamorous wedding. A limousine stands for celebration, status and comfort. There are traditional stretch limousines (Chrysler, Lincoln), luxury saloons (Mercedes S-Class, BMW 7 Series) and large SUVs (Range Rover, Cadillac Escalade).
 
@@ -57,7 +57,7 @@ A limousine is a versatile choice that suits almost any style of wedding, from c
 
 ### Sports cars
 
-![Sports car for a wedding. Agence Chance](/media/202601-whatsapp-image-2025-10-21-at-12-30-50-1280.webp)
+![Grey convertible sports car for a wedding](/media/202601-whatsapp-image-2025-10-21-at-12-30-50-1280.webp)
 
 For couples who love speed and modern style, a sports car is ideal. Ferrari, Lamborghini, Porsche, Aston Martin: the names speak for themselves. They convey speed, passion and contemporary luxury.
 
@@ -67,7 +67,7 @@ A sports car is perfect for a stylish city wedding, a young and dynamic couple o
 
 ### Convertibles
 
-![Classic convertible wedding car. Agence Chance](/media/202601-chevrolet-impala-1958-beige-clair-6-1-460.webp)
+![Chevrolet Impala convertible from 1958 for a wedding](/media/202601-chevrolet-impala-1958-beige-clair-6-1-460.webp)
 
 Many brides dream of an open-top car, especially in summer. It lets you enjoy the fresh air, the sunshine and a feeling of freedom. Popular choices include vintage convertibles (Mercedes-Benz Pagoda, Alfa Romeo Spider), modern luxury models (BMW 6 Series, Mercedes E-Class Cabriolet) and sporty ones (Porsche 911, Audi R8 Spyder).
 
@@ -75,7 +75,7 @@ The photo opportunities are wonderful: a veil floating in the wind, romantic sho
 
 ### Something unusual
 
-![Vintage Volkswagen van for a wedding. Agence Chance](/media/202601-combi-mexico-photobooth-5-3-53402-176889978330898-960.webp)
+![Blue vintage Volkswagen van converted into a wedding photo booth](/media/202601-combi-mexico-photobooth-5-3-53402-176889978330898-960.webp)
 
 If you want to stand out, there are plenty of original options: a vintage bus or tram (popular in Europe for transporting all the guests), a horse-drawn carriage (a classic for a fairy-tale wedding), a motorcycle with a sidecar (for rock weddings and bikers), an electric Tesla (for environmentally minded couples) or a retro Volkswagen van (for a boho feel).
 
@@ -113,7 +113,7 @@ An experienced [wedding photographer](/en/blog/information/wedding-photographer/
 
 ## Which colour to choose?
 
-![White wedding car. Agence Chance](/media/202601-au0a0662-1280.webp)
+![White SUV wedding car in front of a château gatehouse](/media/202601-au0a0662-1280.webp)
 
 The colour of the car affects both the overall style and the photos.
 
@@ -155,7 +155,7 @@ Some companies restrict certain materials to protect the car, so always ask in a
 
 ## Transport for your guests
 
-![Transport for wedding guests. Agence Chance](/media/202601-whatsapp-image-2025-10-20-at-12-30-57-1-1280.webp)
+![Black minibus for wedding guests near the Arc de Triomphe in Paris](/media/202601-whatsapp-image-2025-10-20-at-12-30-57-1-1280.webp)
 
 Think about your guests as well, especially if the venues are far apart or many of them come from abroad and don’t know the area.
 
@@ -175,7 +175,7 @@ A professional [wedding planner](/en/blog/information/why-is-a-wedding-planner-n
 
 ## Choosing a hire company: what to look for
 
-![Newlyweds with their wedding car. Agence Chance](/media/202510-polnoe-soprovozhdenie-verhnyaya-1280.webp)
+![Newlyweds beside their vintage wedding car](/media/202510-polnoe-soprovozhdenie-verhnyaya-1280.webp)
 
 ### Reputation and reviews
 

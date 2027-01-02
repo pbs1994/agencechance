@@ -1,7 +1,7 @@
 ---
 key: "destination-wedding-paris"
 title: "Destination Wedding in Paris and France, Why Couples Choose It and What to Know Before Planning"
-metaTitle: "Destination Wedding In Paris | What To Know Before Planning"
+metaTitle: "Destination Wedding in Paris: What to Know First"
 description: "Planning a destination wedding in Paris or France? Discover why couples choose France and what to know before planning your wedding weekend."
 date: "2026-09-28"
 updated: "2026-09-28"

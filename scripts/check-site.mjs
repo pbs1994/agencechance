@@ -39,7 +39,17 @@ for (const [url, html] of pages) {
     if (!desc) errors.push(`${url}: no meta description`);
     if (canon !== SITE + url) errors.push(`${url}: canonical ${canon}`);
     if (h1 !== 1) errors.push(`${url}: ${h1} <h1>`);
-    if (title.length > 70) warn.push(`${url}: title ${title.length} chars`);
+    const len = (t) => t.replace(/&[^;]+;/g, '-').length;
+    if (len(title) > 62) warn.push(`${url}: title ${len(title)} chars`);
+    if (len(desc) < 110 || len(desc) > 160) warn.push(`${url}: description ${len(desc)} chars`);
+    const main = html.slice(html.indexOf('<main'), html.indexOf('</main'));
+    const levels = [...main.matchAll(/<h([1-4])[\s>]/g)].map((m) => +m[1]);
+    if (levels.some((l, i) => i && l - levels[i - 1] > 1)) warn.push(`${url}: heading level skipped (${levels.join(' ')})`);
+    const noAlt = [...main.matchAll(/<img[^>]*>/g)].filter(([t]) => !/\salt="[^"]+"/.test(t)).length;
+    if (noAlt) warn.push(`${url}: ${noAlt} images without alt (src/data/photo-alts.json)`);
+  }
+  for (const [, json] of html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)) {
+    try { JSON.parse(json); } catch { errors.push(`${url}: invalid JSON-LD`); }
   }
   // hreflang reciprocity
   for (const [, lang, href] of html.matchAll(/<link rel="alternate" hreflang="([a-z-]+)" href="([^"]+)"/g)) {

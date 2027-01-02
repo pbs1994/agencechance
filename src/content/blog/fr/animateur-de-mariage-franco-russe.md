@@ -27,7 +27,7 @@ Un bon animateur sait que son rôle va bien au-delà de l’annonce du programme
 
 ## Quel style d’animation pour votre mariage ?
 
-![Animateur de mariage et invités. Agence Chance](/media/202512-01044-1280.webp)
+![Maître de cérémonie et invités portant un toast à une table fleurie](/media/202512-01044-1280.webp)
 
 Avant de choisir, étudiez de près le style de l’animateur et assurez-vous qu’il convient à votre mariage et à vos invités. Chaque professionnel a sa propre approche, et bien connaître les différences vous aidera à décider.
 
@@ -53,7 +53,7 @@ Ces formules sont particulièrement avantageuses si vous prévoyez un grand dîn
 
 ## Les particularités d’un mariage franco-russophone
 
-![Animateur de mariage bilingue. Agence Chance](/media/202512-01034-1280.webp)
+![Animatrice bilingue lors d’une cérémonie dans la chapelle d’un château](/media/202512-01034-1280.webp)
 
 Un animateur spécialisé dans les mariages internationaux doit réunir des qualités rares. La première est la culture : il doit connaître les traditions des deux côtés et savoir les expliquer à des invités de différents pays.
 

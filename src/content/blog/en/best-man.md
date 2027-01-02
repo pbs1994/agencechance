@@ -27,7 +27,7 @@ In the American tradition, the best man and maid of honour have a more ceremonia
 
 ## How to choose your witnesses
 
-![Witness at a wedding. Agence Chance](/media/202508-russkie-na-mavrikii-10-1280.webp)
+![Newlyweds with their witnesses in a garden](/media/202508-russkie-na-mavrikii-10-1280.webp)
 
 Choosing your witnesses is an important decision. Couples often turn to single friends or relatives, but today a witness can be absolutely anyone, including people who are married or divorced.
 
@@ -82,7 +82,7 @@ During the bride ransom, she sets the challenges for the groom and his friends a
 
 ## Best man and maid of honour: a team effort
 
-![Witnesses at a wedding. Agence Chance](/media/202508-russkie-na-mavrikii-11-1280.webp)
+![Bride hugging her maid of honour](/media/202508-russkie-na-mavrikii-11-1280.webp)
 
 The two witnesses work as a team to make the day run smoothly. They coordinate with each other, make sure everything goes to plan and stay ready for surprises.
 
@@ -112,7 +112,7 @@ There are also many superstitions about witnesses. One says that they should not
 
 ## Witnesses at a church wedding
 
-![Witness at a wedding ceremony. Agence Chance](/media/202508-russkie-na-mavrikii-12-1280.webp)
+![Witnesses holding crowns over the couple at an Orthodox church wedding](/media/202508-russkie-na-mavrikii-12-1280.webp)
 
 If the couple has a religious ceremony after the civil one, the witnesses often have a role there too. In an Orthodox wedding, they hold the crowns above the heads of the bride and groom, which is both a great honour and a responsibility.
 

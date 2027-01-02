@@ -123,6 +123,9 @@ h1 em, h2 em, h3 em, .display em, .lede em { font-style: normal; color: var(--pl
   text-transform: uppercase;
   color: var(--stone);
 }
+/* a heading that must look exactly like the <p> version */
+.eyebrow--h { line-height: inherit; }
+.eyebrow--h:last-child { margin-bottom: 0; }
 .on-dark .eyebrow, .section--ink .eyebrow { color: rgba(255, 255, 255, 0.72); }
 .eyebrow--rule { display: flex; align-items: center; gap: 1.2rem; }
 .eyebrow--rule::before { content: ''; width: 2.6rem; height: 1px; background: currentColor; opacity: 0.6; }

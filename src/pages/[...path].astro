@@ -5,12 +5,14 @@ import Hero from '../components/Hero.astro';
 import Blocks from '../components/Blocks.astro';
 import PostCard from '../components/PostCard.astro';
 import Img from '../components/Img.astro';
+import Eyebrow from '../components/Eyebrow.astro';
 import { LANGS, ROUTES, UI, type Lang, type RouteKey } from '../i18n';
 import { PAGES } from '../data/pages';
 import legacyMeta from '../data/legacy-meta.json';
 import { postLang, postUrl, postsFor, postAlternates, readingTime, type Post } from '../lib/blog';
 import { src } from '../lib/media';
-import { orgSchema, breadcrumb, parentCrumb } from '../lib/schema';
+import { photoAlt } from '../lib/alts';
+import { pageSchema, postSchema } from '../lib/schema';
 
 export async function getStaticPaths() {
   const paths: { params: { path: string }; props: Record<string, unknown> }[] = [];
@@ -45,7 +47,6 @@ const { kind, key, lang, post, doc } = Astro.props as {
 const meta = key ? ((legacyMeta as Record<string, Record<Lang, { title: string; description: string }>>)[key]?.[lang] ?? PAGES[key]?.meta?.[lang]) : undefined;
 const alternatesFor = (k: RouteKey) => ROUTES[k];
 const t = UI.blog[lang];
-const homeLabel = 'Agence Chance';
 const fmtDate = (d: string) => new Date(d).toLocaleDateString({ fr: 'fr-FR', en: 'en-GB', ru: 'ru-RU' }[lang], { day: 'numeric', month: 'long', year: 'numeric' });
 
 // ---- page
@@ -74,30 +75,18 @@ if (kind === 'post' && post) {
 let LegalContent: typeof Content;
 if (kind === 'legal' && doc) ({ Content: LegalContent } = await render(doc));
 
-const pageName = (k: RouteKey) => ((legacyMeta as any)[k]?.[lang]?.title ?? PAGES[k]?.meta?.[lang]?.title)?.replace(/\s*\|\s*Agence Chance$/, '') ?? k;
-const schema =
-  key === 'home'
-    ? [orgSchema(lang)]
-    : kind === 'post' && post
-      ? [
-          {
-            '@context': 'https://schema.org',
-            '@type': 'BlogPosting',
-            headline: post.data.title,
-            description: post.data.description,
-            datePublished: post.data.date,
-            dateModified: post.data.updated || post.data.date,
-            inLanguage: lang,
-            image: post.data.cover ? Astro.site!.origin + src(post.data.cover, 1280) : undefined,
-            author: { '@type': 'Person', name: 'Tatiana Chance', url: Astro.site!.origin + ROUTES.about[lang] },
-            publisher: { '@type': 'Organization', name: 'Agence Chance', logo: { '@type': 'ImageObject', url: Astro.site!.origin + '/icon-192.png' } },
-            mainEntityOfPage: Astro.site!.origin + postUrl(post),
-          },
-          breadcrumb([[homeLabel, ROUTES.home[lang]], [t.title, ROUTES.blog[lang]], [post.data.title, postUrl(post)]]),
-        ]
-      : key
-        ? [breadcrumb([[homeLabel, ROUTES.home[lang]], ...parentCrumb(key, lang), [pageName(key), ROUTES[key][lang]]])]
-        : [];
+// Names for structured data, taken from the visible titles
+const lineOf = (k: RouteKey) => (PAGES[k]?.hero?.[lang].title ?? '').replace(/^<span class="hero__brand">.*?<\/span>/, '').replace(/<[^>]+>/g, '').trim();
+const pageImage = page?.hero?.image ?? page?.image;
+const children = (hub: 'portfolio' | 'venues') => (Object.keys(PAGES) as RouteKey[]).filter((k) => k !== hub && ROUTES[k][lang].startsWith(ROUTES[hub][lang])).map((k): [string, string] => [lineOf(k), ROUTES[k][lang]]);
+const schema = post
+  ? postSchema({ lang, path: postUrl(post), title: post.data.title, metaTitle: post.data.metaTitle, description: post.data.metaDescription ?? post.data.description, date: post.data.date, updated: post.data.updated, image: post.data.cover && src(post.data.cover, 1280), body: post.body, blogTitle: t.title })
+  : pageSchema({
+      key: key!, lang, title: meta!.title, description: meta!.description,
+      name: doc?.data.title ?? (kind === 'blog' ? t.title : lineOf(key!)),
+      image: pageImage ? src(pageImage, 1280) : undefined,
+      list: key === 'portfolio' || key === 'venues' ? children(key) : kind === 'blog' ? latest.map((p) => [p.data.title, postUrl(p)]) : undefined,
+    });
 ---
 {kind === 'page' && page && meta && (
   <Base lang={lang} title={meta.title} description={meta.description} alternates={alternatesFor(key!)} overHero={!!page.hero} schema={schema} image={page.hero?.image ? src(page.hero.image, 1280) : page.image ? src(page.image, 1280) : undefined}>
@@ -117,7 +106,7 @@ const schema =
       align={page.hero.align}
       scrollLabel={key === 'home' ? ({ fr: 'Découvrir', en: 'Scroll', ru: 'Листайте' })[lang] : undefined}
     />}
-    <Blocks blocks={blocks} lang={lang} />
+    <Blocks blocks={blocks} lang={lang} name={lineOf(key!)} />
     {blocksAfter.length > 0 && <Blocks blocks={blocksAfter} lang={lang} />}
   </Base>
 )}
@@ -147,10 +136,10 @@ const schema =
 )}
 
 {kind === 'post' && post && Content && (
-  <Base lang={lang} title={post.data.metaTitle} description={post.data.description} alternates={postAlts} overHero type="article" schema={schema} image={post.data.cover ? src(post.data.cover, 1280) : undefined}>
+  <Base lang={lang} title={post.data.metaTitle} description={post.data.metaDescription ?? post.data.description} published={post.data.date} modified={post.data.updated || post.data.date} alternates={postAlts} overHero type="article" schema={schema} image={post.data.cover ? src(post.data.cover, 1280) : undefined}>
     <article>
       <header class="post-hero on-dark">
-        {post.data.cover && <div class="post-hero__media"><Img base={post.data.cover} eager alt="" /></div>}
+        {post.data.cover && <div class="post-hero__media"><Img base={post.data.cover} eager alt={post.data.title} /></div>}
         <div class="post-hero__veil"></div>
         <div class="wrap wrap--text post-hero__text">
           <p class="eyebrow eyebrow--rule"><a href={ROUTES.blog[lang]}>{t.title}</a></p>
@@ -164,7 +153,7 @@ const schema =
           <div class="prose"><Content /></div>
           {post.data.updated && post.data.updated !== post.data.date && <p class="muted small post-updated">{t.updated} {fmtDate(post.data.updated)}</p>}
           <aside class="post-author">
-            <img src={src('202605-tatiana-chance-wedding-planner-in-france', 640)} alt="Tatiana Chance" width="80" height="80" loading="lazy" />
+            <img src={src('202605-tatiana-chance-wedding-planner-in-france', 640)} alt={photoAlt('202605-tatiana-chance-wedding-planner-in-france', lang)} width="80" height="80" loading="lazy" />
             <div>
               <p class="post-author__name">Tatiana Chance</p>
               <p class="muted small">{({ fr: 'Fondatrice d’Agence Chance, wedding planner trilingue à Paris.', en: 'Founder of Agence Chance, trilingual wedding planner in Paris.', ru: 'Основательница Agence Chance, организатор свадеб в Париже на трёх языках.' })[lang]}</p>
@@ -176,7 +165,7 @@ const schema =
     </article>
     <section class="section section--ivory">
       <div class="wrap">
-        <p class="eyebrow eyebrow--rule">{t.related}</p>
+        <Eyebrow text={t.related} heading />
         <ul class="posts posts--three">
           {related.map((p) => <li class="reveal"><PostCard post={p} lang={lang} /></li>)}
         </ul>

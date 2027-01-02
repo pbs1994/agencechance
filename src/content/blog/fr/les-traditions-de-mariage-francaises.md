@@ -21,7 +21,7 @@ Les traditions de mariage françaises se sont formées au fil des siècles, sous
 
 ## L’aspect légal : le mariage civil avant tout
 
-![Cérémonie de mariage civil en France. Agence Chance](/media/202601-001319-1280.webp)
+![Signature du registre de mariage à la mairie](/media/202601-001319-1280.webp)
 
 L’une des grandes particularités du mariage en France est la primauté absolue de la cérémonie civile sur la cérémonie religieuse. Elle remonte à la Révolution française, qui a instauré le mariage civil en 1792.
 
@@ -69,7 +69,7 @@ La journée suit un déroulement bien particulier, qui diffère de celui d’un 
 
 ### Le matin de la mariée
 
-![Préparatifs de la mariée en France. Agence Chance](/media/202601-1147-resized-1280.webp)
+![Coiffure et maquillage de la mariée avant la cérémonie](/media/202601-1147-resized-1280.webp)
 
 La matinée de la mariée est généralement plus calme que dans la tradition russe. Elle se prépare chez elle ou à l’hôtel, entourée de ses amies proches et d’une maquilleuse professionnelle. Les [coiffures de mariage](/fr/blog/info/coiffures-de-mariage/) à la française sont souvent naturelles et légèrement décoiffées, avec ce fameux chic français, loin des coiffures très structurées d’autres cultures.
 
@@ -83,7 +83,7 @@ Un petit cocktail est souvent organisé ensuite, parfois sur la place devant la 
 
 ### La cérémonie religieuse (facultative)
 
-![Mariage à l’église en France. Agence Chance](/media/202601-4016-resized-1280.webp)
+![Mariée à l’entrée de la chapelle d’un château](/media/202601-4016-resized-1280.webp)
 
 Si le couple se marie à l’église, la cérémonie a lieu en général quelques heures après la mairie. Une messe catholique peut durer une heure ou davantage. La mariée entre au bras de son père, qui la conduit jusqu’à l’autel et la « confie » au marié.
 
@@ -143,7 +143,7 @@ Présentées dans de petits sachets de tulle ou d’organza, elles sont remises 
 
 ## La famille et les témoins
 
-![Famille lors d’un mariage français. Agence Chance](/media/202601-1h2a7477-1280.webp)
+![Photo de famille avec les mariés dans un escalier, en noir et blanc](/media/202601-1h2a7477-1280.webp)
 
 La famille et les témoins occupent une place particulière dans les traditions françaises.
 
@@ -181,7 +181,7 @@ Les traditions continuent d’évoluer, entre respect du passé et goût de la n
 
 ### Le mélange des styles
 
-![Mariage franco-russe. Agence Chance](/media/202601-1h2a9511-1280.webp)
+![Bouchées au caviar sur un plateau d’argent lors d’un mariage franco-russe](/media/202601-1h2a9511-1280.webp)
 
 Les couples franco-russes créent souvent une synthèse unique des deux cultures. Une cérémonie officielle à la française, à la mairie, peut être suivie d’une réception plus animée et plus expansive, à la russe. Un [wedding planner](/fr/blog/info/pourquoi-faire-appel-a-un-organisateur-de-mariage/) spécialisé dans les mariages franco-russes vous aidera à tout réunir en harmonie.
 

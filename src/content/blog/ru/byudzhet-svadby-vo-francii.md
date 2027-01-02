@@ -1,7 +1,7 @@
 ---
 key: "byudzhet-svadby-vo-francii"
 title: "Бюджет свадьбы во Франции: полное руководство по планированию"
-metaTitle: "Бюджет свадьбы во Франции"
+metaTitle: "Бюджет свадьбы во Франции: 10 главных расходов"
 description: "Узнайте всё о бюджете свадьбы во Франции. Подробный разбор 10 основных статей расходов, советы по экономии и рекомендации профессионалов."
 date: "2025-05-21"
 updated: "2025-10-27"
@@ -33,7 +33,7 @@ legacyUrl: "/ru/blog/info/byudzhet-svadby-vo-francii/"
 
 ## Создание атмосферы: декор и развлечения в бюджете свадьбы
 
-![Бюджет свадьбы во Франции - Agence Chance](/media/202505-dizayn-bez-nazvaniya-76-1280.webp)
+![Молодожёны танцуют на каменной лестнице](/media/202505-dizayn-bez-nazvaniya-76-1280.webp)
 
 ### 4\. Декорация
 
@@ -61,7 +61,7 @@ legacyUrl: "/ru/blog/info/byudzhet-svadby-vo-francii/"
 
 ## Запечатление момента и логистика в бюджете свадьбы
 
-![Бюджет свадьбы во Франции - Agence Chance](/media/202505-dizayn-bez-nazvaniya-77-1280.webp)
+![Выездная свадебная церемония с подружками невесты](/media/202505-dizayn-bez-nazvaniya-77-1280.webp)
 
 ### 8\. Фотограф и видеограф
 
@@ -91,7 +91,7 @@ legacyUrl: "/ru/blog/info/byudzhet-svadby-vo-francii/"
 
 ## Как оптимизировать бюджет свадьбы?
 
-![Бюджет свадьбы во Франции - Agence Chance](/media/202505-dizayn-bez-nazvaniya-78-1280.webp)
+![Невеста с белым букетом](/media/202505-dizayn-bez-nazvaniya-78-1280.webp)
 
 На чем можно сэкономить?
 

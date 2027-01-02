@@ -9,6 +9,8 @@ const blog = defineCollection({
     title: z.string(),
     metaTitle: z.string(),
     description: z.string(),
+    /** for search engines, when it differs from the visible description */
+    metaDescription: z.string().optional(),
     date: z.string(),
     updated: z.string().optional(),
     cover: z.string().optional(),

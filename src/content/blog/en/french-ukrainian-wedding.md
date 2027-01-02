@@ -11,7 +11,7 @@ legacyUrl: "/en/blog/information/french-ukrainian-wedding/"
 
 A French-Ukrainian wedding is far more than the union of two people. It brings together two rich cultures, age-old traditions and different ideas of how to celebrate love. Every year, thousands of international couples get married in France, and their weddings combine the French art of living with the warmth of Slavic customs. How do you create a celebration that does justice to both? Here is everything you need to know.
 
-![French-Ukrainian wedding. Agence Chance](/media/202603-001332-1280.webp)
+![Exchange of rings before the mayor at a French-Ukrainian wedding](/media/202603-001332-1280.webp)
 
 ## The paperwork: a step to take seriously
 
@@ -33,7 +33,7 @@ The bread and salt welcome is one of the most touching moments of a Ukrainian we
 
 The ritual stands for prosperity, hospitality and the parents’ wishes for happiness. Bread represents abundance, while salt is a reminder that married life will also bring challenges to overcome together. French guests are usually very moved as they discover the meaning behind it.
 
-![Traditions at a French-Ukrainian wedding. Agence Chance](/media/202603-001138-1280.webp)
+![Newlyweds welcomed with a karavay, a Ukrainian wedding tradition](/media/202603-001138-1280.webp)
 
 ### Korovai, much more than bread
 
@@ -65,7 +65,7 @@ That is why a [bilingual wedding host](/en/wedding-host/) is so often the key to
 
 ## The menu: a happy marriage of two cuisines
 
-![Menu at a French-Ukrainian wedding. Agence Chance](/media/202603-001002-1280.webp)
+![Tray of savoury buns served at a French-Ukrainian wedding](/media/202603-001002-1280.webp)
 
 The wedding dinner is a wonderful opportunity to combine two cuisines. A well-planned menu can alternate French and Ukrainian dishes and take your guests on a culinary journey from Paris to Kyiv.
 
@@ -77,7 +77,7 @@ For dessert, place a French croquembouche next to a Ukrainian *korovai* and let 
 
 ## Why work with a specialist wedding planner?
 
-![French-Ukrainian wedding planning. Agence Chance](/media/202603-nz7-9929-1280.webp)
+![Reception room being prepared for a French-Ukrainian wedding](/media/202603-nz7-9929-1280.webp)
 
 A wedding between two cultures is a serious logistical undertaking, and it can quickly wear a couple out. Paperwork, vendors to coordinate, guests travelling from afar, two sets of traditions to combine: the scale of it can feel daunting.
 

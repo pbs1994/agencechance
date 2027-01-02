@@ -3,6 +3,7 @@ key: "svadebnye-pricheski"
 title: "Wedding hairstyles: trends and ideas for every bride"
 metaTitle: "Wedding hairstyles: trends and ideas for every bride"
 description: "Wedding hairstyle trends for 2025 for long, medium and short hair, the right accessories and practical tips for choosing the perfect style."
+metaDescription: "Wedding hairstyle ideas for long, medium and short hair, the right accessories and practical tips for choosing the perfect style for your wedding day."
 date: "2025-04-23"
 updated: "2026-01-28"
 cover: "202504-0694-resized"
@@ -115,7 +116,7 @@ The length of the day matters as well. Your hair has to look good from morning t
 
 ## Hairstyles for every season
 
-![Wedding hairstyle](/media/202504-dizayn-bez-nazvaniya-52-1280.webp)
+![Bride with a tiara and a wedding bouquet](/media/202504-dizayn-bez-nazvaniya-52-1280.webp)
 
 ### Spring
 

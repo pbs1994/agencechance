@@ -11,7 +11,7 @@ legacyUrl: "/fr/blog/info/mariage-franco-ukrainien/"
 
 Un mariage franco-ukrainien est bien plus que l’union de deux personnes. C’est la rencontre de deux cultures riches, de traditions anciennes et de deux façons de célébrer l’amour. Chaque année, des milliers de couples internationaux se marient en France, et leurs mariages associent l’art de vivre à la française à la chaleur des traditions slaves. Comment organiser une fête qui rende justice aux deux cultures ? Voici tout ce qu’il faut savoir.
 
-![Mariage franco-ukrainien. Agence Chance](/media/202603-001332-1280.webp)
+![Échange des alliances à la mairie lors d’un mariage franco-ukrainien](/media/202603-001332-1280.webp)
 
 ## Les démarches : une étape à prendre au sérieux
 
@@ -33,7 +33,7 @@ L’accueil au pain et au sel est l’un des moments les plus émouvants d’un 
 
 Ce rituel symbolise la prospérité, l’hospitalité et les vœux de bonheur des parents. Le pain évoque l’abondance ; le sel rappelle que la vie à deux comporte aussi des épreuves, à surmonter ensemble. Les invités français sont souvent très touchés en découvrant le sens de cette tradition.
 
-![Traditions d’un mariage franco-ukrainien. Agence Chance](/media/202603-001138-1280.webp)
+![Accueil des mariés avec le korovaï, tradition du mariage ukrainien](/media/202603-001138-1280.webp)
 
 ### Le korovaï, bien plus qu’un pain
 
@@ -65,7 +65,7 @@ C’est pourquoi un [animateur de mariage bilingue](/fr/animateur-de-mariage/) e
 
 ## Le menu : l’heureuse alliance de deux cuisines
 
-![Menu d’un mariage franco-ukrainien. Agence Chance](/media/202603-001002-1280.webp)
+![Petits pains garnis servis lors d’un mariage franco-ukrainien](/media/202603-001002-1280.webp)
 
 Le repas de mariage est une belle occasion de réunir deux cuisines. Un menu bien pensé peut alterner plats français et ukrainiens et faire voyager vos convives de Paris à Kyiv.
 
@@ -77,7 +77,7 @@ Au dessert, placez côte à côte une pièce montée et un *korovaï* : vos invi
 
 ## Pourquoi faire appel à un wedding planner spécialisé ?
 
-![Organisation d’un mariage franco-ukrainien. Agence Chance](/media/202603-nz7-9929-1280.webp)
+![Préparation de la salle de réception d’un mariage franco-ukrainien](/media/202603-nz7-9929-1280.webp)
 
 Un mariage entre deux cultures est un vrai défi logistique, qui peut vite épuiser les futurs mariés. Les papiers, les prestataires à coordonner, les invités venus de loin, les traditions à associer : l’ampleur de la tâche a de quoi impressionner.
 

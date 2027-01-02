@@ -1,0 +1,8 @@
+---
+/** Small line above a section. When the section has no other title it is the section's <h2>, with the same look.
+    The remaining props carry the parent's scoped-style attribute, so the parent's CSS still applies. */
+interface Props { text: string; heading?: boolean; [attr: string]: unknown }
+const { text, heading = false, ...rest } = Astro.props;
+const Tag = heading ? 'h2' : 'p';
+---
+<Tag {...rest} class:list={['eyebrow', 'eyebrow--rule', { 'eyebrow--h': heading }]}>{text}</Tag>

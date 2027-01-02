@@ -3,6 +3,7 @@ key: "svadebnye-pricheski"
 title: "Coiffures de mariage : tendances et idées pour toutes les mariées"
 metaTitle: "Coiffures de mariage : tendances et idées"
 description: "Les tendances 2025 des coiffures de mariage pour cheveux longs, mi-longs et courts, les accessoires et nos conseils pour choisir la coiffure idéale."
+metaDescription: "Coiffures de mariage pour cheveux longs, mi-longs et courts : tendances, accessoires et conseils pour choisir la coiffure idéale le jour J."
 date: "2025-04-23"
 updated: "2026-01-28"
 cover: "202504-0694-resized"
@@ -115,7 +116,7 @@ La durée de la journée a également son importance. Votre coiffure doit rester
 
 ## Une coiffure pour chaque saison
 
-![Coiffure de mariage](/media/202504-dizayn-bez-nazvaniya-52-1280.webp)
+![Mariée coiffée d’un diadème, un bouquet à la main](/media/202504-dizayn-bez-nazvaniya-52-1280.webp)
 
 ### Au printemps
 

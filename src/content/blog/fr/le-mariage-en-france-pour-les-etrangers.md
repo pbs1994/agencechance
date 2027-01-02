@@ -28,7 +28,7 @@ Mais « ouvert à tous » ne veut pas dire « sans conditions ». Les futurs ép
 
 La situation administrative du conjoint étranger est une question à part. En France, la liberté de se marier est un droit fondamental, protégé par la Constitution. Concrètement, même une personne présente avec un visa de tourisme peut se marier officiellement, à condition que l’union soit sincère et non fictive (« mariage blanc » ou « mariage gris »). Une réserve importante : le mariage ne donne pas automatiquement le droit de séjourner en France, et un visa de tourisme ne permet pas de s’y installer. Pour cela, il faut demander séparément, après le mariage, un visa de long séjour ou un titre de séjour « vie privée et familiale ».
 
-![Couple international se mariant en France](/media/202608-1h2a3845-1280.webp)
+![Couple international dans un escalier en colimaçon le jour de son mariage en France](/media/202608-1h2a3845-1280.webp)
 
 ## Faut-il habiter en France ? Domicile, résidence et exceptions
 
@@ -69,7 +69,7 @@ Il ne suffit pas d’apporter à la mairie un acte de naissance étranger. Le sy
 
 Si vous cherchez déjà un lieu, réfléchissez dès maintenant à la place de la partie officielle dans votre journée, et à l’aide précieuse d’un professionnel pour un mariage international. Nous en parlons en détail dans notre article [Pourquoi faire appel à un organisateur de mariage](/fr/blog/info/pourquoi-faire-appel-a-un-organisateur-de-mariage/) : il gère la logistique pour que les papiers ne prennent pas le pas sur la romance.
 
-![Jeunes mariés après leur mariage en France](/media/202608-1h2a8112-1280.webp)
+![Mariage civil en France, en noir et blanc](/media/202608-1h2a8112-1280.webp)
 
 ## Apostille, traduction, certificat de coutume et certificat de célibat
 
@@ -105,7 +105,7 @@ Le but de cette procédure est historique : permettre à toute personne ayant co
 
 **L’audition préalable.** Pour les couples internationaux, il y a presque toujours une étape de plus. L’officier d’état civil peut vous entendre, ensemble ou séparément, pour s’assurer que votre intention de vous marier est sincère. Cette mesure, instaurée par une loi de 2003, est particulièrement fréquente pour les mariages mixtes. Elle n’a pas lieu si elle est manifestement inutile. En cas de soupçon de mariage fictif, le dossier peut être transmis au procureur de la République, qui peut suspendre la procédure de 15 jours à un mois, avec prolongation possible. Un dossier honnête et complet est donc dans votre intérêt.
 
-![Cérémonie de mariage civil en France](/media/202608-001340-1280.webp)
+![Couple devant l’officier d’état civil lors d’un mariage en France](/media/202608-001340-1280.webp)
 
 ## Un interprète à la cérémonie
 
@@ -141,7 +141,7 @@ Les frais concernent la préparation des documents :
 
 Le total varie beaucoup selon votre nationalité et l’origine des documents, mais il faut généralement compter quelques centaines d’euros pour toute la partie administrative. Rien de comparable avec le coût de la fête elle-même, et c’est là que commence le plus agréable.
 
-![Fête de mariage en France](/media/202608-4144-resized-1280.webp)
+![Couple lors d’une cérémonie dans une chapelle aux boiseries en France](/media/202608-4144-resized-1280.webp)
 
 ## Mariage officiel ou cérémonie symbolique : que choisir ?
 

@@ -37,7 +37,7 @@ Les cadeaux sont plutôt pratiques et chaleureux : linge de lit, serviettes, tex
 
 ### Noces de cuir (3 ans)
 
-![Troisième anniversaire de mariage. Agence Chance](/media/202507-dizayn-bez-nazvaniya-3-1280.webp)
+![Jeune couple sur une terrasse en bois, trois ans de mariage](/media/202507-dizayn-bez-nazvaniya-3-1280.webp)
 
 Le troisième anniversaire est celui du cuir, à la fois souple et résistant. Vous avez appris à vous adapter l’un à l’autre tout en gardant une relation solide.
 
@@ -83,7 +83,7 @@ On le fête souvent par un dîner élégant, en sortant la plus belle vaisselle.
 
 ### Noces de rose (10 ans)
 
-![Dixième anniversaire de mariage. Agence Chance](/media/202507-dizayn-bez-nazvaniya-2-1280.webp)
+![Couple sur une plage, dix ans de mariage](/media/202507-dizayn-bez-nazvaniya-2-1280.webp)
 
 Le dixième anniversaire est celui de la rose, symbole d’amour, de beauté et de tendresse. Après dix ans, vos sentiments ont non seulement duré, mais se sont épanouis.
 
@@ -127,7 +127,7 @@ En France, on fête souvent cette date par un beau dîner, accompagné d’un vi
 
 ### Noces d’or (50 ans)
 
-![Noces d’or. Agence Chance](/media/202507-dizayn-bez-nazvaniya-1-1280.webp)
+![Couple âgé enlacé pour ses noces d’or](/media/202507-dizayn-bez-nazvaniya-1-1280.webp)
 
 Cinquante ans de mariage : voici les noces d’or, l’anniversaire le plus vénéré. L’or symbolise la valeur suprême, la constance et la noblesse. Un demi-siècle à deux est une véritable prouesse d’amour et de fidélité, digne d’admiration et d’un profond respect.
 

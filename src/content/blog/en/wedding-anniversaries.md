@@ -37,7 +37,7 @@ Gifts are usually practical and cosy: bed linen, towels and other textiles for t
 
 ### Leather wedding (3 years)
 
-![Third wedding anniversary. Agence Chance](/media/202507-dizayn-bez-nazvaniya-3-1280.webp)
+![Young couple on a wooden terrace, third wedding anniversary](/media/202507-dizayn-bez-nazvaniya-3-1280.webp)
 
 The third anniversary is the leather wedding. Leather is both supple and strong. By this time, you have learned to adapt to each other while keeping the relationship solid.
 
@@ -83,7 +83,7 @@ The celebration often includes an elegant dinner served on the best china.
 
 ### Rose wedding (10 years)
 
-![Tenth wedding anniversary. Agence Chance](/media/202507-dizayn-bez-nazvaniya-2-1280.webp)
+![Couple walking on a beach, tenth wedding anniversary](/media/202507-dizayn-bez-nazvaniya-2-1280.webp)
 
 The tenth anniversary is the rose, or pink, wedding. The rose symbolises love, beauty and tenderness. Ten years on, your feelings have not only lasted but blossomed.
 
@@ -127,7 +127,7 @@ In France, it is often marked by a festive dinner with red wine from the region 
 
 ### Golden wedding (50 years)
 
-![Golden wedding anniversary. Agence Chance](/media/202507-dizayn-bez-nazvaniya-1-1280.webp)
+![Elderly couple embracing on their golden wedding anniversary](/media/202507-dizayn-bez-nazvaniya-1-1280.webp)
 
 Fifty years of marriage is the golden wedding, the most revered anniversary of all. Gold symbolises the highest value, constancy and nobility. Half a century together is a real achievement of love and devotion, worthy of admiration and deep respect.
 

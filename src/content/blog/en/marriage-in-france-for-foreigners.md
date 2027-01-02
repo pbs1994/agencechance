@@ -28,7 +28,7 @@ But “open to everyone” does not mean “without conditions”. You must meet
 
 The immigration status of a foreign partner is a separate question. In France, the right to marry is a fundamental constitutional right. In practice, this means that even someone in the country on a tourist visa can legally marry, provided the relationship is genuine and not a sham (*mariage blanc* or *mariage gris*). One important caveat: marriage does not automatically give you the right to live in France, and a tourist visa does not let you settle there. For that, you have to apply separately after the wedding for a long-stay visa or a residence permit (*vie privée et familiale*).
 
-![International couple getting married in France](/media/202608-1h2a3845-1280.webp)
+![International couple on a spiral staircase on their wedding day in France](/media/202608-1h2a3845-1280.webp)
 
 ## Do you have to live in France? Domicile, residence and the exceptions
 
@@ -69,7 +69,7 @@ A foreign birth certificate cannot simply be handed in as it is. The French syst
 
 If you are already looking at venues, think early about how the official part will fit into the day, and why a professional planner is such a help at an international wedding. We cover this in detail in our article on [why you need a wedding planner](/en/blog/information/why-is-a-wedding-planner-needed/): a planner organises the logistics so that the paperwork doesn’t get in the way of the romance.
 
-![Newlyweds after their wedding in France](/media/202608-1h2a8112-1280.webp)
+![Civil wedding ceremony in France, in black and white](/media/202608-1h2a8112-1280.webp)
 
 ## Apostille, translation, certificat de coutume and certificat de célibat
 
@@ -105,7 +105,7 @@ The purpose is historical: to give anyone who knows of an obstacle to the marria
 
 **The preliminary interview (*audition*).** For international couples, there is almost always one more step. The registrar (*officier d’état civil*) may interview you, together or separately, to make sure that your intention to marry is genuine. This measure, introduced by a 2003 law, is used particularly often for mixed marriages. It is waived if it is clearly unnecessary. If the authorities suspect a sham marriage, the case can be referred to the public prosecutor, who may suspend the procedure for between 15 days and a month, with the possibility of an extension. An honest and complete file is therefore in your own interest.
 
-![Civil marriage ceremony in France](/media/202608-001340-1280.webp)
+![Couple before the mayor at a civil wedding ceremony in France](/media/202608-001340-1280.webp)
 
 ## An interpreter at the ceremony
 
@@ -141,7 +141,7 @@ The costs come from preparing the documents:
 
 The total varies a lot depending on your nationality and where your documents come from, but the administrative side generally comes to a few hundred euros. That is nothing compared with the cost of the celebration itself, and this is where the most enjoyable part of the planning begins.
 
-![Wedding celebration in France](/media/202608-4144-resized-1280.webp)
+![Couple at a symbolic ceremony in a wood-panelled chapel in France](/media/202608-4144-resized-1280.webp)
 
 ## Official registration or symbolic ceremony: which to choose?
 

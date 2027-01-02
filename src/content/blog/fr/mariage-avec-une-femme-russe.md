@@ -35,7 +35,7 @@ Beaucoup de couples franco-russes parlent les deux langues à la maison. C’est
 
 ## Les démarches : comment se marier en France
 
-![Mariage franco-russe en France. Agence Chance](/media/202601-1h2a8112-1280.webp)
+![Cérémonie civile d’un couple franco-russe, en noir et blanc](/media/202601-1h2a8112-1280.webp)
 
 Pour épouser une ressortissante russe en France, il faut respecter certaines procédures. La loi française exige plusieurs documents et étapes.
 
@@ -109,7 +109,7 @@ Il implique aussi des devoirs : respecter la loi française, renouveler à temps
 
 ## Un mariage franco-russe : réunir deux traditions
 
-![Mariage franco-russe. Agence Chance](/media/202601-4144-resized-1280.webp)
+![Couple franco-russe pendant une cérémonie dans une chapelle aux boiseries](/media/202601-4144-resized-1280.webp)
 
 La particularité des mariages franco-russes est de puiser dans les traditions des deux cultures. La fête n’en est que plus riche et plus mémorable.
 
@@ -133,7 +133,7 @@ Pour le menu, associez la gastronomie française à quelques plats russes tradit
 
 ## La vie en France après le mariage
 
-![Couple franco-russe en France. Agence Chance](/media/202601-1h2a4140-retouched-1280.webp)
+![Jeunes mariés courant entre les colonnes du Palais-Royal à Paris](/media/202601-1h2a4140-retouched-1280.webp)
 
 Après le mariage commence la vie à deux en France, avec ses joies et ses défis.
 

@@ -1,14 +1,17 @@
 ---
 import { getMedia, srcset, src } from '../lib/media';
+import { photoAlt, langOfPath } from '../lib/alts';
 interface Props {
   base: string;
+  /** used only when src/data/photo-alts.json has no description of this photo */
   alt?: string;
   sizes?: string;
   eager?: boolean;
   class?: string;
   position?: string;
 }
-const { base, alt = '', sizes = '100vw', eager = false, class: cls } = Astro.props;
+const { base, sizes = '100vw', eager = false, class: cls } = Astro.props;
+const alt = photoAlt(base, langOfPath(Astro.url.pathname)) ?? Astro.props.alt ?? '';
 const m = getMedia(base);
 const position = Astro.props.position ?? m.focus;
 const h = Math.round((m.h / m.w) * Math.min(m.w, 1920));

@@ -148,9 +148,9 @@ const venues: Venue[] = [
       },
     },
     meta: {
-      fr: { title: 'Lieu de mariage Château d’Aveny | Agence Chance', description: 'Lieu de mariage Château d’Aveny : un domaine historique avec hébergement hôtelier pour tous vos invités, idéal pour un week-end de mariage en France.' },
-      en: { title: 'Wedding venue Château d’Aveny | Agence Chance', description: 'Wedding venue Château d’Aveny: a historic château estate with hotel accommodation for all your guests, ideal for a wedding weekend in France.' },
-      ru: { title: 'Свадебная площадка Château d’Aveny | Agence Chance', description: 'Свадебная площадка Château d’Aveny: историческое поместье с гостиничным размещением для всех гостей — идеально для свадебного уикенда во Франции.' },
+      fr: { title: 'Mariage au Château d’Aveny, Normandie', description: 'Mariage au Château d’Aveny, en Normandie : château du XVIIIe siècle à 1 h 30 de Paris, près de Giverny, jusqu’à 200 invités et 94 couchages sur place.' },
+      en: { title: 'Château d’Aveny Wedding Venue, Normandy', description: 'Wedding at Château d’Aveny in Normandy: an 18th-century château 1h30 from Paris and 30 minutes from Giverny, for up to 200 guests, 94 of them staying on site.' },
+      ru: { title: 'Свадьба в Château d’Aveny, Нормандия', description: 'Свадьба в Château d’Aveny в Нормандии: замок XVIII века в 1,5 часа от Парижа, рядом с Живерни, до 200 гостей и 94 спальных места на территории.' },
     },
   },
 ];

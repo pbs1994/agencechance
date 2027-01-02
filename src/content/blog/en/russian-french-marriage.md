@@ -31,7 +31,7 @@ Our job is to find the balance between these expectations and create a celebrati
 
 ### Two faces of love: French and Russian traditions
 
-![French-Russian wedding. Agence Chance](/media/202505-dizayn-bez-nazvaniya-69-1280.webp)
+![Couple at the foot of the Eiffel Tower](/media/202505-dizayn-bez-nazvaniya-69-1280.webp)
 
 Let’s look more closely at the traditions that make mixed weddings so rich.
 
@@ -66,7 +66,7 @@ If you marry in Russia, the French partner provides a similar set of documents, 
 
 ### Cultural differences: how to combine traditions in harmony
 
-![French-Russian wedding traditions. Agence Chance](/media/202505-dizayn-bez-nazvaniya-70-1280.webp)
+![Wedding rings on a lace cushion](/media/202505-dizayn-bez-nazvaniya-70-1280.webp)
 
 Beyond the paperwork, a French-Russian wedding is a fascinating meeting of cultures. French traditions tend to be more restrained, while Russian celebrations often last several days and bring together a large number of guests. Attitudes to gifts differ too: wedding lists are popular in France, while in Russia it is customary to give money, which is considered practical.
 
@@ -108,7 +108,7 @@ We prepare bilingual programmes, arrange discreet interpreters for the important
 
 ## Agence Chance: your partner for a wedding without borders
 
-![French-Russian wedding planning. Agence Chance](/media/202505-dizayn-bez-nazvaniya-71-1280.webp)
+![Couple walking under autumn trees](/media/202505-dizayn-bez-nazvaniya-71-1280.webp)
 
 Agence Chance specialises in supporting French-Russian and international couples. Our strength is a thorough knowledge of the administrative and cultural particularities of both countries. We are with you at every stage, from the paperwork to the reception in France.
 

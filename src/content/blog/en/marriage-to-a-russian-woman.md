@@ -35,7 +35,7 @@ Many French-Russian couples speak both languages at home. This is especially val
 
 ## The administrative steps: how to get married in France
 
-![French-Russian marriage in France. Agence Chance](/media/202601-1h2a8112-1280.webp)
+![Civil ceremony of a French-Russian couple, in black and white](/media/202601-1h2a8112-1280.webp)
 
 To marry a Russian citizen in France, you need to follow certain procedures. French law requires a number of documents and steps.
 
@@ -109,7 +109,7 @@ There are responsibilities too: complying with French law, renewing the residenc
 
 ## The wedding: combining two traditions
 
-![French-Russian wedding. Agence Chance](/media/202601-4144-resized-1280.webp)
+![French-Russian couple at a ceremony in a wood-panelled chapel](/media/202601-4144-resized-1280.webp)
 
 What makes French-Russian weddings special is that they draw on the traditions of both cultures. The result is a rich and memorable celebration.
 
@@ -133,7 +133,7 @@ For the menu, combine fine French cuisine with a few traditional Russian dishes.
 
 ## Life in France after the wedding
 
-![French-Russian couple in France. Agence Chance](/media/202601-1h2a4140-retouched-1280.webp)
+![Newlyweds running between the columns of the Palais-Royal in Paris](/media/202601-1h2a4140-retouched-1280.webp)
 
 After the wedding, your life together in France begins, with its own joys and challenges.
 

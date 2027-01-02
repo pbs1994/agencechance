@@ -3,6 +3,7 @@ key: "svidetel-na-svadbe"
 title: "Témoin de mariage : le guide complet du rôle et des préparatifs"
 metaTitle: "Témoin de mariage : rôle, missions et préparatifs"
 description: "Quel est le rôle d’un témoin de mariage ? Ses missions avant et pendant le jour J, de la signature à la mairie au discours, et nos conseils pour bien se préparer."
+metaDescription: "Témoin de mariage : ses missions avant et pendant le jour J, de la signature à la mairie au discours, et nos conseils pour bien se préparer."
 date: "2025-08-14"
 updated: "2025-10-27"
 cover: "202504-img-6357"
@@ -27,7 +28,7 @@ Dans la tradition américaine, le « best man » et la « maid of honor » ont u
 
 ## Comment choisir ses témoins
 
-![Témoin de mariage. Agence Chance](/media/202508-russkie-na-mavrikii-10-1280.webp)
+![Jeunes mariés et leurs témoins dans un jardin](/media/202508-russkie-na-mavrikii-10-1280.webp)
 
 Le choix des témoins est une décision importante. Les mariés se tournent souvent vers des amis ou des proches célibataires, mais aujourd’hui, tout le monde peut être témoin, y compris les personnes mariées ou divorcées.
 
@@ -82,7 +83,7 @@ Pendant le « rachat », elle organise les épreuves du marié et de ses amis, e
 
 ## Les deux témoins : un travail d’équipe
 
-![Témoins de mariage. Agence Chance](/media/202508-russkie-na-mavrikii-11-1280.webp)
+![La mariée enlace son témoin](/media/202508-russkie-na-mavrikii-11-1280.webp)
 
 Les témoins forment une équipe au service d’une journée réussie. Ils se coordonnent, veillent au bon déroulement du programme et se tiennent prêts à gérer les imprévus.
 
@@ -112,7 +113,7 @@ Les superstitions, elles, sont nombreuses. On dit par exemple qu’un témoin ne
 
 ## Les témoins à l’église
 
-![Témoin lors d’une cérémonie de mariage. Agence Chance](/media/202508-russkie-na-mavrikii-12-1280.webp)
+![Témoins tenant les couronnes au-dessus des mariés lors d’un mariage orthodoxe](/media/202508-russkie-na-mavrikii-12-1280.webp)
 
 Si une cérémonie religieuse suit le passage à la mairie, les témoins y jouent aussi un rôle important. Lors d’un mariage orthodoxe, ils tiennent les couronnes au-dessus de la tête des mariés : un grand honneur et une vraie responsabilité.
 

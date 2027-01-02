@@ -33,7 +33,7 @@ La France est le pays du vin, et une belle sélection peut devenir l’un des pl
 
 ## Créer l’ambiance : décoration et animation
 
-![Budget d’un mariage en France. Agence Chance](/media/202505-dizayn-bez-nazvaniya-76-1280.webp)
+![Jeunes mariés dansant sur un escalier de pierre](/media/202505-dizayn-bez-nazvaniya-76-1280.webp)
 
 ### 4\. La décoration
 
@@ -61,7 +61,7 @@ Pour un mariage international, cette dépense prend tout son sens. Un profession
 
 ## Souvenirs et logistique
 
-![Budget d’un mariage en France. Agence Chance](/media/202505-dizayn-bez-nazvaniya-77-1280.webp)
+![Cérémonie de mariage en plein air avec les demoiselles d’honneur](/media/202505-dizayn-bez-nazvaniya-77-1280.webp)
 
 ### 8\. Le photographe et le vidéaste
 
@@ -91,7 +91,7 @@ Au total, même un mariage modeste coûte à partir de 15 000 €. Pour voir ven
 
 ## Comment optimiser son budget ?
 
-![Budget d’un mariage en France. Agence Chance](/media/202505-dizayn-bez-nazvaniya-78-1280.webp)
+![Mariée tenant un bouquet blanc](/media/202505-dizayn-bez-nazvaniya-78-1280.webp)
 
 Où peut-on économiser ?
 

@@ -5,8 +5,8 @@ export type Lang = (typeof LANGS)[number];
 export type T<V = string> = Record<Lang, V>;
 
 export const LANG_NAME: T = { en: 'English', fr: 'Français', ru: 'Русский' };
-export const LOCALE: T = { fr: 'fr_FR', en: 'en_US', ru: 'ru_RU' };
-export const HTML_LANG: T = { fr: 'fr-FR', en: 'en-US', ru: 'ru-RU' };
+export const LOCALE: T = { fr: 'fr_FR', en: 'en_GB', ru: 'ru_RU' };
+export const HTML_LANG: T = { fr: 'fr-FR', en: 'en-GB', ru: 'ru-RU' };
 
 /** Every non-blog page of the site, with its URL per language (legacy URLs kept unless redirected). */
 export const ROUTES = {

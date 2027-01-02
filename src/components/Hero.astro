@@ -20,6 +20,8 @@ interface Props {
   mobilePosition?: string;
 }
 const { image, video = false, eyebrow, title, lead, cta, cta2, position, size = 'full', scrollLabel, links, align, mobileImage, mobilePosition } = Astro.props;
+// The small brand line above the title sits outside the <h1>, which keeps only the page's subject.
+const [, brand, line] = title.match(/^<span class="hero__brand">(Agence Chance)<\/span> <span class="hero__line">(.*)<\/span>$/) ?? [];
 ---
 <section class:list={['hero', `hero--${size}`, { 'hero--center': align === 'center' }, 'on-dark']}>
   <div class="hero__media" style={mobilePosition ? `--mpos:${mobilePosition}` : undefined}>
@@ -47,7 +49,12 @@ const { image, video = false, eyebrow, title, lead, cta, cta2, position, size = 
   <div class="hero__veil" aria-hidden="true"></div>
   <div class="hero__content wrap">
     {eyebrow && <p class="eyebrow eyebrow--rule hero__eyebrow">{eyebrow}</p>}
-    <h1 class="hero__title" set:html={title} />
+    {brand ? (
+      <div class="hero__title">
+        <p class="hero__brand">{brand}</p>
+        <h1 class="hero__line" set:html={line} />
+      </div>
+    ) : <h1 class="hero__title" set:html={title} />}
     {lead && <p class="hero__lead">{lead}</p>}
     {(cta || cta2) && (
       <div class="actions">
@@ -81,12 +88,15 @@ const { image, video = false, eyebrow, title, lead, cta, cta2, position, size = 
   .hero__content { position: relative; padding-bottom: clamp(5rem, 12vh, 9rem); padding-top: 9rem; }
   .hero__eyebrow { color: rgba(255, 255, 255, 0.85) !important; animation: rise 1.4s var(--ease) 0.2s both; }
   .hero__title {
+    font-family: var(--font-display);
     max-width: 15ch;
     font-size: var(--fs-display);
     font-weight: 300;
     line-height: 1;
     animation: rise 1.6s var(--ease) 0.35s both;
   }
+  h1.hero__line { font: inherit; letter-spacing: inherit; }
+  p.hero__brand { margin-top: 0; }
   .hero__title :global(em) { font-style: normal; color: inherit; }
   .hero__lead { max-width: 34rem; margin-top: 2rem; font-size: 1.02rem; line-height: 1.75; color: rgba(255, 255, 255, 0.88); animation: rise 1.6s var(--ease) 0.5s both; }
   .hero .actions { animation: rise 1.6s var(--ease) 0.65s both; }

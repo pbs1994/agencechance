@@ -60,9 +60,9 @@ const video = { en: 'Video presentation', fr: 'Présentation vidéo', ru: 'Ви�
 
 export const francoRussian: PageData = {
   meta: {
-    en: { title: 'Franco-Russian wedding in France | Agence Chance', description: 'Franco-Russian and multicultural weddings in France: French art de vivre, Slavic traditions, a multilingual wedding host and vendors who speak French, English and Russian.' },
-    fr: { title: 'Mariage franco-russe en France | Agence Chance', description: 'Mariages franco-russes et multiculturels en France : art de vivre à la française, traditions slaves, maître de cérémonie et prestataires en français, anglais et russe.' },
-    ru: { title: 'Франко-русская свадьба во Франции | Agence Chance', description: 'Франко-русские и мультикультурные свадьбы во Франции: французский art de vivre, славянские традиции, ведущий и подрядчики, говорящие на французском, английском и русском.' },
+    fr: { title: 'Mariage franco-russe en France : organisation', description: 'Organisation de mariage franco-russe en France : art de vivre à la française, traditions slaves, maître de cérémonie et prestataires multilingues.' },
+    en: { title: 'Franco-Russian Wedding in France', description: 'Franco-Russian wedding in France: French art de vivre, Slavic traditions, a multilingual host and vendors who speak French, English and Russian.' },
+    ru: { title: 'Франко-русская свадьба во Франции под ключ', description: 'Франко-русская свадьба во Франции: французский стиль, славянские традиции, ведущий на трёх языках и подрядчики, которые говорят по-русски.' },
   },
   image: 'fr-ru-hero-3',
   hero: {

@@ -1,13 +1,16 @@
 ---
 import Img from './Img.astro';
+import Eyebrow from './Eyebrow.astro';
 import Reviews from './Reviews.astro';
 import ContactBlock from './ContactBlock.astro';
 import type { Block } from '../lib/blocks';
 import { src } from '../lib/media';
+import { photoAlt } from '../lib/alts';
+import { faqSchema, videoSchema } from '../lib/schema';
 import type { Lang } from '../i18n';
 
-interface Props { blocks: Block[]; lang: Lang }
-const { blocks, lang } = Astro.props;
+interface Props { blocks: Block[]; lang: Lang; /** what the page is about, for the video description */ name?: string }
+const { blocks, lang, name = 'Agence Chance' } = Astro.props;
 const tone = (t?: string) => (t ? `section--${t}` : '');
 const roman = ['I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX', 'X', 'XI', 'XII'];
 const ytId = (u: string) => u.match(/(?:youtu\.be\/|v=|embed\/)([\w-]{11})/)?.[1] ?? '';
@@ -23,6 +26,7 @@ const ICONS: Record<string, string> = {
   euro: '<circle cx="20" cy="20" r="14" /><path d="M25.5 15.2A7 7 0 1 0 25.5 24.8M11.8 18.4h9.4M11.8 21.6h9.4" />',
   calendar: '<rect x="7" y="10" width="26" height="24" rx="1.5" /><path d="M7 16h26M14 6.5v7M26 6.5v7M13 22h.01M20 22h.01M27 22h.01M13 28h.01M20 28h.01M27 28h.01" />',
 };
+const videoName = (poster?: string) => photoAlt(poster, lang) ?? `${{ fr: 'Vidéo', en: 'Video', ru: 'Видео' }[lang]}: ${name}`.replace(': ', lang === 'fr' ? ' : ' : ': ');
 const playLabel = { fr: 'Lire la vidéo', en: 'Play video', ru: 'Смотреть видео' }[lang];
 ---
 {blocks.map((b) => {
@@ -181,7 +185,7 @@ const playLabel = { fr: 'Lire la vidéo', en: 'Play video', ru: 'Смотрет�
           <div class="wrap">
             {(b.title || b.eyebrow) && (
               <header class="blk-head reveal">
-                {b.eyebrow && <p class="eyebrow eyebrow--rule">{b.eyebrow}</p>}
+                {b.eyebrow && <Eyebrow text={b.eyebrow} heading={!b.title} />}
                 {b.title && <h2 class="h2" set:html={b.title} />}
                 {b.lead && <p class="blk-head__lead">{b.lead}</p>}
               </header>
@@ -232,7 +236,7 @@ const playLabel = { fr: 'Lire la vidéo', en: 'Play video', ru: 'Смотрет�
           <div class="wrap">
             {(b.title || b.eyebrow) && (
               <header class="blk-head center reveal">
-                {b.eyebrow && <p class="eyebrow eyebrow--rule">{b.eyebrow}</p>}
+                {b.eyebrow && <Eyebrow text={b.eyebrow} heading={!b.title} />}
                 {b.title && <h2 class="h2" set:html={b.title} />}
               </header>
             )}
@@ -254,18 +258,19 @@ const playLabel = { fr: 'Lire la vidéo', en: 'Play video', ru: 'Смотрет�
           <div class="wrap">
             {(b.title || b.eyebrow) && (
               <header class:list={['blk-head center reveal', { 'blk-head--eyebrow': !b.title }]}>
-                {b.eyebrow && <p class="eyebrow eyebrow--rule">{b.eyebrow}</p>}
+                {b.eyebrow && <Eyebrow text={b.eyebrow} heading={!b.title} />}
                 {b.title && (b.h1 ? <h1 class="h1" set:html={b.title} /> : <h2 class="h2" set:html={b.title} />)}
               </header>
             )}
             <div class="blk-video reveal">
               <button class="blk-video__btn" type="button" data-yt={ytId(b.youtube)} aria-label={playLabel}>
-                <img src={b.poster ? src(b.poster, 1920) : `https://i.ytimg.com/vi/${ytId(b.youtube)}/maxresdefault.jpg`} alt="" loading="lazy" />
+                <img src={b.poster ? src(b.poster, 1920) : `https://i.ytimg.com/vi/${ytId(b.youtube)}/maxresdefault.jpg`} alt={videoName(b.poster)} loading="lazy" />
                 <span class="blk-video__play" aria-hidden="true"></span>
               </button>
             </div>
             {b.credit && <p class="caption center">{b.credit}</p>}
           </div>
+          {videoSchema(ytId(b.youtube), '', lang) && <script type="application/ld+json" set:html={JSON.stringify(videoSchema(ytId(b.youtube), videoName(b.poster), lang, b.poster && src(b.poster, 1920)))} />}
         </section>
       );
 
@@ -275,7 +280,7 @@ const playLabel = { fr: 'Lire la vidéo', en: 'Play video', ru: 'Смотрет�
           <div class="wrap">
             <header class="blk-car__head reveal">
               <div>
-                {b.eyebrow && <p class="eyebrow eyebrow--rule">{b.eyebrow}</p>}
+                {b.eyebrow && <Eyebrow text={b.eyebrow} heading={!b.title} />}
                 {b.title && <h2 class="h2" set:html={b.title} />}
               </div>
               <div class="blk-car__nav">
@@ -324,7 +329,7 @@ const playLabel = { fr: 'Lire la vidéo', en: 'Play video', ru: 'Смотрет�
         <section class:list={['section', tone(b.tone)]}>
           <div class="wrap">
             <header class:list={['blk-head center reveal', { 'blk-head--eyebrow': !b.title }]}>
-              {b.eyebrow && <p class="eyebrow eyebrow--rule">{b.eyebrow}</p>}
+              {b.eyebrow && <Eyebrow text={b.eyebrow} heading={!b.title} />}
               {b.title && <h2 class="h2" set:html={b.title} />}
             </header>
             <ul class="blk-icons">
@@ -353,7 +358,7 @@ const playLabel = { fr: 'Lire la vidéo', en: 'Play video', ru: 'Смотрет�
     case 'cta':
       return (
         <section class="blk-cta on-dark">
-          <div class="blk-cta__media"><Img base={b.image} alt="" sizes="(max-width: 760px) 135vh, 100vw" position={b.position} /></div>
+          <div class="blk-cta__media"><Img base={b.image} sizes="(max-width: 760px) 135vh, 100vw" position={b.position} /></div>
           <div class="blk-cta__veil"></div>
           <div class="wrap wrap--text center blk-cta__body reveal">
             {b.eyebrow && <p class="eyebrow eyebrow--rule">{b.eyebrow}</p>}
@@ -379,7 +384,7 @@ const playLabel = { fr: 'Lire la vidéo', en: 'Play video', ru: 'Смотрет�
       const tiles = (
         <>
           <header class="blk-head center reveal">
-            {b.eyebrow && <p class="eyebrow eyebrow--rule">{b.eyebrow}</p>}
+            {b.eyebrow && <Eyebrow text={b.eyebrow} heading={!b.title} />}
             {b.title && <h2 class="h2" set:html={b.title} />}
           </header>
           <ul class:list={['blk-pil__tiles', b.cols === 3 && 'blk-pil__tiles--3']}>
@@ -432,7 +437,7 @@ const playLabel = { fr: 'Lire la vidéo', en: 'Play video', ru: 'Смотрет�
         <section class:list={['section', tone(b.tone), 'blk-why']}>
           <div class="wrap">
             <header class="blk-head center reveal">
-              {b.eyebrow && <p class="eyebrow eyebrow--rule">{b.eyebrow}</p>}
+              {b.eyebrow && <Eyebrow text={b.eyebrow} heading={!b.title} />}
               {b.title && <h2 class="h2" set:html={b.title} />}
             </header>
             <ul class="blk-why__grid">
@@ -480,10 +485,7 @@ const playLabel = { fr: 'Lire la vidéo', en: 'Play video', ru: 'Смотрет�
               ))}
             </div>
           </div>
-          <script type="application/ld+json" set:html={JSON.stringify({
-            '@context': 'https://schema.org', '@type': 'FAQPage',
-            mainEntity: b.items.map((it) => ({ '@type': 'Question', name: it.q.replace(/<[^>]+>/g, ''), acceptedAnswer: { '@type': 'Answer', text: it.a.replace(/<\/(p|li)>/g, ' ').replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim() } })),
-          })} />
+          <script type="application/ld+json" set:html={JSON.stringify(faqSchema(b.items))} />
         </section>
       );
 

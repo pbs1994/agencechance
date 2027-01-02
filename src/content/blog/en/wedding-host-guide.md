@@ -27,7 +27,7 @@ A professional host knows that the job goes far beyond announcing the programme.
 
 ## Hosting styles: which one suits your wedding?
 
-![Wedding host with guests. Agence Chance](/media/202512-01044-1280.webp)
+![Wedding host and guests raising a toast at a flower-decked table](/media/202512-01044-1280.webp)
 
 Before you choose a host, take a close look at their style and make sure it suits your wedding and your guests. Every professional has their own approach, and knowing the differences will help you decide.
 
@@ -53,7 +53,7 @@ Packages are especially good value if you are planning a full dinner with plenty
 
 ## What makes hosting for French and Russian-speaking couples special
 
-![Bilingual wedding host. Agence Chance](/media/202512-01034-1280.webp)
+![Bilingual wedding host leading a ceremony in a château chapel](/media/202512-01034-1280.webp)
 
 A host who specialises in international weddings needs a rare combination of skills. Cultural knowledge comes first: they must understand the traditions of both sides and be able to explain them to guests from different countries.
 

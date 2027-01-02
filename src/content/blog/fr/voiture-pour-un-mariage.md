@@ -37,7 +37,7 @@ Le choix dépend du style du mariage, de votre budget et de vos goûts. Voici le
 
 ### Les voitures anciennes et de collection
 
-![Citroën Traction ancienne pour un mariage. Agence Chance](/media/202601-citroen-traction-11b-1956-2-920.webp)
+![Citroën Traction 11B de 1956, voiture ancienne pour un mariage](/media/202601-citroen-traction-11b-1956-2-920.webp)
 
 Les classiques sont indémodables. Les voitures des années 1950 à 1970 créent une ambiance romantique et nostalgique. Parmi les modèles les plus appréciés : Rolls-Royce Silver Cloud, Jaguar Type E, Mercedes-Benz 280 SE, Citroën DS ou, dans un esprit plus espiègle, la Coccinelle de Volkswagen.
 
@@ -47,7 +47,7 @@ Une voiture ancienne convient particulièrement à un mariage classique, à un [
 
 ### Les limousines et berlines de prestige
 
-![Voiture de prestige pour un mariage. Agence Chance](/media/202601-image0-1-1179.webp)
+![Rolls-Royce de mariage devant un palace](/media/202601-image0-1-1179.webp)
 
 C’est le grand classique du mariage chic. La limousine évoque la fête, le prestige et le confort. Vous avez le choix entre la limousine allongée (Chrysler, Lincoln), la berline haut de gamme (Mercedes Classe S, BMW Série 7) et le grand SUV (Range Rover, Cadillac Escalade).
 
@@ -57,7 +57,7 @@ La limousine s’accorde à presque tous les styles, du plus classique au plus g
 
 ### Les voitures de sport
 
-![Voiture de sport pour un mariage. Agence Chance](/media/202601-whatsapp-image-2025-10-21-at-12-30-50-1280.webp)
+![Cabriolet sportif gris pour un mariage](/media/202601-whatsapp-image-2025-10-21-at-12-30-50-1280.webp)
 
 Pour les couples qui aiment la vitesse et la modernité, la voiture de sport est idéale. Ferrari, Lamborghini, Porsche, Aston Martin : ces noms se passent de présentation. Elles évoquent la vitesse, la passion et le luxe contemporain.
 
@@ -67,7 +67,7 @@ Elle est parfaite pour un mariage chic en ville, un couple jeune et dynamique ou
 
 ### Les cabriolets
 
-![Cabriolet ancien pour un mariage. Agence Chance](/media/202601-chevrolet-impala-1958-beige-clair-6-1-460.webp)
+![Cabriolet Chevrolet Impala de 1958 pour un mariage](/media/202601-chevrolet-impala-1958-beige-clair-6-1-460.webp)
 
 Beaucoup de mariées rêvent d’une voiture décapotable, surtout en été, pour profiter de l’air, du soleil et d’un sentiment de liberté. Parmi les plus demandés : les cabriolets anciens (Mercedes-Benz Pagode, Alfa Romeo Spider), les modèles de prestige récents (BMW Série 6, Mercedes Classe E Cabriolet) et les sportifs (Porsche 911, Audi R8 Spyder).
 
@@ -75,7 +75,7 @@ Côté photos, c’est un rêve : le voile qui flotte au vent, les images romant
 
 ### Les choix insolites
 
-![Combi Volkswagen ancien pour un mariage. Agence Chance](/media/202601-combi-mexico-photobooth-5-3-53402-176889978330898-960.webp)
+![Combi Volkswagen bleu aménagé en photobooth de mariage](/media/202601-combi-mexico-photobooth-5-3-53402-176889978330898-960.webp)
 
 Pour sortir du lot, les options originales ne manquent pas : un bus ou un tramway ancien (très apprécié en Europe pour transporter tous les invités), une calèche (le classique des mariages de conte de fées), un side-car (pour les mariages rock et les motards), une Tesla électrique (pour les couples soucieux de l’environnement) ou un combi Volkswagen (pour un esprit bohème).
 
@@ -113,7 +113,7 @@ Un [photographe de mariage](/fr/blog/info/photographe-de-mariage/) expérimenté
 
 ## Quelle couleur choisir ?
 
-![Voiture blanche pour un mariage. Agence Chance](/media/202601-au0a0662-1280.webp)
+![SUV blanc pour un mariage devant le châtelet d’un château](/media/202601-au0a0662-1280.webp)
 
 La couleur influe sur le style général comme sur les photos.
 
@@ -155,7 +155,7 @@ Certaines entreprises limitent l’usage de quelques matériaux pour protéger l
 
 ## Le transport des invités
 
-![Transport des invités d’un mariage. Agence Chance](/media/202601-whatsapp-image-2025-10-20-at-12-30-57-1-1280.webp)
+![Minibus noir pour les invités d’un mariage, près de l’Arc de Triomphe à Paris](/media/202601-whatsapp-image-2025-10-20-at-12-30-57-1-1280.webp)
 
 Pensez aussi à vos invités, surtout si les lieux sont éloignés les uns des autres ou si beaucoup viennent de l’étranger et ne connaissent pas la région.
 
@@ -175,7 +175,7 @@ Un [wedding planner](/fr/blog/info/pourquoi-faire-appel-a-un-organisateur-de-mar
 
 ## Choisir un loueur : les points à vérifier
 
-![Jeunes mariés et leur voiture. Agence Chance](/media/202510-polnoe-soprovozhdenie-verhnyaya-1280.webp)
+![Jeunes mariés près de leur voiture ancienne](/media/202510-polnoe-soprovozhdenie-verhnyaya-1280.webp)
 
 ### La réputation et les avis
 

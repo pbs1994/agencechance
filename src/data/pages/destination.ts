@@ -72,9 +72,9 @@ const cta = {
 
 export const destination: PageData = {
   meta: {
-    en: { title: 'Destination wedding weekend in a French château | Agence Chance', description: 'Destination wedding weekends in France: historic châteaux that host your guests on site, a three-day programme from welcome dinner to farewell brunch, French art de vivre and your own traditions.' },
-    fr: { title: 'Destination wedding : week-end de mariage en château en France | Agence Chance', description: 'Week-ends de mariage en France pour couples et invités venus de l’étranger : châteaux historiques avec hébergement sur place, programme sur trois jours, art de vivre à la française et vos traditions.' },
-    ru: { title: 'Свадебный уикенд в шато во Франции | Agence Chance', description: 'Свадебные выходные во Франции для пар и гостей со всего мира: исторические шато с размещением гостей, программа на три дня — от welcome-ужина до прощального бранча.' },
+    fr: { title: 'Destination wedding en France : week-end au château', description: 'Destination wedding en France : un week-end de mariage de trois jours dans un château historique, du dîner de bienvenue au brunch, invités logés sur place.' },
+    en: { title: 'Destination Wedding in France: Château Weekends', description: 'Destination wedding in France: a three-day weekend in a historic château, from the welcome dinner to the farewell brunch, with your guests staying on site.' },
+    ru: { title: 'Destination wedding во Франции: уикенд в замке', description: 'Destination wedding во Франции: три дня в историческом замке, от приветственного ужина до прощального бранча, с размещением гостей на месте.' },
   },
   image: 'destination-hero-3',
   hero: {

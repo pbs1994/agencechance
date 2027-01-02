@@ -31,7 +31,7 @@ Notre rôle est de trouver l’équilibre entre ces attentes et de créer une f�
 
 ### Deux visages de l’amour : traditions françaises et russes
 
-![Mariage franco-russe. Agence Chance](/media/202505-dizayn-bez-nazvaniya-69-1280.webp)
+![Couple au pied de la tour Eiffel](/media/202505-dizayn-bez-nazvaniya-69-1280.webp)
 
 Voyons de plus près les traditions qui font la richesse des mariages mixtes.
 
@@ -66,7 +66,7 @@ Si le mariage a lieu en Russie, le conjoint français fournit un dossier similai
 
 ### Différences culturelles : comment marier les traditions en harmonie
 
-![Traditions d’un mariage franco-russe. Agence Chance](/media/202505-dizayn-bez-nazvaniya-70-1280.webp)
+![Alliances sur un coussin de dentelle](/media/202505-dizayn-bez-nazvaniya-70-1280.webp)
 
 Au-delà des papiers, un mariage franco-russe est une passionnante rencontre des cultures. Les traditions françaises sont en général plus sobres, tandis que les fêtes russes durent souvent plusieurs jours et réunissent de nombreux invités. Le rapport aux cadeaux diffère lui aussi : en France, on apprécie les listes de mariage ; en Russie, on offre plutôt de l’argent, jugé plus pratique.
 
@@ -108,7 +108,7 @@ Nous préparons des programmes bilingues, faisons appel à des interprètes disc
 
 ## Agence Chance : votre partenaire pour un mariage sans frontières
 
-![Organisation d’un mariage franco-russe. Agence Chance](/media/202505-dizayn-bez-nazvaniya-71-1280.webp)
+![Couple sous des arbres en automne](/media/202505-dizayn-bez-nazvaniya-71-1280.webp)
 
 Agence Chance est spécialisée dans l’accompagnement des couples franco-russes et internationaux. Notre force : une connaissance approfondie des particularités administratives et culturelles des deux pays. Nous sommes à vos côtés à chaque étape, des papiers à la réception en France.
 

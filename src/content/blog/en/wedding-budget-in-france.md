@@ -33,7 +33,7 @@ France is a wine country, and well-chosen drinks can be one of the pleasures of 
 
 ## Creating the atmosphere: decor and entertainment
 
-![Wedding budget in France. Agence Chance](/media/202505-dizayn-bez-nazvaniya-76-1280.webp)
+![Newlyweds dancing on a stone staircase](/media/202505-dizayn-bez-nazvaniya-76-1280.webp)
 
 ### 4\. Decor
 
@@ -61,7 +61,7 @@ For an international wedding, this can be money particularly well spent. A profe
 
 ## Memories and logistics
 
-![Wedding budget in France. Agence Chance](/media/202505-dizayn-bez-nazvaniya-77-1280.webp)
+![Outdoor wedding ceremony with bridesmaids](/media/202505-dizayn-bez-nazvaniya-77-1280.webp)
 
 ### 8\. Photographer and videographer
 
@@ -91,7 +91,7 @@ All in all, even a modest wedding will cost from €15,000. To plan comfortably,
 
 ## How to make the most of your budget
 
-![Wedding budget in France. Agence Chance](/media/202505-dizayn-bez-nazvaniya-78-1280.webp)
+![Bride holding a white bouquet](/media/202505-dizayn-bez-nazvaniya-78-1280.webp)
 
 Where can you save?
 
