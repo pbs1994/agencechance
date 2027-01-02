@@ -50,7 +50,8 @@ export type Block =
   | { t: 'carousel'; eyebrow?: string; title?: string; items: { title: string; href: string; image: string; alt?: string }[]; label: string; prev: string; next: string; tone?: Tone }
   | { t: 'stats'; eyebrow?: string; title?: string; note?: string; tone?: Tone; items: { value: string; label: string }[] }
   | { t: 'quote'; text: string; cite?: string }
-  | { t: 'cta'; image: string; eyebrow?: string; title: string; text?: string; button: Link; position?: string; /** the whole photo is clickable */ wholeLink?: boolean }
+  | { t: 'cta'; image: string; eyebrow?: string; title: string; text?: string; button: Link; position?: string }
+  | { t: 'more'; link: Link }
   | { t: 'contact'; title?: string; lead?: string }
   | { t: 'reviews'; eyebrow?: string; title?: string }
   | { t: 'pillars'; eyebrow?: string; title?: string; cols?: 3 | 4; listTitle?: string; items: { id: string; label: string; sub?: string; n?: string; title: string; text: string; image: string; alt?: string; position?: string; cta?: Link; price?: string }[]; tone?: Tone }

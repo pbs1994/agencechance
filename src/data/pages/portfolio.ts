@@ -224,9 +224,9 @@ const couples: Couple[] = [
 ];
 
 const common = {
-  fr: { film: 'Le film', gallery: 'Galerie', plan: 'Imaginons <em>le vôtre</em>', planBtn: 'Réserver une consultation', all: 'Tous nos <em>mariages</em>', allBtn: 'Voir le portfolio' },
-  en: { film: 'The film', gallery: 'Gallery', plan: 'Let’s imagine <em>yours</em>', planBtn: 'Book a consultation', all: 'All our <em>weddings</em>', allBtn: 'View the portfolio' },
-  ru: { film: 'Фильм', gallery: 'Галерея', plan: 'Представим <em>вашу</em>', planBtn: 'Записаться на консультацию', all: 'Все наши <em>свадьбы</em>', allBtn: 'Смотреть портфолио' },
+  fr: { film: 'Le film', gallery: 'Galerie', plan: 'Imaginons <em>le vôtre</em>', planBtn: 'Réserver une consultation', all: 'Voir tous nos mariages' },
+  en: { film: 'The film', gallery: 'Gallery', plan: 'Let’s imagine <em>yours</em>', planBtn: 'Book a consultation', all: 'See all our weddings' },
+  ru: { film: 'Фильм', gallery: 'Галерея', plan: 'Представим <em>вашу</em>', planBtn: 'Записаться на консультацию', all: 'Смотреть все наши свадьбы' },
 };
 
 // Same hero as the home, About and venue pages: small brand line, couple's names centred
@@ -279,8 +279,8 @@ export const couplePages = Object.fromEntries(
         { t: 'intro', eyebrow: c.heroLine ? undefined : c.place[l], text: c.story[l].join(' ') },
         ...(g.videos.length ? [{ t: 'video', youtube: g.videos[0], title: common[l].film, credit: c.credit?.[l] } as Block] : []),
         { t: 'gallery', eyebrow: common[l].gallery, images: g.gallery, alt: c.name[l], credit: g.videos.length ? undefined : c.credit?.[l] },
-        // full-screen way back to the portfolio hub, with the hub's own cover photo
-        { t: 'cta', image: 'clara-kevin-cover', position: '55.5% 25%', title: common[l].all, button: { label: common[l].allBtn, href: r('portfolio', l) }, wholeLink: true },
+        // plain way back to the portfolio hub
+        { t: 'more', link: { label: common[l].all, href: r('portfolio', l) } },
         { t: 'cta', image: 'cta-tatiana', position: '70% 30%', title: common[l].plan, button: { label: common[l].planBtn, href: '#contact' } },
       ],
     } as unknown as PageData;
